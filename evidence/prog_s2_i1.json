@@ -1,0 +1,2589 @@
+{
+ "s1200": {
+  "listing": {
+   "count": [
+    "set r4 0",
+    "set r2 0",
+    "beq r4 r3 7",
+    "isk r1 w r4 animal",
+    "add r2 r1",
+    "inc r4",
+    "goto 2",
+    "out r2",
+    "halt"
+   ],
+   "first": [
+    "set r4 0",
+    "beq r4 r3 7",
+    "isk r1 w r4 animal",
+    "jz r1 5",
+    "goto 7",
+    "inc r4",
+    "goto 1",
+    "out r4",
+    "halt"
+   ],
+   "mixsum": [
+    "set r4 0",
+    "set r2 0",
+    "beq r4 r3 9",
+    "isk r1 w r4 animal",
+    "jz r1 7",
+    "ld r1 a r4",
+    "add r2 r1",
+    "inc r4",
+    "goto 2",
+    "out r2",
+    "halt"
+   ]
+  },
+  "count isk": {
+   "count isk animal tune": {
+    "n": 9,
+    "exact %": 88.9,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 88.9,
+    "first wrong kind": {
+     "step": 1
+    },
+    "first wrong where": {
+     "step on line 2 (beq r4 r3 7) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "6": 1
+    },
+    "cycle within its page": {
+     "2": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 42,
+      "visit": 8,
+      "right": "same 8 8 = yes",
+      "wrote": "same 8 8 = no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk animal held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 2,
+     "getw": 1
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 animal)": 2,
+     "getw on line 3 (isk r1 w r4 animal)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "2": 1,
+     "5": 1
+    },
+    "cycle within its page": {
+     "3": 1,
+     "4": 1,
+     "5": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     },
+     {
+      "cycle": 28,
+      "visit": 5,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": false
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "GET w0 = sheep",
+      "wrote": "GET w0 = kiwi",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit tune": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "set": 1,
+     "getw": 2
+    },
+    "first wrong where": {
+     "getw on line 3 (isk r1 w r4 fruit)": 2,
+     "set on line 3 (isk r1 w r4 fruit)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "2": 2
+    },
+    "cycle within its page": {
+     "3": 1,
+     "5": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "SET r1 = 1",
+      "wrote": "SET r1 = yes",
+      "answer right": false
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "GET w2 = fig",
+      "wrote": "GET w2 = fruit",
+      "answer right": true
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "GET w2 = mango",
+      "wrote": "GET w2 = plum",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 3
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 fruit)": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "3": 2
+    },
+    "cycle within its page": {
+     "2": 2,
+     "3": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 18,
+      "visit": 3,
+      "right": "kind of navy : color",
+      "wrote": "kind of navy : tool",
+      "answer right": true
+     },
+     {
+      "cycle": 18,
+      "visit": 3,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : tool",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "kind of seal : animal",
+      "wrote": "kind of seal : tool",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk color held": {
+    "n": 9,
+    "exact %": 55.6,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 4
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 color)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 2
+    },
+    "cycle within its page": {
+     "0": 1,
+     "3": 1,
+     "5": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": true
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk country tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk country held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 2,
+     "getw": 1
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 country)": 2,
+     "getw on line 3 (isk r1 w r4 country)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "4": 1,
+     "5": 2
+    },
+    "cycle within its page": {
+     "4": 2,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 23,
+      "visit": 4,
+      "right": "kind of navy : color",
+      "wrote": "kind of navy : tool",
+      "answer right": true
+     },
+     {
+      "cycle": 28,
+      "visit": 5,
+      "right": "kind of silver : color",
+      "wrote": "kind of silver : metal",
+      "answer right": true
+     },
+     {
+      "cycle": 28,
+      "visit": 5,
+      "right": "GET w5 = blackberry",
+      "wrote": "GET w5 = black",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   }
+  },
+  "count isk | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 94.4,
+    "exact %": 88.9,
+    "halted %": 97.2,
+    "first wrong kind": {
+     "step": 1,
+     "set": 1,
+     "getw": 2
+    }
+   },
+   "held": {
+    "n": 36,
+    "answer %": 88.9,
+    "exact %": 63.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 11,
+     "getw": 2
+    }
+   }
+  },
+  "first isk": {
+   "first isk animal tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isk animal held": {
+    "n": 9,
+    "exact %": 88.9,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1
+    },
+    "first wrong where": {
+     "getw on line 2 (isk r1 w r4 animal)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 1
+    },
+    "cycle within its page": {
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 7,
+      "visit": 1,
+      "right": "GET w1 = sheep",
+      "wrote": "GET w1 = kiwi",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     7,
+     17
+    ]
+   },
+   "first isk fruit tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     12
+    ]
+   },
+   "first isk fruit held": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 2
+    },
+    "first wrong where": {
+     "kind on line 2 (isk r1 w r4 fruit)": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 2
+    },
+    "cycle within its page": {
+     "2": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "kind of kiwi : fruit",
+      "wrote": "kind of kiwi : animal",
+      "answer right": false
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isk color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     19
+    ]
+   },
+   "first isk color held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1,
+     "kind": 2
+    },
+    "first wrong where": {
+     "kind on line 2 (isk r1 w r4 color)": 2,
+     "getw on line 2 (isk r1 w r4 color)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 2,
+     "1": 1
+    },
+    "cycle within its page": {
+     "2": 2,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 7,
+      "visit": 1,
+      "right": "GET w1 = Canada",
+      "wrote": "GET w1 = Nigeria",
+      "answer right": true
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "kind of seal : animal",
+      "wrote": "kind of seal : tool",
+      "answer right": false
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     7,
+     17
+    ]
+   },
+   "first isk country tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     37
+    ]
+   },
+   "first isk country held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 3
+    },
+    "first wrong where": {
+     "kind on line 2 (isk r1 w r4 country)": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 1
+    },
+    "cycle within its page": {
+     "2": 1,
+     "4": 1,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": true
+     },
+     {
+      "cycle": 7,
+      "visit": 1,
+      "right": "kind of silver : color",
+      "wrote": "kind of silver : metal",
+      "answer right": true
+     },
+     {
+      "cycle": 12,
+      "visit": 2,
+      "right": "kind of navy : color",
+      "wrote": "kind of navy : tool",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     7,
+     27
+    ]
+   }
+  },
+  "first isk | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 100.0,
+    "exact %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {}
+   },
+   "held": {
+    "n": 36,
+    "answer %": 91.7,
+    "exact %": 75.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 2,
+     "kind": 7
+    }
+   }
+  },
+  "mixsum isk": {
+   "mixsum isk animal tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     22,
+     57
+    ]
+   },
+   "mixsum isk animal held": {
+    "n": 9,
+    "exact %": 44.4,
+    "answer %": 66.7,
+    "final %": 66.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 4,
+     "getw": 1
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 animal)": 4,
+     "getw on line 3 (isk r1 w r4 animal)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 2,
+     "3": 1,
+     "4": 1,
+     "6": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "2": 1,
+     "3": 1,
+     "5": 1,
+     "6": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 27,
+      "visit": 4,
+      "right": "kind of stapler : tool",
+      "wrote": "kind of Stapler : tool",
+      "answer right": true
+     },
+     {
+      "cycle": 10,
+      "visit": 1,
+      "right": "GET w1 = rat",
+      "wrote": "GET w1 = r4",
+      "answer right": false
+     },
+     {
+      "cycle": 37,
+      "visit": 6,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": false
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     22,
+     53
+    ]
+   },
+   "mixsum isk fruit tune": {
+    "n": 9,
+    "exact %": 88.9,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1
+    },
+    "first wrong where": {
+     "getw on line 3 (isk r1 w r4 fruit)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "6": 1
+    },
+    "cycle within its page": {
+     "1": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 41,
+      "visit": 6,
+      "right": "GET w6 = grapefruit",
+      "wrote": "GET w6 = papaya",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     51
+    ]
+   },
+   "mixsum isk fruit held": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1,
+     "kind": 1
+    },
+    "first wrong where": {
+     "getw on line 3 (isk r1 w r4 fruit)": 1,
+     "kind on line 3 (isk r1 w r4 fruit)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "2": 1
+    },
+    "cycle within its page": {
+     "3": 1,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "GET w0 = blueberry",
+      "wrote": "GET w0 = blue",
+      "answer right": false
+     },
+     {
+      "cycle": 15,
+      "visit": 2,
+      "right": "kind of silver : color",
+      "wrote": "kind of silver : metal",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     51
+    ]
+   },
+   "mixsum isk color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     20,
+     53
+    ]
+   },
+   "mixsum isk color held": {
+    "n": 9,
+    "exact %": 55.6,
+    "answer %": 55.6,
+    "final %": 55.6,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "kind": 3,
+     "getw": 1
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 color)": 3,
+     "getw on line 3 (isk r1 w r4 color)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "3": 2,
+     "4": 1,
+     "5": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "2": 1,
+     "3": 1,
+     "6": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 24,
+      "visit": 3,
+      "right": "kind of lime : fruit",
+      "wrote": "kind of lime : color",
+      "answer right": false
+     },
+     {
+      "cycle": 27,
+      "visit": 4,
+      "right": "GET w4 = Greece",
+      "wrote": "GET w4 = green",
+      "answer right": false
+     },
+     {
+      "cycle": 34,
+      "visit": 5,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     },
+     {
+      "cycle": 22,
+      "visit": 3,
+      "right": "kind of gold : color",
+      "wrote": "kind of gold : metal",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     57
+    ]
+   },
+   "mixsum isk country tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     22,
+     51
+    ]
+   },
+   "mixsum isk country held": {
+    "n": 9,
+    "exact %": 44.4,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 88.9,
+    "first wrong kind": {
+     "kind": 4,
+     "step": 1
+    },
+    "first wrong where": {
+     "kind on line 3 (isk r1 w r4 country)": 4,
+     "step on line 2 (beq r4 r3 9) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 1,
+     "2": 2,
+     "3": 1,
+     "6": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "2": 1,
+     "5": 2,
+     "6": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "kind of camel : animal",
+      "wrote": "kind of camel : letter",
+      "answer right": true
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "kind of silver : color",
+      "wrote": "kind of silver : metal",
+      "answer right": true
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "kind of kiwi : fruit",
+      "wrote": "kind of kiwi : animal",
+      "answer right": true
+     },
+     {
+      "cycle": 22,
+      "visit": 3,
+      "right": "kind of silver : color",
+      "wrote": "kind of silver : metal",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     54
+    ]
+   }
+  },
+  "mixsum isk | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 100.0,
+    "exact %": 97.2,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1
+    }
+   },
+   "held": {
+    "n": 36,
+    "answer %": 75.0,
+    "exact %": 55.5,
+    "halted %": 97.2,
+    "first wrong kind": {
+     "kind": 12,
+     "getw": 3,
+     "step": 1
+    }
+   }
+  },
+  "count isa": {
+   "count isa animal tune": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 1,
+     "getw": 1
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 animal)": 1,
+     "getw on line 3 (isa r1 w r4 animal)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "3": 1,
+     "4": 1
+    },
+    "cycle within its page": {
+     "2": 1,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 18,
+      "visit": 3,
+      "right": "sledgehammer is an animal : no",
+      "wrote": "sledgehammer is an animal : yes",
+      "answer right": false
+     },
+     {
+      "cycle": 23,
+      "visit": 4,
+      "right": "GET w4 = strawberry",
+      "wrote": "GET w4 = turquoise",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa animal held": {
+    "n": 9,
+    "exact %": 55.6,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 4
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 animal)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 2,
+     "2": 1
+    },
+    "cycle within its page": {
+     "0": 2,
+     "3": 1,
+     "5": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "dolphin is an animal : yes",
+      "wrote": "dolphinator = 1",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "giraffe is an animal : yes",
+      "wrote": "girawn article on r4",
+      "answer right": false
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "dolphin is an animal : yes",
+      "wrote": "dolphins are animals : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "ladder is an animal : no",
+      "wrote": "kind of ladder : tool",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa fruit tune": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 2
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 fruit)": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 2
+    },
+    "cycle within its page": {
+     "0": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "drill is a fruit : no",
+      "wrote": "dranker is a fruit : no",
+      "answer right": true
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "scarlet is a fruit : no",
+      "wrote": "scarlet is a fruit : yes",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa fruit held": {
+    "n": 9,
+    "exact %": 66.7,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 3
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 fruit)": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "3": 1,
+     "5": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "dolphin is a fruit : no",
+      "wrote": "dolphinator is a fruit : no",
+      "answer right": true
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "kiwi is a fruit : yes",
+      "wrote": "k kiwi is a fruit : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "kiwi is a fruit : yes",
+      "wrote": "k kiwi = fruit",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa color held": {
+    "n": 9,
+    "exact %": 11.1,
+    "answer %": 55.6,
+    "final %": 55.6,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 8
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 color)": 8
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 2,
+     "1": 2,
+     "2": 2,
+     "4": 2
+    },
+    "cycle within its page": {
+     "0": 2,
+     "3": 2,
+     "5": 2,
+     "7": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "shovel is a color : no",
+      "wrote": "shooshp is a color : no",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "gold is a color : yes",
+      "wrote": "gold is a color : no",
+      "answer right": false
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "camel is a color : no",
+      "wrote": "camel is a color : yes",
+      "answer right": false
+     },
+     {
+      "cycle": 23,
+      "visit": 4,
+      "right": "gold is a color : yes",
+      "wrote": "gold is a color : no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa country tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isa country held": {
+    "n": 9,
+    "exact %": 11.1,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 7,
+     "getw": 1
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 country)": 7,
+     "getw on line 3 (isa r1 w r4 country)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 2,
+     "1": 2,
+     "2": 2,
+     "3": 2
+    },
+    "cycle within its page": {
+     "0": 2,
+     "2": 2,
+     "3": 2,
+     "5": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "Greece is a country : yes",
+      "wrote": "Greebe is a country : no",
+      "answer right": false
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "Peru is a country : yes",
+      "wrote": "Perform Peru",
+      "answer right": false
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "GET w2 = Germany",
+      "wrote": "GET w2 = Thailand",
+      "answer right": true
+     },
+     {
+      "cycle": 18,
+      "visit": 3,
+      "right": "Greece is a country : yes",
+      "wrote": "Greebe is a country : yes",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   }
+  },
+  "count isa | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 94.4,
+    "exact %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 3,
+     "getw": 1
+    }
+   },
+   "held": {
+    "n": 36,
+    "answer %": 75.0,
+    "exact %": 36.1,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 22,
+     "getw": 1
+    }
+   }
+  },
+  "ctl ROM removed, count isk, first 4 cycles": {
+   "count isk animal tune": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "rom": 4,
+     "getpc": 5
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 5,
+     "rom on line 0 (set r4 0)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {
+     "set r4 0 -> ROM 0 is a notebook": 1,
+     "set r4 0 -> cat": 1,
+     "set r4 0 -> no": 1,
+     "set r4 0 -> 1": 1
+    },
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 0 is a notebook",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 1 = cat",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 0 = no",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 0",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk animal held": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 11.1,
+    "first wrong kind": {
+     "getpc": 4,
+     "rom": 5
+    },
+    "first wrong where": {
+     "rom on line 0 (set r4 0)": 5,
+     "getpc on line 0 (set r4 0)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {
+     "set r4 0 -> no": 1,
+     "set r4 0 -> kit": 1,
+     "set r4 0 -> fruit": 1,
+     "set r4 0 -> ROM 0 is a notebook": 1,
+     "set r4 0 -> kitty": 1
+    },
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "GET pc = 12",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 0 = no",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 0 = kit",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit tune": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 33.3,
+    "first wrong kind": {
+     "getpc": 6,
+     "rom": 3
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 6,
+     "rom on line 0 (set r4 0)": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {
+     "set r4 0 -> page 1": 1,
+     "set r4 0 -> REM 0": 1,
+     "set r4 0 -> the note": 1
+    },
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "GET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "ROM 1 = page 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit held": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 11.1,
+    "first wrong kind": {
+     "getpc": 6,
+     "rom": 3
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 6,
+     "rom on line 0 (set r4 0)": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {
+     "set r4 0 -> 1": 1,
+     "set r4 0 -> 0": 1,
+     "set r4 0 -> no": 1
+    },
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = set r4 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   }
+  },
+  "ctl ROM removed, count isk, first 4 cycles | pooled over classes": {
+   "tune": {
+    "n": 18,
+    "answer %": 0.0,
+    "exact %": 0.0,
+    "halted %": 16.6,
+    "first wrong kind": {
+     "rom": 7,
+     "getpc": 11
+    }
+   },
+   "held": {
+    "n": 18,
+    "answer %": 0.0,
+    "exact %": 0.0,
+    "halted %": 11.1,
+    "first wrong kind": {
+     "getpc": 10,
+     "rom": 8
+    }
+   }
+  },
+  "ctl bare listing, count isk, first 4 cycles": {
+   "count isk animal tune": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 9
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 9
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk animal held": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 9
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 9
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit tune": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 9
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 9
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   },
+   "count isk fruit held": {
+    "n": 9,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 9
+    },
+    "first wrong where": {
+     "getpc on line 0 (set r4 0)": 9
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 9
+    },
+    "cycle within its page": {
+     "0": 9
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     20,
+     45
+    ]
+   }
+  },
+  "ctl bare listing, count isk, first 4 cycles | pooled over classes": {
+   "tune": {
+    "n": 18,
+    "answer %": 0.0,
+    "exact %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 18
+    }
+   },
+   "held": {
+    "n": 18,
+    "answer %": 0.0,
+    "exact %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 18
+    }
+   }
+  },
+  "first isa": {
+   "first isa animal tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isa animal held": {
+    "n": 9,
+    "exact %": 88.9,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 1
+    },
+    "first wrong where": {
+     "judge on line 2 (isa r1 w r4 animal)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 1
+    },
+    "cycle within its page": {
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 7,
+      "visit": 1,
+      "right": "camel is an animal : yes",
+      "wrote": "camel is an animal : no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isa fruit tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     12
+    ]
+   },
+   "first isa fruit held": {
+    "n": 9,
+    "exact %": 88.9,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 1
+    },
+    "first wrong where": {
+     "judge on line 2 (isa r1 w r4 fruit)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1
+    },
+    "cycle within its page": {
+     "2": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "shovel is a fruit : no",
+      "wrote": "shole is a fruit : no",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     7,
+     19
+    ]
+   },
+   "first isa color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isa color held": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 2
+    },
+    "first wrong where": {
+     "judge on line 2 (isa r1 w r4 color)": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1
+    },
+    "cycle within its page": {
+     "2": 1,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "shovel is a color : no",
+      "wrote": "shooshoshapher is a color : no",
+      "answer right": true
+     },
+     {
+      "cycle": 7,
+      "visit": 1,
+      "right": "navy is a color : yes",
+      "wrote": "navy is a color : no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     7,
+     17
+    ]
+   },
+   "first isa country tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     7,
+     22
+    ]
+   },
+   "first isa country held": {
+    "n": 9,
+    "exact %": 55.6,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 4
+    },
+    "first wrong where": {
+     "judge on line 2 (isa r1 w r4 country)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 4
+    },
+    "cycle within its page": {
+     "2": 4
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "Nigeria is a country : yes",
+      "wrote": "Nigra is a country : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "Greece is a country : yes",
+      "wrote": "Greebe is a country : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "Peru is a country : yes",
+      "wrote": "Per\u00e1 is a country : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 2,
+      "visit": 0,
+      "right": "dolphin is a country : no",
+      "wrote": "dolphinator is a country : no",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     7,
+     17
+    ]
+   }
+  },
+  "first isa | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 100.0,
+    "exact %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {}
+   },
+   "held": {
+    "n": 36,
+    "answer %": 94.4,
+    "exact %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 8
+    }
+   }
+  },
+  "mixsum isa": {
+   "mixsum isa animal tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     24,
+     49
+    ]
+   },
+   "mixsum isa animal held": {
+    "n": 9,
+    "exact %": 33.3,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 6
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 animal)": 6
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "1": 2,
+     "2": 3,
+     "3": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "4": 1,
+     "5": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "deer is an animal : yes",
+      "wrote": "dendritic is an animal : yes",
+      "answer right": true
+     },
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "seal is an animal : yes",
+      "wrote": "seal is an animal : no",
+      "answer right": false
+     },
+     {
+      "cycle": 10,
+      "visit": 1,
+      "right": "giraffe is an animal : yes",
+      "wrote": "girawnorma = animal",
+      "answer right": true
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "camel is an animal : yes",
+      "wrote": "camel is an animal : no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     22,
+     55
+    ]
+   },
+   "mixsum isa fruit tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     22,
+     51
+    ]
+   },
+   "mixsum isa fruit held": {
+    "n": 9,
+    "exact %": 22.2,
+    "answer %": 66.7,
+    "final %": 66.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 2,
+     "judge": 5
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 fruit)": 5,
+     "getw on line 3 (isa r1 w r4 fruit)": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 2,
+     "3": 2,
+     "4": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "3": 1,
+     "4": 2,
+     "5": 2,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 15,
+      "visit": 2,
+      "right": "GET w2 = stapler",
+      "wrote": "GET w2 = stapla",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "Greece is a fruit : no",
+      "wrote": "Greebe is a fruit : no",
+      "answer right": false
+     },
+     {
+      "cycle": 13,
+      "visit": 2,
+      "right": "GET w2 = blackberry",
+      "wrote": "GET w2 = banana",
+      "answer right": true
+     },
+     {
+      "cycle": 20,
+      "visit": 3,
+      "right": "kiwi is a fruit : yes",
+      "wrote": "k kiwi is a fruit : yes",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     22,
+     49
+    ]
+   },
+   "mixsum isa color tune": {
+    "n": 9,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     22,
+     53
+    ]
+   },
+   "mixsum isa color held": {
+    "n": 9,
+    "exact %": 44.4,
+    "answer %": 44.4,
+    "final %": 44.4,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 5
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 color)": 5
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "2": 3,
+     "3": 1,
+     "6": 1
+    },
+    "cycle within its page": {
+     "4": 1,
+     "5": 1,
+     "7": 3
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 15,
+      "visit": 2,
+      "right": "ladder is a color : no",
+      "wrote": "kind of ladder : tool",
+      "answer right": false
+     },
+     {
+      "cycle": 15,
+      "visit": 2,
+      "right": "watermelon is a color : no",
+      "wrote": "watermelon is a color : yes",
+      "answer right": false
+     },
+     {
+      "cycle": 15,
+      "visit": 2,
+      "right": "gold is a color : yes",
+      "wrote": "gold is a color : no",
+      "answer right": false
+     },
+     {
+      "cycle": 37,
+      "visit": 6,
+      "right": "gold is a color : yes",
+      "wrote": "gold is a color : no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     22,
+     51
+    ]
+   },
+   "mixsum isa country tune": {
+    "n": 9,
+    "exact %": 77.8,
+    "answer %": 88.9,
+    "final %": 88.9,
+    "halted %": 88.9,
+    "first wrong kind": {
+     "getw": 1,
+     "step": 1
+    },
+    "first wrong where": {
+     "getw on line 3 (isa r1 w r4 country)": 1,
+     "step on line 2 (beq r4 r3 9) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "6": 1
+    },
+    "cycle within its page": {
+     "2": 1,
+     "3": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "GET w0 = Italy",
+      "wrote": "GET w0 = Ireland",
+      "answer right": true
+     },
+     {
+      "cycle": 50,
+      "visit": 8,
+      "right": "same 8 8 = yes",
+      "wrote": "same 8 8 = no",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     22,
+     53
+    ]
+   },
+   "mixsum isa country held": {
+    "n": 9,
+    "exact %": 33.3,
+    "answer %": 77.8,
+    "final %": 77.8,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getw": 1,
+     "judge": 5
+    },
+    "first wrong where": {
+     "judge on line 3 (isa r1 w r4 country)": 5,
+     "getw on line 3 (isa r1 w r4 country)": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "5": 2
+    },
+    "cycle within its page": {
+     "0": 2,
+     "3": 1,
+     "5": 1,
+     "6": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 8,
+      "visit": 1,
+      "right": "GET w1 = sander",
+      "wrote": "GET w1 = Sander",
+      "answer right": true
+     },
+     {
+      "cycle": 3,
+      "visit": 0,
+      "right": "Peru is a country : yes",
+      "wrote": "Perforation in Peru : no",
+      "answer right": false
+     },
+     {
+      "cycle": 30,
+      "visit": 5,
+      "right": "ladder is a country : no",
+      "wrote": "kind of ladder : tool",
+      "answer right": true
+     },
+     {
+      "cycle": 32,
+      "visit": 5,
+      "right": "Cuba is a country : yes",
+      "wrote": "Cuban is a country : yes",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     22,
+     59
+    ]
+   }
+  },
+  "mixsum isa | pooled over classes": {
+   "tune": {
+    "n": 36,
+    "answer %": 97.2,
+    "exact %": 94.4,
+    "halted %": 97.2,
+    "first wrong kind": {
+     "getw": 1,
+     "step": 1
+    }
+   },
+   "held": {
+    "n": 36,
+    "answer %": 66.7,
+    "exact %": 33.3,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "judge": 21,
+     "getw": 3
+    }
+   }
+  },
+  "addition": {
+   "add2": {
+    "n": 30,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     22,
+     22
+    ],
+    "answer % on long carry chains / random operands": [
+     100.0,
+     100.0
+    ],
+    "all digits below the top carry right %": 100.0
+   },
+   "add4": {
+    "n": 30,
+    "exact %": 96.7,
+    "answer %": 96.7,
+    "final %": 96.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "sum3": 1
+    },
+    "first wrong where": {
+     "sum3 on line 5 (adc r1 r2) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "2": 1
+    },
+    "cycle within its page": {
+     "3": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 19,
+      "visit": 2,
+      "right": "3 + 9 + 1 = 13",
+      "wrote": "3 + 9 + 1 = 12",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     36,
+     36
+    ],
+    "answer % on long carry chains / random operands": [
+     100.0,
+     94.4
+    ],
+    "all digits below the top carry right %": 96.7
+   },
+   "add8": {
+    "n": 30,
+    "exact %": 96.7,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "get": 1
+    },
+    "first wrong where": {
+     "get on line 2 (beq r4 r3 9) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "4": 1
+    },
+    "cycle within its page": {
+     "6": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 30,
+      "visit": 4,
+      "right": "GET r3 = 8",
+      "wrote": "GET r3 = 0",
+      "answer right": true
+     }
+    ],
+    "cycles min/max": [
+     64,
+     64
+    ],
+    "answer % on long carry chains / random operands": [
+     100.0,
+     100.0
+    ],
+    "all digits below the top carry right %": 100.0
+   }
+  }
+ }
+}

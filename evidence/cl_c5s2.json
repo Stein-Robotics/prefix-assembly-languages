@@ -1,0 +1,781 @@
+{
+ "norules/- | mass_damped": {
+  "runs": 4,
+  "model": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 2.1349,
+   "late amplitude": 3.5251,
+   "cart drift m": 0.28,
+   "settle s": 10.0,
+   "last 100 steps mean abs": 3.2491
+  },
+  "reference": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.1319,
+   "late amplitude": 0.1636,
+   "cart drift m": 0.15,
+   "settle s": 9.76,
+   "last 100 steps mean abs": 0.0921
+  },
+  "continuous PD": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.0804,
+   "late amplitude": 0.0003,
+   "cart drift m": 0.0,
+   "settle s": 1.275
+  },
+  "per-step agreement %": {
+   "all": [
+    0.0,
+    2000
+   ],
+   "edge": [
+    0.0,
+    1895
+   ],
+   "inner": [
+    0.0,
+    105
+   ]
+  },
+  "identical to reference for steps (mean)": 0.0,
+  "actions written": {
+   "pull": 0,
+   "tug": 0,
+   "rest": 500,
+   "tap": 9,
+   "push": 0,
+   "invalid": 1491
+  }
+ },
+ "norules/- | soft": {
+  "runs": 4,
+  "model": {
+   "n": 4,
+   "balance steps": 22.0,
+   "held": 0,
+   "mean abs angle": 0.0719,
+   "late amplitude": 0.1979,
+   "cart drift m": 0.1175,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0719
+  },
+  "reference": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.0123,
+   "late amplitude": 0.0258,
+   "cart drift m": 1.1775,
+   "settle s": 0.075,
+   "last 100 steps mean abs": 0.0128
+  },
+  "continuous PD": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.0008,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.06
+  },
+  "per-step agreement %": {
+   "all": [
+    0.0,
+    88
+   ],
+   "centre": [
+    0.0,
+    13
+   ],
+   "corner": [
+    0.0,
+    22
+   ],
+   "edge": [
+    0.0,
+    20
+   ],
+   "inner": [
+    0.0,
+    33
+   ]
+  },
+  "identical to reference for steps (mean)": 0.0,
+  "actions written": {
+   "pull": 0,
+   "tug": 0,
+   "rest": 0,
+   "tap": 35,
+   "push": 6,
+   "invalid": 47
+  }
+ },
+ "norules/- | stiff": {
+  "runs": 4,
+  "model": {
+   "n": 4,
+   "balance steps": 22.0,
+   "held": 0,
+   "mean abs angle": 0.0719,
+   "late amplitude": 0.1979,
+   "cart drift m": 0.1175,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0719
+  },
+  "reference": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.0084,
+   "late amplitude": 0.0182,
+   "cart drift m": 1.205,
+   "settle s": 0.01,
+   "last 100 steps mean abs": 0.0078
+  },
+  "continuous PD": {
+   "n": 4,
+   "balance steps": 500.0,
+   "held": 4,
+   "mean abs angle": 0.0003,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.01
+  },
+  "per-step agreement %": {
+   "all": [
+    3.4,
+    88
+   ],
+   "centre": [
+    0.0,
+    13
+   ],
+   "corner": [
+    0.0,
+    22
+   ],
+   "edge": [
+    0.0,
+    20
+   ],
+   "inner": [
+    9.1,
+    33
+   ]
+  },
+  "identical to reference for steps (mean)": 0.2,
+  "actions written": {
+   "pull": 0,
+   "tug": 0,
+   "rest": 0,
+   "tap": 35,
+   "push": 6,
+   "invalid": 47
+  }
+ },
+ "rules/- | deadzone": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0361,
+   "late amplitude": 0.0738,
+   "cart drift m": 9.0388,
+   "settle s": 9.65,
+   "last 100 steps mean abs": 0.034
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0361,
+   "late amplitude": 0.0738,
+   "cart drift m": 9.0388,
+   "settle s": 9.65,
+   "last 100 steps mean abs": 0.034
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0005,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.0375
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    713
+   ],
+   "edge": [
+    100.0,
+    159
+   ],
+   "inner": [
+    100.0,
+    3128
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 24,
+   "tug": 138,
+   "rest": 3569,
+   "tap": 227,
+   "push": 42,
+   "invalid": 0
+  }
+ },
+ "rules/- | mass_bouncy": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.1274,
+   "late amplitude": 0.1737,
+   "cart drift m": 0.3763,
+   "settle s": 9.685,
+   "last 100 steps mean abs": 0.0943
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.1274,
+   "late amplitude": 0.1737,
+   "cart drift m": 0.3763,
+   "settle s": 9.685,
+   "last 100 steps mean abs": 0.0943
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0918,
+   "late amplitude": 0.0833,
+   "cart drift m": 0.0,
+   "settle s": 2.345
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    340
+   ],
+   "corner": [
+    100.0,
+    34
+   ],
+   "edge": [
+    100.0,
+    187
+   ],
+   "inner": [
+    100.0,
+    3439
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 124,
+   "tug": 466,
+   "rest": 2801,
+   "tap": 484,
+   "push": 125,
+   "invalid": 0
+  }
+ },
+ "rules/- | mass_damped": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.1094,
+   "late amplitude": 0.1634,
+   "cart drift m": 0.1787,
+   "settle s": 9.5425,
+   "last 100 steps mean abs": 0.0849
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.1094,
+   "late amplitude": 0.1634,
+   "cart drift m": 0.1787,
+   "settle s": 9.5425,
+   "last 100 steps mean abs": 0.0849
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0487,
+   "late amplitude": 0.0002,
+   "cart drift m": 0.0,
+   "settle s": 0.805
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    3307
+   ],
+   "corner": [
+    100.0,
+    10
+   ],
+   "edge": [
+    100.0,
+    67
+   ],
+   "inner": [
+    100.0,
+    616
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 0,
+   "tug": 259,
+   "rest": 3476,
+   "tap": 264,
+   "push": 1,
+   "invalid": 0
+  }
+ },
+ "rules/- | mass_wrong": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 94.4,
+   "held": 0,
+   "mean abs angle": 1.497,
+   "late amplitude": 4.9224,
+   "cart drift m": 9.4688,
+   "settle s": null,
+   "last 100 steps mean abs": 1.5908
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 94.4,
+   "held": 0,
+   "mean abs angle": 1.497,
+   "late amplitude": 4.9224,
+   "cart drift m": 9.4688,
+   "settle s": null,
+   "last 100 steps mean abs": 1.5908
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 64.8,
+   "held": 0,
+   "mean abs angle": 1.6502,
+   "late amplitude": 4.9075,
+   "cart drift m": 0.0,
+   "settle s": null
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    755
+   ],
+   "centre": [
+    100.0,
+    253
+   ],
+   "corner": [
+    100.0,
+    285
+   ],
+   "edge": [
+    100.0,
+    78
+   ],
+   "inner": [
+    100.0,
+    139
+   ]
+  },
+  "identical to reference for steps (mean)": 94.4,
+  "actions written": {
+   "pull": 175,
+   "tug": 56,
+   "rest": 304,
+   "tap": 43,
+   "push": 177,
+   "invalid": 0
+  }
+ },
+ "rules/- | overdamped": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0113,
+   "late amplitude": 0.0199,
+   "cart drift m": 3.3525,
+   "settle s": 0.0175,
+   "last 100 steps mean abs": 0.0122
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0113,
+   "late amplitude": 0.0199,
+   "cart drift m": 3.3525,
+   "settle s": 0.0175,
+   "last 100 steps mean abs": 0.0122
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.001,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.025
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    2951
+   ],
+   "inner": [
+    100.0,
+    1049
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 114,
+   "tug": 394,
+   "rest": 2951,
+   "tap": 429,
+   "push": 112,
+   "invalid": 0
+  }
+ },
+ "rules/- | ponly": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 94.4,
+   "held": 0,
+   "mean abs angle": 0.0621,
+   "late amplitude": 0.2045,
+   "cart drift m": 0.2275,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0627
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 94.4,
+   "held": 0,
+   "mean abs angle": 0.0621,
+   "late amplitude": 0.2045,
+   "cart drift m": 0.2275,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0627
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 156.9,
+   "held": 0,
+   "mean abs angle": 0.0579,
+   "late amplitude": 0.2032,
+   "cart drift m": 0.0,
+   "settle s": null
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    755
+   ],
+   "centre": [
+    100.0,
+    16
+   ],
+   "corner": [
+    100.0,
+    138
+   ],
+   "edge": [
+    100.0,
+    269
+   ],
+   "inner": [
+    100.0,
+    332
+   ]
+  },
+  "identical to reference for steps (mean)": 94.4,
+  "actions written": {
+   "pull": 128,
+   "tug": 181,
+   "rest": 121,
+   "tap": 204,
+   "push": 121,
+   "invalid": 0
+  }
+ },
+ "rules/- | soft": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0124,
+   "late amplitude": 0.0255,
+   "cart drift m": 1.3062,
+   "settle s": 0.0675,
+   "last 100 steps mean abs": 0.0128
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0124,
+   "late amplitude": 0.0255,
+   "cart drift m": 1.3062,
+   "settle s": 0.0675,
+   "last 100 steps mean abs": 0.0128
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.001,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.0875
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    949
+   ],
+   "inner": [
+    100.0,
+    3051
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 0,
+   "tug": 516,
+   "rest": 2953,
+   "tap": 531,
+   "push": 0,
+   "invalid": 0
+  }
+ },
+ "rules/- | stiff": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0084,
+   "late amplitude": 0.0183,
+   "cart drift m": 1.2163,
+   "settle s": 0.015,
+   "last 100 steps mean abs": 0.008
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0084,
+   "late amplitude": 0.0183,
+   "cart drift m": 1.2163,
+   "settle s": 0.015,
+   "last 100 steps mean abs": 0.008
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0003,
+   "late amplitude": 0.0,
+   "cart drift m": 0.0,
+   "settle s": 0.015
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    2903
+   ],
+   "inner": [
+    100.0,
+    1097
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 2,
+   "tug": 543,
+   "rest": 2903,
+   "tap": 548,
+   "push": 4,
+   "invalid": 0
+  }
+ },
+ "rules/- | underdamped": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0421,
+   "late amplitude": 0.0755,
+   "cart drift m": 1.375,
+   "settle s": 9.9925,
+   "last 100 steps mean abs": 0.043
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0421,
+   "late amplitude": 0.0755,
+   "cart drift m": 1.375,
+   "settle s": 9.9925,
+   "last 100 steps mean abs": 0.043
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 500.0,
+   "held": 8,
+   "mean abs angle": 0.0037,
+   "late amplitude": 0.0026,
+   "cart drift m": 0.0,
+   "settle s": 0.1575
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    4000
+   ],
+   "centre": [
+    100.0,
+    16
+   ],
+   "edge": [
+    100.0,
+    759
+   ],
+   "inner": [
+    100.0,
+    3225
+   ]
+  },
+  "identical to reference for steps (mean)": 500.0,
+  "actions written": {
+   "pull": 105,
+   "tug": 1548,
+   "rest": 749,
+   "tap": 1473,
+   "push": 125,
+   "invalid": 0
+  }
+ },
+ "rules/- | wrong": {
+  "runs": 8,
+  "model": {
+   "n": 8,
+   "balance steps": 14.0,
+   "held": 0,
+   "mean abs angle": 0.0619,
+   "late amplitude": 0.1817,
+   "cart drift m": 0.0838,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0619
+  },
+  "reference": {
+   "n": 8,
+   "balance steps": 14.0,
+   "held": 0,
+   "mean abs angle": 0.0619,
+   "late amplitude": 0.1817,
+   "cart drift m": 0.0838,
+   "settle s": null,
+   "last 100 steps mean abs": 0.0619
+  },
+  "continuous PD": {
+   "n": 8,
+   "balance steps": 10.8,
+   "held": 0,
+   "mean abs angle": 0.072,
+   "late amplitude": 0.1988,
+   "cart drift m": 0.0,
+   "settle s": null
+  },
+  "per-step agreement %": {
+   "all": [
+    100.0,
+    112
+   ],
+   "centre": [
+    100.0,
+    36
+   ],
+   "corner": [
+    100.0,
+    29
+   ],
+   "edge": [
+    100.0,
+    20
+   ],
+   "inner": [
+    100.0,
+    27
+   ]
+  },
+  "identical to reference for steps (mean)": 14.0,
+  "actions written": {
+   "pull": 48,
+   "tug": 6,
+   "rest": 36,
+   "tap": 6,
+   "push": 16,
+   "invalid": 0
+  }
+ }
+}

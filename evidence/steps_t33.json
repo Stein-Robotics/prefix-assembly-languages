@@ -1,0 +1,673 @@
+{
+ "s1000": {
+  "seven controllers as text (shuffled), every cell, text before the step": {
+   "cell centre": {
+    "n": 14,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 56,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 168,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 112,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table deadzone": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table overdamped": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table ponly": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table soft": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table stiff": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table underdamped": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table wrong": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 350,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 78,
+    "tug": 68,
+    "rest": 58,
+    "tap": 68,
+    "push": 78,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 4
+  },
+  "seven controllers as text (shuffled), clean page": {
+   "cell centre": {
+    "n": 7,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 28,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 84,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 56,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table deadzone": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table overdamped": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table ponly": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table soft": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table stiff": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table underdamped": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table wrong": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 175,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 39,
+    "tug": 34,
+    "rest": 29,
+    "tap": 34,
+    "push": 39,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 1
+  },
+  "seven controllers as text SORTED, text before the step": {
+   "cell centre": {
+    "n": 7,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 28,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 84,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 56,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table deadzone": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table overdamped": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table ponly": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table soft": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table stiff": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table underdamped": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table wrong": {
+    "n": 25,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 175,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 39,
+    "tug": 34,
+    "rest": 29,
+    "tap": 34,
+    "push": 39,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 2
+  },
+  "30 other PD tables (never tuned) as text, every cell": {
+   "cell centre": {
+    "n": 30,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 120,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 360,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 240,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 750,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 135,
+    "tug": 106,
+    "rest": 268,
+    "tap": 106,
+    "push": 135,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 9
+  },
+  "30 held random tables (never tuned) as text, every cell": {
+   "cell centre": {
+    "n": 30,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 120,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 360,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 240,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 750,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 144,
+    "tug": 139,
+    "rest": 162,
+    "tap": 160,
+    "push": 145,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 9
+  },
+  "E2 three point-mass controllers as text, every cell, text before the step": {
+   "cell centre": {
+    "n": 6,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell corner": {
+    "n": 24,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell edge": {
+    "n": 72,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "cell inner": {
+    "n": 48,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table mass_bouncy": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table mass_damped": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "table mass_wrong": {
+    "n": 50,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "total": {
+    "n": 150,
+    "act": 100.0,
+    "rule": 100.0
+   },
+   "actions written": {
+    "pull": 30,
+    "tug": 36,
+    "rest": 18,
+    "tap": 36,
+    "push": 30,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 2
+  },
+  "ctl rule text removed (tuned prefix alone), seven controllers": {
+   "cell centre": {
+    "n": 7,
+    "act": 14.3,
+    "rule": 14.3
+   },
+   "cell corner": {
+    "n": 28,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell edge": {
+    "n": 84,
+    "act": 2.4,
+    "rule": 2.4
+   },
+   "cell inner": {
+    "n": 56,
+    "act": 1.8,
+    "rule": 0.0
+   },
+   "table deadzone": {
+    "n": 25,
+    "act": 4.0,
+    "rule": 0.0
+   },
+   "table overdamped": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table ponly": {
+    "n": 25,
+    "act": 4.0,
+    "rule": 4.0
+   },
+   "table soft": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table stiff": {
+    "n": 25,
+    "act": 4.0,
+    "rule": 4.0
+   },
+   "table underdamped": {
+    "n": 25,
+    "act": 4.0,
+    "rule": 4.0
+   },
+   "table wrong": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "total": {
+    "n": 175,
+    "act": 2.3,
+    "rule": 1.7
+   },
+   "actions written": {
+    "pull": 2,
+    "tug": 5,
+    "rest": 11,
+    "tap": 7,
+    "push": 5,
+    "invalid": 145
+   },
+   "examples": [
+    {
+     "right": "rule west dive = pull",
+     "wrote": "act dive / dive"
+    },
+    {
+     "right": "rule west sink = tug",
+     "wrote": "The spin sink that the push that the push that / "
+    },
+    {
+     "right": "rule west still = tug",
+     "wrote": "turn still / turn still = push"
+    },
+    {
+     "right": "rule west rise = tug",
+     "wrote": "rule, west = rule west / act west"
+    },
+    {
+     "right": "rule west soar = rest",
+     "wrote": "law west fly / act fly"
+    }
+   ],
+   "seconds": 2
+  },
+  "ctl swap: page shows P's finished steps, rule text is Q's (PD tables)": {
+   "cell corner": {
+    "n": 39,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "cell edge": {
+    "n": 103,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "cell inner": {
+    "n": 58,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "swap reading new on the page": {
+    "n": 97,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "swap same reading earlier on the page (P's rule)": {
+    "n": 103,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "total": {
+    "n": 200,
+    "act": 100.0,
+    "rule": 100.0,
+    "act of page table": 0.0
+   },
+   "actions written": {
+    "pull": 38,
+    "tug": 35,
+    "rest": 47,
+    "tap": 35,
+    "push": 45,
+    "invalid": 0
+   },
+   "examples": [],
+   "seconds": 3
+  },
+  "ctl untuned start prefix with the rule text, seven controllers": {
+   "cell centre": {
+    "n": 7,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell corner": {
+    "n": 28,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell edge": {
+    "n": 84,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell inner": {
+    "n": 56,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table deadzone": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table overdamped": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table ponly": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table soft": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table stiff": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table underdamped": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table wrong": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "total": {
+    "n": 175,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "actions written": {
+    "pull": 0,
+    "tug": 0,
+    "rest": 0,
+    "tap": 0,
+    "push": 0,
+    "invalid": 175
+   },
+   "examples": [
+    {
+     "right": "rule west dive = pull",
+     "wrote": "tilt up / turn dive"
+    },
+    {
+     "right": "rule west sink = tug",
+     "wrote": "spin rise / spin still"
+    },
+    {
+     "right": "rule west still = tug",
+     "wrote": "turn east / law east rise = pull"
+    },
+    {
+     "right": "rule west rise = tug",
+     "wrote": "spin fall / "
+    },
+    {
+     "right": "rule west soar = rest",
+     "wrote": "turn 180 / turn 18"
+    }
+   ],
+   "seconds": 2
+  },
+  "ctl bare model with the same rule text, seven controllers": {
+   "cell centre": {
+    "n": 7,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell corner": {
+    "n": 28,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "cell edge": {
+    "n": 84,
+    "act": 0.0,
+    "rule": 1.2
+   },
+   "cell inner": {
+    "n": 56,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table deadzone": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table overdamped": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table ponly": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table soft": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table stiff": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "table underdamped": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 4.0
+   },
+   "table wrong": {
+    "n": 25,
+    "act": 0.0,
+    "rule": 0.0
+   },
+   "total": {
+    "n": 175,
+    "act": 0.0,
+    "rule": 0.6
+   },
+   "actions written": {
+    "pull": 0,
+    "tug": 0,
+    "rest": 0,
+    "tap": 0,
+    "push": 0,
+    "invalid": 175
+   },
+   "examples": [
+    {
+     "right": "rule west dive = pull",
+     "wrote": "spin up / spin up"
+    },
+    {
+     "right": "rule west sink = tug",
+     "wrote": "spin rise / "
+    },
+    {
+     "right": "rule west still = tug",
+     "wrote": "turn still / law still = tug"
+    },
+    {
+     "right": "rule west rise = tug",
+     "wrote": "spin dive / spin sink"
+    },
+    {
+     "right": "rule west soar = rest",
+     "wrote": "turn sink / turn 1"
+    }
+   ],
+   "seconds": 2
+  }
+ }
+}

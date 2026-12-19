@@ -1,0 +1,1900 @@
+{
+ "s1000": {
+  "tuned words, fresh scripts": {
+   "act capital": {
+    "n": 18,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 84,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 78,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 28,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 94,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 98,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 85,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind color": {
+    "n": 81,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind country": {
+    "n": 80,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind fruit": {
+    "n": 71,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind tool": {
+    "n": 83,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule first use on page": {
+    "n": 308,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule repeated on page": {
+    "n": 92,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "total": {
+    "n": 400,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "words tuned": {
+    "n": 400,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "lists": 50,
+   "list exact": 100.0,
+   "first wrong": {},
+   "distinct out lines": 149,
+   "distinct rule lines": 165,
+   "examples": [],
+   "seconds": 14
+  },
+  "HELD words, fresh scripts": {
+   "act capital": {
+    "n": 18,
+    "all": 66.7,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 72.2,
+    "out": 66.7,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 74,
+    "all": 98.6,
+    "kind": 98.6,
+    "rule": 98.6,
+    "out": 98.6,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 105,
+    "all": 98.1,
+    "kind": 98.1,
+    "rule": 98.1,
+    "out": 98.1,
+    "state": 98.1,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 24,
+    "all": 83.3,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 83.3,
+    "out": 83.3,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 84,
+    "all": 96.4,
+    "kind": 96.4,
+    "rule": 96.4,
+    "out": 98.8,
+    "state": 98.8,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 95,
+    "all": 95.8,
+    "kind": 97.9,
+    "rule": 97.9,
+    "act": 100.0,
+    "out": 97.9,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 80,
+    "all": 97.5,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 97.5,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 93.9
+   },
+   "kind color": {
+    "n": 66,
+    "all": 90.9,
+    "kind": 90.9,
+    "rule": 90.9,
+    "out": 95.5,
+    "state": 95.5,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind country": {
+    "n": 92,
+    "all": 93.5,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 93.5,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 86.8
+   },
+   "kind fruit": {
+    "n": 87,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind tool": {
+    "n": 75,
+    "all": 92.0,
+    "kind": 97.3,
+    "rule": 97.3,
+    "out": 93.3,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 93.5
+   },
+   "rule first use on page": {
+    "n": 285,
+    "all": 95.1,
+    "kind": 97.9,
+    "rule": 97.9,
+    "out": 96.1,
+    "state": 99.3,
+    "rule|kind": 100.0,
+    "act": 94.8
+   },
+   "rule repeated on page": {
+    "n": 115,
+    "all": 94.8,
+    "kind": 98.3,
+    "rule": 98.3,
+    "out": 95.7,
+    "state": 99.1,
+    "rule|kind": 100.0,
+    "act": 90.2
+   },
+   "total": {
+    "n": 400,
+    "all": 95.0,
+    "kind": 98.0,
+    "rule": 98.0,
+    "out": 96.0,
+    "state": 99.2,
+    "rule|kind": 100.0,
+    "act": 93.4
+   },
+   "words held": {
+    "n": 400,
+    "all": 95.0,
+    "kind": 98.0,
+    "rule": 98.0,
+    "out": 96.0,
+    "state": 99.2,
+    "rule|kind": 100.0,
+    "act": 93.4
+   },
+   "lists": 50,
+   "list exact": 66.0,
+   "first wrong": {
+    "kind": 8,
+    "act": 7,
+    "out": 2
+   },
+   "distinct out lines": 121,
+   "distinct rule lines": 161,
+   "examples": [
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : country"
+    },
+    {
+     "right": "capital of Canada : Ottawa",
+     "wrote": "capital of Canada : Toronto"
+    },
+    {
+     "right": "out screwdriver screwdriver",
+     "wrote": "out screwdriver"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : country"
+    },
+    {
+     "right": "kind of gold : color",
+     "wrote": "kind of gold : currency"
+    },
+    {
+     "right": "capital of Vietnam : Hanoi",
+     "wrote": "capital of Vietnam : Vietnam"
+    }
+   ],
+   "seconds": 14
+  },
+  "tuned words, HELD scripts": {
+   "act capital": {
+    "n": 20,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 61,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 114,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 31,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 86,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 88,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 70,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind color": {
+    "n": 80,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind country": {
+    "n": 80,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind fruit": {
+    "n": 84,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind tool": {
+    "n": 86,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule first use on page": {
+    "n": 294,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule repeated on page": {
+    "n": 106,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "total": {
+    "n": 400,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "words tuned": {
+    "n": 400,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "lists": 50,
+   "list exact": 100.0,
+   "first wrong": {},
+   "distinct out lines": 130,
+   "distinct rule lines": 151,
+   "examples": [],
+   "seconds": 14
+  },
+  "HELD words, HELD scripts": {
+   "act capital": {
+    "n": 13,
+    "all": 61.5,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 61.5,
+    "out": 61.5,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 70,
+    "all": 95.7,
+    "kind": 95.7,
+    "rule": 95.7,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 98,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 20,
+    "all": 80.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 80.0,
+    "out": 80.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 88,
+    "all": 94.3,
+    "kind": 94.3,
+    "rule": 94.3,
+    "out": 98.9,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 111,
+    "all": 97.3,
+    "kind": 98.2,
+    "rule": 98.2,
+    "act": 99.1,
+    "out": 98.2,
+    "state": 99.1,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 87,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind color": {
+    "n": 68,
+    "all": 91.2,
+    "kind": 91.2,
+    "rule": 91.2,
+    "out": 97.1,
+    "state": 98.5,
+    "rule|kind": 100.0,
+    "act": 92.3
+   },
+   "kind country": {
+    "n": 90,
+    "all": 94.4,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 94.4,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 85.7
+   },
+   "kind fruit": {
+    "n": 75,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind tool": {
+    "n": 80,
+    "all": 88.8,
+    "kind": 95.0,
+    "rule": 95.0,
+    "act": 89.5,
+    "out": 93.8,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "rule first use on page": {
+    "n": 296,
+    "all": 96.3,
+    "kind": 98.3,
+    "rule": 98.3,
+    "out": 97.6,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 95.5
+   },
+   "rule repeated on page": {
+    "n": 104,
+    "all": 91.3,
+    "kind": 95.2,
+    "rule": 95.2,
+    "out": 95.2,
+    "state": 99.0,
+    "rule|kind": 100.0,
+    "act": 85.3
+   },
+   "total": {
+    "n": 400,
+    "all": 95.0,
+    "kind": 97.5,
+    "rule": 97.5,
+    "out": 97.0,
+    "state": 99.8,
+    "rule|kind": 100.0,
+    "act": 93.1
+   },
+   "words held": {
+    "n": 400,
+    "all": 95.0,
+    "kind": 97.5,
+    "rule": 97.5,
+    "out": 97.0,
+    "state": 99.8,
+    "rule|kind": 100.0,
+    "act": 93.1
+   },
+   "lists": 50,
+   "list exact": 72.0,
+   "first wrong": {
+    "kind": 8,
+    "act": 5,
+    "out": 1
+   },
+   "distinct out lines": 109,
+   "distinct rule lines": 167,
+   "examples": [
+    {
+     "right": "kind of silver : color",
+     "wrote": "kind of silver : material"
+    },
+    {
+     "right": "capital of Vietnam : Hanoi",
+     "wrote": "capital of Vietnam : Vietnam"
+    },
+    {
+     "right": "out screwdriver screwdriver",
+     "wrote": "out screwdriver"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : ruler"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : ruler"
+    },
+    {
+     "right": "kind of gold : color",
+     "wrote": "kind of gold : currency"
+    }
+   ],
+   "seconds": 14
+  },
+  "hand-written, tuned words": {
+   "act capital": {
+    "n": 39,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 171,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 62,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 7,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 169,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 32,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 99,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind color": {
+    "n": 91,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind country": {
+    "n": 90,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind fruit": {
+    "n": 122,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind tool": {
+    "n": 78,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule first use on page": {
+    "n": 324,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "rule repeated on page": {
+    "n": 156,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "script armed": {
+    "n": 120,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "script phases": {
+    "n": 120,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "script toggle": {
+    "n": 120,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "script twocaps": {
+    "n": 120,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "total": {
+    "n": 480,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "words tuned": {
+    "n": 480,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "lists": 60,
+   "list exact": 100.0,
+   "first wrong": {},
+   "distinct out lines": 119,
+   "distinct rule lines": 41,
+   "examples": [],
+   "seconds": 15
+  },
+  "hand-written, HELD words": {
+   "act capital": {
+    "n": 31,
+    "all": 48.4,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 58.1,
+    "out": 48.4,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 143,
+    "all": 96.5,
+    "kind": 96.5,
+    "rule": 96.5,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 73,
+    "all": 95.9,
+    "kind": 95.9,
+    "rule": 95.9,
+    "out": 95.9,
+    "state": 98.6,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 17,
+    "all": 88.2,
+    "kind": 94.1,
+    "rule": 94.1,
+    "act": 88.2,
+    "out": 88.2,
+    "state": 94.1,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 160,
+    "all": 95.0,
+    "kind": 95.0,
+    "rule": 95.0,
+    "out": 98.1,
+    "state": 96.2,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 56,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 100,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind color": {
+    "n": 100,
+    "all": 89.0,
+    "kind": 89.0,
+    "rule": 89.0,
+    "out": 96.0,
+    "state": 97.0,
+    "rule|kind": 100.0
+   },
+   "kind country": {
+    "n": 81,
+    "all": 80.2,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 69.0,
+    "out": 80.2,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "kind fruit": {
+    "n": 105,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind tool": {
+    "n": 94,
+    "all": 92.6,
+    "kind": 93.6,
+    "rule": 93.6,
+    "out": 95.7,
+    "state": 94.7,
+    "rule|kind": 100.0,
+    "act": 88.2
+   },
+   "rule first use on page": {
+    "n": 313,
+    "all": 91.7,
+    "kind": 96.8,
+    "rule": 96.8,
+    "out": 93.3,
+    "state": 98.1,
+    "rule|kind": 100.0,
+    "act": 81.3
+   },
+   "rule repeated on page": {
+    "n": 167,
+    "all": 95.2,
+    "kind": 95.8,
+    "rule": 95.8,
+    "out": 98.2,
+    "state": 98.8,
+    "rule|kind": 100.0,
+    "act": 96.6
+   },
+   "script armed": {
+    "n": 120,
+    "all": 92.5,
+    "kind": 93.3,
+    "rule": 93.3,
+    "out": 98.3,
+    "state": 97.5,
+    "rule|kind": 100.0,
+    "act": 84.6
+   },
+   "script phases": {
+    "n": 120,
+    "all": 90.8,
+    "kind": 96.7,
+    "rule": 96.7,
+    "out": 91.7,
+    "state": 99.2,
+    "rule|kind": 100.0,
+    "act": 75.0
+   },
+   "script toggle": {
+    "n": 120,
+    "all": 97.5,
+    "kind": 97.5,
+    "rule": 97.5,
+    "out": 99.2,
+    "state": 98.3,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "script twocaps": {
+    "n": 120,
+    "all": 90.8,
+    "kind": 98.3,
+    "rule": 98.3,
+    "out": 90.8,
+    "state": 98.3,
+    "rule|kind": 100.0,
+    "act": 53.3
+   },
+   "total": {
+    "n": 480,
+    "all": 92.9,
+    "kind": 96.5,
+    "rule": 96.5,
+    "out": 95.0,
+    "state": 98.3,
+    "rule|kind": 100.0,
+    "act": 85.6
+   },
+   "words held": {
+    "n": 480,
+    "all": 92.9,
+    "kind": 96.5,
+    "rule": 96.5,
+    "out": 95.0,
+    "state": 98.3,
+    "rule|kind": 100.0,
+    "act": 85.6
+   },
+   "lists": 60,
+   "list exact": 56.7,
+   "first wrong": {
+    "kind": 12,
+    "act": 11,
+    "out": 3
+   },
+   "distinct out lines": 108,
+   "distinct rule lines": 49,
+   "examples": [
+    {
+     "right": "kind of gold : color",
+     "wrote": "kind of gold : currency"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : country"
+    },
+    {
+     "right": "capital of Canada : Ottawa",
+     "wrote": "capital of Canada : Toronto"
+    },
+    {
+     "right": "capital of Canada : Ottawa",
+     "wrote": "capital of Canada : Toronto"
+    },
+    {
+     "right": "kind of gold : color",
+     "wrote": "kind of gold : currency"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : country"
+    }
+   ],
+   "seconds": 14
+  },
+  "ctl rule tokens removed": {
+   "act capital": {
+    "n": 17,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "act": 0.0,
+    "out": 0.0,
+    "state": 0.0,
+    "rule|kind": 0.0
+   },
+   "act copy": {
+    "n": 66,
+    "all": 4.5,
+    "kind": 100.0,
+    "rule": 4.5,
+    "out": 37.9,
+    "state": 27.3,
+    "rule|kind": 4.5
+   },
+   "act kind": {
+    "n": 84,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "out": 32.1,
+    "state": 44.0,
+    "rule|kind": 0.0
+   },
+   "act plural": {
+    "n": 16,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "act": 0.0,
+    "out": 0.0,
+    "state": 0.0,
+    "rule|kind": 0.0
+   },
+   "act skip": {
+    "n": 34,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "out": 0.0,
+    "state": 55.9,
+    "rule|kind": 0.0
+   },
+   "act twice": {
+    "n": 91,
+    "all": 2.2,
+    "kind": 98.9,
+    "rule": 2.2,
+    "act": 7.7,
+    "out": 6.6,
+    "state": 7.7,
+    "rule|kind": 2.2
+   },
+   "kind animal": {
+    "n": 50,
+    "all": 4.0,
+    "kind": 100.0,
+    "rule": 4.0,
+    "out": 16.0,
+    "state": 30.0,
+    "rule|kind": 4.0,
+    "act": 38.9
+   },
+   "kind color": {
+    "n": 68,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "act": 0.0,
+    "out": 20.6,
+    "state": 41.2,
+    "rule|kind": 0.0
+   },
+   "kind country": {
+    "n": 76,
+    "all": 0.0,
+    "kind": 100.0,
+    "rule": 0.0,
+    "act": 0.0,
+    "out": 14.5,
+    "state": 17.1,
+    "rule|kind": 0.0
+   },
+   "kind fruit": {
+    "n": 56,
+    "all": 5.4,
+    "kind": 100.0,
+    "rule": 5.4,
+    "out": 28.6,
+    "state": 28.6,
+    "rule|kind": 5.4,
+    "act": 0.0
+   },
+   "kind tool": {
+    "n": 58,
+    "all": 0.0,
+    "kind": 98.3,
+    "rule": 0.0,
+    "out": 15.5,
+    "state": 15.5,
+    "rule|kind": 0.0,
+    "act": 0.0
+   },
+   "rule first use on page": {
+    "n": 183,
+    "all": 1.1,
+    "kind": 100.0,
+    "rule": 1.1,
+    "out": 20.8,
+    "state": 24.6,
+    "rule|kind": 1.1,
+    "act": 7.5
+   },
+   "rule repeated on page": {
+    "n": 125,
+    "all": 2.4,
+    "kind": 99.2,
+    "rule": 2.4,
+    "act": 3.5,
+    "out": 16.0,
+    "state": 28.8,
+    "rule|kind": 2.4
+   },
+   "total": {
+    "n": 308,
+    "all": 1.6,
+    "kind": 99.7,
+    "rule": 1.6,
+    "out": 18.8,
+    "state": 26.3,
+    "rule|kind": 1.6,
+    "act": 5.6
+   },
+   "words tuned": {
+    "n": 308,
+    "all": 1.6,
+    "kind": 99.7,
+    "rule": 1.6,
+    "out": 18.8,
+    "state": 26.3,
+    "rule|kind": 1.6,
+    "act": 5.6
+   },
+   "lists": 50,
+   "list exact": 0.0,
+   "first wrong": {
+    "rule": 50
+   },
+   "distinct out lines": 89,
+   "distinct rule lines": 59,
+   "examples": [
+    {
+     "right": "rule C tool = kind C",
+     "wrote": "rule C tool = copy"
+    },
+    {
+     "right": "rule B fruit = kind C",
+     "wrote": "rule B fruit = kind"
+    },
+    {
+     "right": "rule B country = copy B",
+     "wrote": "rule B country = copy"
+    },
+    {
+     "right": "rule C animal = skip C",
+     "wrote": "rule C animal = copy"
+    },
+    {
+     "right": "rule A color = kind A",
+     "wrote": "rule color = copy"
+    },
+    {
+     "right": "rule A fruit = copy C",
+     "wrote": "rule A fruit = kind"
+    }
+   ],
+   "seconds": 13
+  },
+  "ctl swap": {
+   "same rule earlier on the page (P's)": {
+    "n": 74,
+    "step follows Q (loaded)": 100.0,
+    "step follows P (page)": 0.0,
+    "rule line Q": 100.0,
+    "rule line P": 0.0
+   },
+   "condition new on the page": {
+    "n": 46,
+    "step follows Q (loaded)": 100.0,
+    "step follows P (page)": 0.0,
+    "rule line Q": 100.0,
+    "rule line P": 0.0
+   },
+   "seconds": 4
+  },
+  "ctl bare model, script as text + 3 worked steps (tuned words)": {
+   "act capital": {
+    "n": 24,
+    "all": 0.0,
+    "kind": 95.8,
+    "rule": 16.7,
+    "act": 16.7,
+    "out": 0.0,
+    "state": 37.5,
+    "rule|kind": 17.4
+   },
+   "act copy": {
+    "n": 82,
+    "all": 23.2,
+    "kind": 76.8,
+    "rule": 31.7,
+    "out": 81.7,
+    "state": 45.1,
+    "rule|kind": 41.3
+   },
+   "act kind": {
+    "n": 89,
+    "all": 12.4,
+    "kind": 65.2,
+    "rule": 22.5,
+    "out": 15.7,
+    "state": 41.6,
+    "rule|kind": 34.5
+   },
+   "act plural": {
+    "n": 30,
+    "all": 6.7,
+    "kind": 76.7,
+    "rule": 6.7,
+    "act": 6.7,
+    "out": 13.3,
+    "state": 23.3,
+    "rule|kind": 8.7
+   },
+   "act skip": {
+    "n": 59,
+    "all": 5.1,
+    "kind": 81.4,
+    "rule": 5.1,
+    "out": 28.8,
+    "state": 45.8,
+    "rule|kind": 6.2
+   },
+   "act twice": {
+    "n": 106,
+    "all": 17.0,
+    "kind": 72.6,
+    "rule": 20.8,
+    "act": 33.0,
+    "out": 33.0,
+    "state": 23.6,
+    "rule|kind": 28.6
+   },
+   "kind animal": {
+    "n": 78,
+    "all": 12.8,
+    "kind": 84.6,
+    "rule": 23.1,
+    "out": 30.8,
+    "state": 35.9,
+    "act": 21.6,
+    "rule|kind": 27.3
+   },
+   "kind color": {
+    "n": 77,
+    "all": 7.8,
+    "kind": 44.2,
+    "rule": 10.4,
+    "out": 28.6,
+    "state": 23.4,
+    "rule|kind": 23.5,
+    "act": 36.8
+   },
+   "kind country": {
+    "n": 83,
+    "all": 15.7,
+    "kind": 89.2,
+    "rule": 26.5,
+    "out": 39.8,
+    "state": 47.0,
+    "rule|kind": 29.7,
+    "act": 27.8
+   },
+   "kind fruit": {
+    "n": 82,
+    "all": 12.2,
+    "kind": 74.4,
+    "rule": 17.1,
+    "out": 32.9,
+    "state": 37.8,
+    "act": 21.4,
+    "rule|kind": 23.0
+   },
+   "kind tool": {
+    "n": 70,
+    "all": 20.0,
+    "kind": 81.4,
+    "rule": 21.4,
+    "out": 44.3,
+    "state": 37.1,
+    "rule|kind": 26.3,
+    "act": 26.9
+   },
+   "rule first use on page": {
+    "n": 216,
+    "all": 12.5,
+    "kind": 73.6,
+    "rule": 18.1,
+    "out": 34.7,
+    "state": 35.6,
+    "rule|kind": 24.5,
+    "act": 25.6
+   },
+   "rule repeated on page": {
+    "n": 174,
+    "all": 14.9,
+    "kind": 76.4,
+    "rule": 21.8,
+    "out": 35.6,
+    "state": 37.4,
+    "rule|kind": 28.6,
+    "act": 25.6
+   },
+   "total": {
+    "n": 390,
+    "all": 13.6,
+    "kind": 74.9,
+    "rule": 19.7,
+    "out": 35.1,
+    "state": 36.4,
+    "rule|kind": 26.4,
+    "act": 25.6
+   },
+   "words tuned": {
+    "n": 390,
+    "all": 13.6,
+    "kind": 74.9,
+    "rule": 19.7,
+    "out": 35.1,
+    "state": 36.4,
+    "rule|kind": 26.4,
+    "act": 25.6
+   },
+   "lists": 50,
+   "list exact": 0.0,
+   "first wrong": {
+    "kind": 16,
+    "out": 2,
+    "rule": 30,
+    "act": 2
+   },
+   "distinct out lines": 139,
+   "distinct rule lines": 204,
+   "examples": [
+    {
+     "right": "kind of elephant : animal",
+     "wrote": "kind of elephant : tool"
+    },
+    {
+     "right": "out raspberry raspberry",
+     "wrote": "out raspberry"
+    },
+    {
+     "right": "rule B tool = copy B",
+     "wrote": "rule A tool = copy B"
+    },
+    {
+     "right": "kind of Chile : country",
+     "wrote": "kind of Chile : animal"
+    },
+    {
+     "right": "kind of pear : fruit",
+     "wrote": "kind of pear : vegetable"
+    },
+    {
+     "right": "out fruit",
+     "wrote": "rule C fruit = skip B"
+    }
+   ],
+   "seconds": 12
+  },
+  "ctl bare model, script as text + 3 worked steps (hand-written)": {
+   "act capital": {
+    "n": 45,
+    "all": 4.4,
+    "kind": 86.7,
+    "rule": 4.4,
+    "act": 22.2,
+    "out": 22.2,
+    "state": 20.0,
+    "rule|kind": 5.1
+   },
+   "act copy": {
+    "n": 75,
+    "all": 62.7,
+    "kind": 76.0,
+    "rule": 65.3,
+    "out": 90.7,
+    "state": 90.7,
+    "rule|kind": 86.0
+   },
+   "act kind": {
+    "n": 52,
+    "all": 25.0,
+    "kind": 63.5,
+    "rule": 32.7,
+    "out": 25.0,
+    "state": 50.0,
+    "rule|kind": 51.5
+   },
+   "act plural": {
+    "n": 14,
+    "all": 0.0,
+    "kind": 85.7,
+    "rule": 7.1,
+    "act": 7.1,
+    "out": 0.0,
+    "state": 7.1,
+    "rule|kind": 8.3
+   },
+   "act skip": {
+    "n": 134,
+    "all": 32.1,
+    "kind": 76.1,
+    "rule": 32.8,
+    "out": 70.9,
+    "state": 68.7,
+    "rule|kind": 43.1
+   },
+   "act twice": {
+    "n": 71,
+    "all": 2.8,
+    "kind": 59.2,
+    "rule": 9.9,
+    "act": 16.9,
+    "out": 8.5,
+    "state": 16.9,
+    "rule|kind": 16.7
+   },
+   "kind animal": {
+    "n": 79,
+    "all": 26.6,
+    "kind": 73.4,
+    "rule": 32.9,
+    "out": 51.9,
+    "state": 62.0,
+    "rule|kind": 44.8,
+    "act": 16.7
+   },
+   "kind color": {
+    "n": 77,
+    "all": 24.7,
+    "kind": 62.3,
+    "rule": 29.9,
+    "out": 48.1,
+    "state": 44.2,
+    "rule|kind": 47.9
+   },
+   "kind country": {
+    "n": 83,
+    "all": 18.1,
+    "kind": 83.1,
+    "rule": 19.3,
+    "act": 21.4,
+    "out": 36.1,
+    "state": 38.6,
+    "rule|kind": 23.2
+   },
+   "kind fruit": {
+    "n": 81,
+    "all": 43.2,
+    "kind": 72.8,
+    "rule": 45.7,
+    "out": 67.9,
+    "state": 72.8,
+    "rule|kind": 62.7,
+    "act": 20.8
+   },
+   "kind tool": {
+    "n": 71,
+    "all": 23.9,
+    "kind": 71.8,
+    "rule": 25.4,
+    "out": 40.8,
+    "state": 47.9,
+    "rule|kind": 35.3,
+    "act": 5.0
+   },
+   "rule first use on page": {
+    "n": 217,
+    "all": 27.6,
+    "kind": 71.0,
+    "rule": 30.4,
+    "out": 49.3,
+    "state": 53.9,
+    "rule|kind": 42.9,
+    "act": 17.4
+   },
+   "rule repeated on page": {
+    "n": 174,
+    "all": 27.0,
+    "kind": 75.3,
+    "rule": 31.0,
+    "out": 48.9,
+    "state": 52.3,
+    "rule|kind": 41.2,
+    "act": 18.0
+   },
+   "script armed": {
+    "n": 96,
+    "all": 32.3,
+    "kind": 78.1,
+    "rule": 33.3,
+    "out": 46.9,
+    "state": 46.9,
+    "rule|kind": 42.7,
+    "act": 0.0
+   },
+   "script phases": {
+    "n": 97,
+    "all": 26.8,
+    "kind": 73.2,
+    "rule": 33.0,
+    "out": 42.3,
+    "state": 59.8,
+    "rule|kind": 45.1,
+    "act": 47.6
+   },
+   "script toggle": {
+    "n": 104,
+    "all": 11.5,
+    "kind": 63.5,
+    "rule": 17.3,
+    "out": 30.8,
+    "state": 29.8,
+    "rule|kind": 27.3,
+    "act": 18.2
+   },
+   "script twocaps": {
+    "n": 94,
+    "all": 40.4,
+    "kind": 77.7,
+    "rule": 40.4,
+    "act": 5.3,
+    "out": 78.7,
+    "state": 78.7,
+    "rule|kind": 52.1
+   },
+   "total": {
+    "n": 391,
+    "all": 27.4,
+    "kind": 72.9,
+    "rule": 30.7,
+    "out": 49.1,
+    "state": 53.2,
+    "rule|kind": 42.1,
+    "act": 17.7
+   },
+   "words tuned": {
+    "n": 391,
+    "all": 27.4,
+    "kind": 72.9,
+    "rule": 30.7,
+    "out": 49.1,
+    "state": 53.2,
+    "rule|kind": 42.1,
+    "act": 17.7
+   },
+   "lists": 50,
+   "list exact": 2.0,
+   "first wrong": {
+    "rule": 23,
+    "out": 4,
+    "kind": 22
+   },
+   "distinct out lines": 103,
+   "distinct rule lines": 111,
+   "examples": [
+    {
+     "right": "rule B fruit = skip B",
+     "wrote": "rule B fruit = kind C"
+    },
+    {
+     "right": "out corkscrew",
+     "wrote": "out -"
+    },
+    {
+     "right": "rule B country = capital C",
+     "wrote": "rule A country = skip A"
+    },
+    {
+     "right": "kind of lilac : color",
+     "wrote": "kind of lilac : flower"
+    },
+    {
+     "right": "rule C tool = kind C",
+     "wrote": "rule C pickaxe = kind C"
+    },
+    {
+     "right": "kind of raspberry : fruit",
+     "wrote": "kind of raspberry : color"
+    }
+   ],
+   "seconds": 13
+  },
+  "HELD words, HELD scripts, clean": {
+   "act capital": {
+    "n": 13,
+    "all": 61.5,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 61.5,
+    "out": 61.5,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act copy": {
+    "n": 70,
+    "all": 98.6,
+    "kind": 98.6,
+    "rule": 98.6,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act kind": {
+    "n": 99,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act plural": {
+    "n": 19,
+    "all": 68.4,
+    "kind": 100.0,
+    "rule": 100.0,
+    "act": 68.4,
+    "out": 68.4,
+    "state": 100.0,
+    "rule|kind": 100.0
+   },
+   "act skip": {
+    "n": 89,
+    "all": 96.6,
+    "kind": 96.6,
+    "rule": 96.6,
+    "out": 98.9,
+    "state": 98.9,
+    "rule|kind": 100.0
+   },
+   "act twice": {
+    "n": 110,
+    "all": 97.3,
+    "kind": 98.2,
+    "rule": 98.2,
+    "act": 99.1,
+    "out": 98.2,
+    "state": 98.2,
+    "rule|kind": 100.0
+   },
+   "kind animal": {
+    "n": 87,
+    "all": 100.0,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 100.0,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind color": {
+    "n": 68,
+    "all": 94.1,
+    "kind": 94.1,
+    "rule": 94.1,
+    "out": 98.5,
+    "state": 98.5,
+    "rule|kind": 100.0,
+    "act": 100.0
+   },
+   "kind country": {
+    "n": 90,
+    "all": 94.4,
+    "kind": 100.0,
+    "rule": 100.0,
+    "out": 94.4,
+    "state": 100.0,
+    "rule|kind": 100.0,
+    "act": 85.7
+   },
+   "kind fruit": {
+    "n": 75,
+    "all": 98.7,
+    "kind": 98.7,
+    "rule": 98.7,
+    "out": 98.7,
+    "state": 98.7,
+    "rule|kind": 100.0,
+    "act": 96.2
+   },
+   "kind tool": {
+    "n": 80,
+    "all": 90.0,
+    "kind": 98.8,
+    "rule": 98.8,
+    "act": 83.8,
+    "out": 91.2,
+    "state": 98.8,
+    "rule|kind": 100.0
+   },
+   "rule first use on page": {
+    "n": 295,
+    "all": 95.9,
+    "kind": 98.6,
+    "rule": 98.6,
+    "out": 96.9,
+    "state": 99.7,
+    "rule|kind": 100.0,
+    "act": 93.5
+   },
+   "rule repeated on page": {
+    "n": 105,
+    "all": 94.3,
+    "kind": 98.1,
+    "rule": 98.1,
+    "out": 95.2,
+    "state": 98.1,
+    "rule|kind": 100.0,
+    "act": 85.3
+   },
+   "total": {
+    "n": 400,
+    "all": 95.5,
+    "kind": 98.5,
+    "rule": 98.5,
+    "out": 96.5,
+    "state": 99.2,
+    "rule|kind": 100.0,
+    "act": 91.5
+   },
+   "words held": {
+    "n": 400,
+    "all": 95.5,
+    "kind": 98.5,
+    "rule": 98.5,
+    "out": 96.5,
+    "state": 99.2,
+    "rule|kind": 100.0,
+    "act": 91.5
+   },
+   "lists": 50,
+   "list exact": 76.0,
+   "first wrong": {
+    "act": 7,
+    "out": 1,
+    "kind": 4
+   },
+   "distinct out lines": 112,
+   "distinct rule lines": 163,
+   "examples": [
+    {
+     "right": "capital of Vietnam : Hanoi",
+     "wrote": "capital of Vietnam : Vietnam"
+    },
+    {
+     "right": "out screwdriver screwdriver",
+     "wrote": "out screwdriver"
+    },
+    {
+     "right": "kind of ruler : tool",
+     "wrote": "kind of ruler : ruler"
+    },
+    {
+     "right": "kind of nectarine : fruit",
+     "wrote": "kind of nectarine : color"
+    },
+    {
+     "right": "kind of gold : color",
+     "wrote": "kind of gold : currency"
+    },
+    {
+     "right": "capital of Canada : Ottawa",
+     "wrote": "capital of Canada : Toronto"
+    }
+   ],
+   "seconds": 11
+  }
+ }
+}

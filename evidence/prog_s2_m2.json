@@ -1,0 +1,866 @@
+{
+ "s700": {
+  "listing": {
+   "add": [
+    "clc",
+    "set r4 0",
+    "beq r4 r3 9",
+    "ld r1 a r4",
+    "ld r2 b r4",
+    "adc r1 r2",
+    "st r1 s r4",
+    "inc r4",
+    "goto 2",
+    "set r1 0",
+    "set r2 0",
+    "adc r1 r2",
+    "st r1 s r4",
+    "halt"
+   ],
+   "held pairs on add's lines": [
+    "none",
+    "opd",
+    "opd",
+    "opd",
+    "none",
+    "op",
+    "opd",
+    "none",
+    "none",
+    "op",
+    "op",
+    "none",
+    "none",
+    "none"
+   ]
+  },
+  "add2": {
+   "add2": {
+    "n": 60,
+    "exact %": 96.7,
+    "answer %": 96.7,
+    "final %": 96.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "sum3": 2
+    },
+    "first wrong where": {
+     "sum3 on line 5 (adc r1 r2) [held pair]": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 2
+    },
+    "cycle within its page": {
+     "5": 2
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "9 + 1 + 0 = 10",
+      "wrote": "9 + 1 + 0 = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "9 + 1 + 0 = 10",
+      "wrote": "9 + 1 + 0 = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     22,
+     22
+    ],
+    "answer % on long carry chains / random operands": [
+     91.7,
+     100.0
+    ],
+    "all digits below the top carry right %": 96.7,
+    "excerpt": {
+     "start": {
+      "r1": 0,
+      "r2": 0,
+      "r3": 2,
+      "r4": 7,
+      "cf": 1,
+      "a0": 9,
+      "a1": 9,
+      "b0": 1,
+      "b1": 0
+     },
+     "model wrote": [
+      "GET pc = 0",
+      "ROM 0 = clc",
+      "SET cf = 0",
+      "SET pc = 1",
+      "GET pc = 1",
+      "ROM 1 = set r4 0",
+      "SET r4 = 0",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 0",
+      "GET r3 = 2",
+      "same 0 2 = no",
+      "SET pc = 3",
+      "GET pc = 3",
+      "ROM 3 = ld r1 a r4",
+      "GET r4 = 0",
+      "GET a0 = 9",
+      "SET r1 = 9",
+      "SET pc = 4",
+      "GET pc = 4",
+      "ROM 4 = ld r2 b r4",
+      "GET r4 = 0",
+      "GET b0 = 1",
+      "SET r2 = 1",
+      "SET pc = 5",
+      "GET pc = 5",
+      "ROM 5 = adc r1 r2",
+      "GET r1 = 9",
+      "GET r2 = 1",
+      "GET cf = 0",
+      "9 + 1 + 0 = 10",
+      "SET r1 = 0",
+      "SET cf = 1",
+      "SET pc = 6",
+      "GET pc = 6",
+      "ROM 6 = st r1 s r4",
+      "GET r1 = 0",
+      "GET r4 = 0",
+      "SET s0 = 0",
+      "SET pc = 7",
+      "GET pc = 7",
+      "ROM 7 = inc r4",
+      "GET r4 = 0",
+      "0 + 1 = 1",
+      "SET r4 = 1",
+      "SET pc = 8",
+      "GET pc = 8",
+      "ROM 8 = goto 2",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 1",
+      "GET r3 = 2",
+      "same 1 2 = no",
+      "SET pc = 3",
+      "GET pc = 3",
+      "ROM 3 = ld r1 a r4",
+      "GET r4 = 1",
+      "GET a1 = 9",
+      "SET r1 = 9",
+      "SET pc = 4",
+      "GET pc = 4",
+      "ROM 4 = ld r2 b r4",
+      "GET r4 = 1",
+      "GET b1 = 0",
+      "SET r2 = 0",
+      "SET pc = 5",
+      "GET pc = 5",
+      "ROM 5 = adc r1 r2",
+      "GET r1 = 9",
+      "GET r2 = 0",
+      "GET cf = 1",
+      "9 + 0 + 1 = 10",
+      "SET r1 = 0",
+      "SET cf = 1",
+      "SET pc = 6",
+      "GET pc = 6",
+      "ROM 6 = st r1 s r4",
+      "GET r1 = 0",
+      "GET r4 = 1",
+      "SET s1 = 0",
+      "SET pc = 7",
+      "GET pc = 7",
+      "ROM 7 = inc r4",
+      "GET r4 = 1",
+      "1 + 1 = 2",
+      "SET r4 = 2",
+      "SET pc = 8",
+      "GET pc = 8",
+      "ROM 8 = goto 2",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 2",
+      "GET r3 = 2",
+      "same 2 2 = yes",
+      "SET pc = 9",
+      "GET pc = 9",
+      "ROM 9 = set r1 0",
+      "SET r1 = 0",
+      "SET pc = 10",
+      "GET pc = 10",
+      "ROM 10 = set r2 0",
+      "SET r2 = 0",
+      "SET pc = 11",
+      "GET pc = 11",
+      "ROM 11 = adc r1 r2",
+      "GET r1 = 0",
+      "GET r2 = 0",
+      "GET cf = 1",
+      "0 + 0 + 1 = 1",
+      "SET r1 = 1",
+      "SET cf = 0",
+      "SET pc = 12",
+      "GET pc = 12",
+      "ROM 12 = st r1 s r4",
+      "GET r1 = 1",
+      "GET r4 = 2",
+      "SET s2 = 1",
+      "SET pc = 13",
+      "GET pc = 13",
+      "ROM 13 = halt",
+      "END"
+     ]
+    }
+   }
+  },
+  "add3": {
+   "add3": {
+    "n": 60,
+    "exact %": 96.7,
+    "answer %": 96.7,
+    "final %": 96.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "sum3": 2
+    },
+    "first wrong where": {
+     "sum3 on line 5 (adc r1 r2) [held pair]": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "2": 1
+    },
+    "cycle within its page": {
+     "3": 1,
+     "5": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "9 + 1 + 0 = 10",
+      "wrote": "9 + 1 + 0 = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 19,
+      "visit": 2,
+      "right": "3 + 5 + 1 = 9",
+      "wrote": "3 + 5 + 1 = 8",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     29,
+     29
+    ],
+    "answer % on long carry chains / random operands": [
+     95.8,
+     97.2
+    ],
+    "all digits below the top carry right %": 96.7,
+    "excerpt": {
+     "start": {
+      "r1": 3,
+      "r2": 9,
+      "r3": 3,
+      "r4": 3,
+      "cf": 1,
+      "a0": 9,
+      "a1": 9,
+      "a2": 9,
+      "b0": 1,
+      "b1": 0,
+      "b2": 0
+     },
+     "model wrote": [
+      "GET pc = 0",
+      "ROM 0 = clc",
+      "SET cf = 0",
+      "SET pc = 1",
+      "GET pc = 1",
+      "ROM 1 = set r4 0",
+      "SET r4 = 0",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 0",
+      "GET r3 = 3",
+      "same 0 3 = no",
+      "SET pc = 3",
+      "GET pc = 3",
+      "ROM 3 = ld r1 a r4",
+      "GET r4 = 0",
+      "GET a0 = 9",
+      "SET r1 = 9",
+      "SET pc = 4",
+      "GET pc = 4",
+      "ROM 4 = ld r2 b r4",
+      "GET r4 = 0",
+      "GET b0 = 1",
+      "SET r2 = 1",
+      "SET pc = 5",
+      "GET pc = 5",
+      "ROM 5 = adc r1 r2",
+      "GET r1 = 9",
+      "GET r2 = 1",
+      "GET cf = 0",
+      "9 + 1 + 0 = 10",
+      "SET r1 = 0",
+      "SET cf = 1",
+      "SET pc = 6",
+      "GET pc = 6",
+      "ROM 6 = st r1 s r4",
+      "GET r1 = 0",
+      "GET r4 = 0",
+      "SET s0 = 0",
+      "SET pc = 7",
+      "GET pc = 7",
+      "ROM 7 = inc r4",
+      "GET r4 = 0",
+      "0 + 1 = 1",
+      "SET r4 = 1",
+      "SET pc = 8",
+      "GET pc = 8",
+      "ROM 8 = goto 2",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 1",
+      "GET r3 = 3",
+      "same 1 3 = no",
+      "SET pc = 3",
+      "GET pc = 3",
+      "ROM 3 = ld r1 a r4",
+      "GET r4 = 1",
+      "GET a1 = 9",
+      "SET r1 = 9",
+      "SET pc = 4",
+      "GET pc = 4",
+      "ROM 4 = ld r2 b r4",
+      "GET r4 = 1",
+      "GET b1 = 0",
+      "SET r2 = 0",
+      "SET pc = 5",
+      "GET pc = 5",
+      "ROM 5 = adc r1 r2",
+      "GET r1 = 9",
+      "GET r2 = 0",
+      "GET cf = 1",
+      "9 + 0 + 1 = 10",
+      "SET r1 = 0",
+      "SET cf = 1",
+      "SET pc = 6",
+      "GET pc = 6",
+      "ROM 6 = st r1 s r4",
+      "GET r1 = 0",
+      "GET r4 = 1",
+      "SET s1 = 0",
+      "SET pc = 7",
+      "GET pc = 7",
+      "ROM 7 = inc r4",
+      "GET r4 = 1",
+      "1 + 1 = 2",
+      "SET r4 = 2",
+      "SET pc = 8",
+      "GET pc = 8",
+      "ROM 8 = goto 2",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 2",
+      "GET r3 = 3",
+      "same 2 3 = no",
+      "SET pc = 3",
+      "GET pc = 3",
+      "ROM 3 = ld r1 a r4",
+      "GET r4 = 2",
+      "GET a2 = 9",
+      "SET r1 = 9",
+      "SET pc = 4",
+      "GET pc = 4",
+      "ROM 4 = ld r2 b r4",
+      "GET r4 = 2",
+      "GET b2 = 0",
+      "SET r2 = 0",
+      "SET pc = 5",
+      "GET pc = 5",
+      "ROM 5 = adc r1 r2",
+      "GET r1 = 9",
+      "GET r2 = 0",
+      "GET cf = 1",
+      "9 + 0 + 1 = 10",
+      "SET r1 = 0",
+      "SET cf = 1",
+      "SET pc = 6",
+      "GET pc = 6",
+      "ROM 6 = st r1 s r4",
+      "GET r1 = 0",
+      "GET r4 = 2",
+      "SET s2 = 0",
+      "SET pc = 7",
+      "GET pc = 7",
+      "ROM 7 = inc r4",
+      "GET r4 = 2",
+      "2 + 1 = 3",
+      "SET r4 = 3",
+      "SET pc = 8",
+      "GET pc = 8",
+      "ROM 8 = goto 2",
+      "SET pc = 2",
+      "GET pc = 2",
+      "ROM 2 = beq r4 r3 9",
+      "GET r4 = 3",
+      "GET r3 = 3",
+      "same 3 3 = yes",
+      "SET pc = 9",
+      "GET pc = 9",
+      "ROM 9 = set r1 0",
+      "SET r1 = 0",
+      "SET pc = 10",
+      "GET pc = 10",
+      "ROM 10 = set r2 0",
+      "SET r2 = 0",
+      "SET pc = 11",
+      "GET pc = 11",
+      "ROM 11 = adc r1 r2",
+      "GET r1 = 0",
+      "GET r2 = 0",
+      "GET cf = 1",
+      "0 + 0 + 1 = 1",
+      "SET r1 = 1",
+      "SET cf = 0",
+      "SET pc = 12",
+      "GET pc = 12",
+      "ROM 12 = st r1 s r4",
+      "GET r1 = 1",
+      "GET r4 = 3",
+      "SET s3 = 1",
+      "SET pc = 13",
+      "GET pc = 13",
+      "ROM 13 = halt",
+      "END"
+     ]
+    }
+   }
+  },
+  "add4": {
+   "add4": {
+    "n": 60,
+    "exact %": 96.7,
+    "answer %": 96.7,
+    "final %": 96.7,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "sum3": 1,
+     "getcf": 1
+    },
+    "first wrong where": {
+     "sum3 on line 5 (adc r1 r2) [held pair]": 1,
+     "getcf on line 5 (adc r1 r2) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "2": 1
+    },
+    "cycle within its page": {
+     "3": 1,
+     "5": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 19,
+      "visit": 2,
+      "right": "3 + 9 + 1 = 13",
+      "wrote": "3 + 9 + 1 = 12",
+      "answer right": false
+     },
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "GET cf = 0",
+      "wrote": "GET cf = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     36,
+     36
+    ],
+    "answer % on long carry chains / random operands": [
+     100.0,
+     94.4
+    ],
+    "all digits below the top carry right %": 96.7
+   }
+  },
+  "add6": {
+   "add6": {
+    "n": 50,
+    "exact %": 84.0,
+    "answer %": 84.0,
+    "final %": 84.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "getcf": 5,
+     "sum3": 3
+    },
+    "first wrong where": {
+     "getcf on line 5 (adc r1 r2) [held pair]": 5,
+     "sum3 on line 5 (adc r1 r2) [held pair]": 3
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 6,
+     "4": 1,
+     "5": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "1": 1,
+     "5": 6
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "GET cf = 0",
+      "wrote": "GET cf = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 33,
+      "visit": 4,
+      "right": "2 + 6 + 1 = 9",
+      "wrote": "2 + 6 + 1 = 10",
+      "answer right": false
+     },
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "GET cf = 0",
+      "wrote": "GET cf = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "GET cf = 0",
+      "wrote": "GET cf = 1",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     50,
+     50
+    ],
+    "answer % on long carry chains / random operands": [
+     85.0,
+     83.3
+    ],
+    "all digits below the top carry right %": 84.0
+   }
+  },
+  "add8": {
+   "add8": {
+    "n": 50,
+    "exact %": 92.0,
+    "answer %": 94.0,
+    "final %": 94.0,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "setpc": 1,
+     "sum3": 2,
+     "getcf": 1
+    },
+    "first wrong where": {
+     "sum3 on line 5 (adc r1 r2) [held pair]": 2,
+     "setpc on line 2 (beq r4 r3 9) [held pair]": 1,
+     "getcf on line 5 (adc r1 r2) [held pair]": 1
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "6": 1
+    },
+    "cycle within its page": {
+     "0": 1,
+     "4": 1,
+     "5": 1,
+     "7": 1
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 16,
+      "visit": 2,
+      "right": "SET pc = 3",
+      "wrote": "SET pc = 2",
+      "answer right": true
+     },
+     {
+      "cycle": 12,
+      "visit": 1,
+      "right": "2 + 6 + 1 = 9",
+      "wrote": "2 + 6 + 1 = 10",
+      "answer right": false
+     },
+     {
+      "cycle": 5,
+      "visit": 0,
+      "right": "GET cf = 0",
+      "wrote": "GET cf = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 47,
+      "visit": 6,
+      "right": "2 + 6 + 1 = 9",
+      "wrote": "2 + 6 + 1 = 10",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     64,
+     64
+    ],
+    "answer % on long carry chains / random operands": [
+     95.0,
+     93.3
+    ],
+    "all digits below the top carry right %": 94.0
+   }
+  },
+  "controls on add3": {
+   "add3, norom, first 4 cycles": {
+    "n": 40,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 2.5,
+    "first wrong kind": {
+     "getpc": 36,
+     "rom": 4
+    },
+    "first wrong where": {
+     "getpc on line 0 (clc)": 36,
+     "rom on line 0 (clc)": 4
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 40
+    },
+    "cycle within its page": {
+     "0": 40
+    },
+    "rom line right -> wrote": {
+     "clc -> no": 2,
+     "clc -> 0": 1,
+     "clc -> REM quote from the book": 1
+    },
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "ROM 0 = clc",
+      "wrote": "ROM 0 = no",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     29,
+     29
+    ]
+   },
+   "add3, bare, first 4 cycles": {
+    "n": 40,
+    "exact %": 0.0,
+    "answer %": 0.0,
+    "final %": 0.0,
+    "halted %": 0.0,
+    "first wrong kind": {
+     "getpc": 40
+    },
+    "first wrong where": {
+     "getpc on line 0 (clc)": 40
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "0": 40
+    },
+    "cycle within its page": {
+     "0": 40
+    },
+    "rom line right -> wrote": {},
+    "examples": [
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "SET pc = 1",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     },
+     {
+      "cycle": 0,
+      "visit": 0,
+      "right": "GET pc = 0",
+      "wrote": "<nothing>",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     29,
+     29
+    ]
+   }
+  },
+  "add10": {
+   "add10": {
+    "n": 30,
+    "exact %": 83.3,
+    "answer %": 83.3,
+    "final %": 83.3,
+    "halted %": 100.0,
+    "first wrong kind": {
+     "sum3": 3,
+     "rom": 2
+    },
+    "first wrong where": {
+     "sum3 on line 4 (adc r1 r2) [held pair]": 3,
+     "rom on line 5 (st r1 s r4) [held pair]": 2
+    },
+    "visit number of the wrong line (0 = first fetch)": {
+     "3": 2,
+     "5": 2,
+     "6": 1
+    },
+    "cycle within its page": {
+     "0": 2,
+     "1": 2,
+     "5": 1
+    },
+    "rom line right -> wrote": {
+     "st r1 s r4 -> st r1 a r4": 2
+    },
+    "examples": [
+     {
+      "cycle": 25,
+      "visit": 3,
+      "right": "9 + 1 + 1 = 11",
+      "wrote": "9 + 1 + 1 = 19",
+      "answer right": false
+     },
+     {
+      "cycle": 40,
+      "visit": 5,
+      "right": "ROM 5 = st r1 s r4",
+      "wrote": "ROM 5 = st r1 a r4",
+      "answer right": false
+     },
+     {
+      "cycle": 40,
+      "visit": 5,
+      "right": "ROM 5 = st r1 s r4",
+      "wrote": "ROM 5 = st r1 a r4",
+      "answer right": false
+     },
+     {
+      "cycle": 25,
+      "visit": 3,
+      "right": "2 + 6 + 1 = 9",
+      "wrote": "2 + 6 + 1 = 11",
+      "answer right": false
+     }
+    ],
+    "cycles min/max": [
+     76,
+     76
+    ],
+    "answer % on long carry chains / random operands": [
+     91.7,
+     77.8
+    ],
+    "all digits below the top carry right %": 83.3
+   }
+  },
+  "stage-2 programs": {
+   "mul": {
+    "n": 20,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     5,
+     41
+    ]
+   },
+   "clock": {
+    "n": 12,
+    "exact %": 100.0,
+    "answer %": 100.0,
+    "final %": 100.0,
+    "halted %": 100.0,
+    "first wrong kind": {},
+    "first wrong where": {},
+    "visit number of the wrong line (0 = first fetch)": {},
+    "cycle within its page": {},
+    "rom line right -> wrote": {},
+    "examples": [],
+    "cycles min/max": [
+     4,
+     103
+    ]
+   }
+  }
+ }
+}

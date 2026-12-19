@@ -1,0 +1,2126 @@
+{
+ "plural": {
+  "animal": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 78.6,
+   "distinct answers": 28,
+   "wrong": [
+    [
+     "cherry",
+     "cherry"
+    ],
+    [
+     "lemon",
+     "lemones"
+    ],
+    [
+     "kiwi",
+     "kiwi"
+    ],
+    [
+     "pineapple",
+     "pineapple"
+    ],
+    [
+     "grapefruit",
+     "grapefruit"
+    ],
+    [
+     "cranberry",
+     "cranberry"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 53.3,
+   "distinct answers": 30,
+   "wrong": [
+    [
+     "yellow",
+     "yellow"
+    ],
+    [
+     "pink",
+     "pinkes"
+    ],
+    [
+     "black",
+     "black"
+    ],
+    [
+     "crimson",
+     "crimson"
+    ],
+    [
+     "scarlet",
+     "scarlet"
+    ],
+    [
+     "turquoise",
+     "turquoise"
+    ],
+    [
+     "magenta",
+     "magenta"
+    ],
+    [
+     "cyan",
+     "cyan"
+    ],
+    [
+     "lavender",
+     "lavender"
+    ],
+    [
+     "silver",
+     "silver"
+    ],
+    [
+     "navy",
+     "navy"
+    ],
+    [
+     "ivory",
+     "ivory"
+    ],
+    [
+     "amber",
+     "amber"
+    ],
+    [
+     "khaki",
+     "khaki"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 3.7,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "France",
+     "France"
+    ],
+    [
+     "Germany",
+     "Germany"
+    ],
+    [
+     "Spain",
+     "Spaniards"
+    ],
+    [
+     "Italy",
+     "Italy"
+    ],
+    [
+     "Japan",
+     "japanese"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Canada",
+     "Canada"
+    ],
+    [
+     "Russia",
+     "Russia"
+    ],
+    [
+     "Poland",
+     "polen"
+    ],
+    [
+     "Sweden",
+     "Sweden"
+    ],
+    [
+     "Norway",
+     "Norr"
+    ],
+    [
+     "Greece",
+     "greeks"
+    ],
+    [
+     "Denmark",
+     "Danes"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ],
+    [
+     "Peru",
+     "Peru"
+    ],
+    [
+     "Chile",
+     "Chileans"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Iran",
+     "Iranians"
+    ],
+    [
+     "Iraq",
+     "Iraqis"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Portugal",
+     "Portuguese"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 88.9,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "hatchet",
+     "hatches"
+    ],
+    [
+     "sickle",
+     "sickle"
+    ],
+    [
+     "vise",
+     "vices"
+    ]
+   ]
+  }
+ },
+ "capital": {
+  "country": {
+   "n": 27,
+   "right %": 88.9,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "Brazil",
+     "Rio de Janeiro"
+    ],
+    [
+     "Iraq",
+     "Mosul"
+    ],
+    [
+     "Vietnam",
+     "Ho Chi Minh City"
+    ]
+   ]
+  }
+ },
+ "upper": {
+  "animal": {
+   "n": 27,
+   "right %": 59.3,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "horse",
+     "HORSELF"
+    ],
+    [
+     "cow",
+     "CUCKOO"
+    ],
+    [
+     "goat",
+     "GOROOSE"
+    ],
+    [
+     "bear",
+     "BARK"
+    ],
+    [
+     "monkey",
+     "MONMONY"
+    ],
+    [
+     "dolphin",
+     "DOLPHINS"
+    ],
+    [
+     "bat",
+     "AYES"
+    ],
+    [
+     "squirrel",
+     "SUGAR"
+    ],
+    [
+     "donkey",
+     "DONATE"
+    ],
+    [
+     "kangaroo",
+     "KINGDOOR"
+    ],
+    [
+     "otter",
+     "OTB"
+    ]
+   ]
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 7.1,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "apple",
+     "AYLON"
+    ],
+    [
+     "banana",
+     "BRANCH"
+    ],
+    [
+     "grape",
+     "GRApe"
+    ],
+    [
+     "pear",
+     "PEPE"
+    ],
+    [
+     "peach",
+     "PEPE"
+    ],
+    [
+     "plum",
+     "PULV"
+    ],
+    [
+     "cherry",
+     "CHEERLEAF"
+    ],
+    [
+     "lime",
+     "LIMA"
+    ],
+    [
+     "kiwi",
+     "KIRK"
+    ],
+    [
+     "strawberry",
+     "SHEATH"
+    ],
+    [
+     "blueberry",
+     "BLUEBERY"
+    ],
+    [
+     "raspberry",
+     "RABBIT"
+    ],
+    [
+     "pineapple",
+     "PINE"
+    ],
+    [
+     "apricot",
+     "APPLE"
+    ],
+    [
+     "fig",
+     "FIGE"
+    ],
+    [
+     "coconut",
+     "CHOCOLATE"
+    ],
+    [
+     "papaya",
+     "PAPER"
+    ],
+    [
+     "watermelon",
+     "WATERMELT"
+    ],
+    [
+     "grapefruit",
+     "GRAPHIC"
+    ],
+    [
+     "pomegranate",
+     "PUNCH"
+    ],
+    [
+     "tangerine",
+     "TANGERE"
+    ],
+    [
+     "nectarine",
+     "NERVEIN"
+    ],
+    [
+     "cranberry",
+     "CRANE"
+    ],
+    [
+     "blackberry",
+     "BERRY"
+    ],
+    [
+     "guava",
+     "GAVA"
+    ],
+    [
+     "lychee",
+     "LYCHE"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 66.7,
+   "distinct answers": 30,
+   "wrong": [
+    [
+     "violet",
+     "VINCENT"
+    ],
+    [
+     "indigo",
+     "IDAVIE"
+    ],
+    [
+     "crimson",
+     "CRYSTAL"
+    ],
+    [
+     "scarlet",
+     "ROSE"
+    ],
+    [
+     "turquoise",
+     "TURQUIRE"
+    ],
+    [
+     "maroon",
+     "MARROUND"
+    ],
+    [
+     "magenta",
+     "MAGMA"
+    ],
+    [
+     "lavender",
+     "LASSIN"
+    ],
+    [
+     "ivory",
+     "IVOLUME"
+    ],
+    [
+     "khaki",
+     "KHALIFA"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 40.7,
+   "distinct answers": 26,
+   "wrong": [
+    [
+     "Spain",
+     "SPANISH"
+    ],
+    [
+     "Italy",
+     "IRELAND"
+    ],
+    [
+     "China",
+     "CHINESE"
+    ],
+    [
+     "Brazil",
+     "BRASILIA"
+    ],
+    [
+     "Canada",
+     "Canada"
+    ],
+    [
+     "Sweden",
+     "SEVILLA"
+    ],
+    [
+     "Norway",
+     "NORTH"
+    ],
+    [
+     "Greece",
+     "GREEK"
+    ],
+    [
+     "Kenya",
+     "KENEE"
+    ],
+    [
+     "Peru",
+     "PUREA"
+    ],
+    [
+     "Cuba",
+     "CENTRAL AMERICA"
+    ],
+    [
+     "Iran",
+     "IRISH"
+    ],
+    [
+     "Iraq",
+     "IRIBA"
+    ],
+    [
+     "Vietnam",
+     "VAN"
+    ],
+    [
+     "Thailand",
+     "THANKSHIP"
+    ],
+    [
+     "Nigeria",
+     "NIGeria"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 48.1,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "hammer",
+     "MAUCHER"
+    ],
+    [
+     "saw",
+     "SOW"
+    ],
+    [
+     "wrench",
+     "Wrench"
+    ],
+    [
+     "screwdriver",
+     "SCRUTER"
+    ],
+    [
+     "rake",
+     "RAPADO"
+    ],
+    [
+     "chisel",
+     "CHOISEL"
+    ],
+    [
+     "crowbar",
+     "CRAWB"
+    ],
+    [
+     "hoe",
+     "HORSE"
+    ],
+    [
+     "mallet",
+     "MALT"
+    ],
+    [
+     "spade",
+     "SPAD"
+    ],
+    [
+     "stapler",
+     "STAPLES"
+    ],
+    [
+     "vise",
+     "VISIT"
+    ],
+    [
+     "sledgehammer",
+     "SEDUCTION"
+    ],
+    [
+     "corkscrew",
+     "CORSEW"
+    ]
+   ]
+  }
+ },
+ "first": {
+  "animal": {
+   "n": 27,
+   "right %": 88.9,
+   "distinct answers": 18,
+   "wrong": [
+    [
+     "lion",
+     "L"
+    ],
+    [
+     "fox",
+     "x"
+    ],
+    [
+     "giraffe",
+     "G"
+    ]
+   ]
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 75.0,
+   "distinct answers": 15,
+   "wrong": [
+    [
+     "cherry",
+     "r"
+    ],
+    [
+     "pineapple",
+     "n"
+    ],
+    [
+     "fig",
+     "i"
+    ],
+    [
+     "papaya",
+     "a"
+    ],
+    [
+     "watermelon",
+     "i"
+    ],
+    [
+     "grapefruit",
+     "f"
+    ],
+    [
+     "guava",
+     "v"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 70.0,
+   "distinct answers": 19,
+   "wrong": [
+    [
+     "green",
+     "e"
+    ],
+    [
+     "purple",
+     "u"
+    ],
+    [
+     "brown",
+     "r"
+    ],
+    [
+     "crimson",
+     "r"
+    ],
+    [
+     "scarlet",
+     "r"
+    ],
+    [
+     "cyan",
+     "C"
+    ],
+    [
+     "gold",
+     "o"
+    ],
+    [
+     "silver",
+     "m"
+    ],
+    [
+     "amber",
+     "A"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 44.4,
+   "distinct answers": 22,
+   "wrong": [
+    [
+     "Germany",
+     "W"
+    ],
+    [
+     "Italy",
+     "i"
+    ],
+    [
+     "China",
+     "X"
+    ],
+    [
+     "Brazil",
+     "b"
+    ],
+    [
+     "Canada",
+     "c"
+    ],
+    [
+     "Egypt",
+     "e"
+    ],
+    [
+     "Russia",
+     "r"
+    ],
+    [
+     "Poland",
+     "j"
+    ],
+    [
+     "Kenya",
+     "k"
+    ],
+    [
+     "Chile",
+     "x"
+    ],
+    [
+     "Cuba",
+     "c"
+    ],
+    [
+     "Iraq",
+     "i"
+    ],
+    [
+     "Thailand",
+     "th"
+    ],
+    [
+     "Nigeria",
+     "n"
+    ],
+    [
+     "Australia",
+     "a"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 77.8,
+   "distinct answers": 13,
+   "wrong": [
+    [
+     "hammer",
+     "m"
+    ],
+    [
+     "drill",
+     "r"
+    ],
+    [
+     "screwdriver",
+     "d"
+    ],
+    [
+     "chisel",
+     "s"
+    ],
+    [
+     "crowbar",
+     "r"
+    ],
+    [
+     "sledgehammer",
+     "m"
+    ]
+   ]
+  }
+ },
+ "last": {
+  "animal": {
+   "n": 27,
+   "right %": 14.8,
+   "distinct answers": 13,
+   "wrong": [
+    [
+     "dog",
+     "u"
+    ],
+    [
+     "horse",
+     "h"
+    ],
+    [
+     "cow",
+     "o"
+    ],
+    [
+     "pig",
+     "p"
+    ],
+    [
+     "goat",
+     "o"
+    ],
+    [
+     "lion",
+     "o"
+    ],
+    [
+     "wolf",
+     "e"
+    ],
+    [
+     "fox",
+     "e"
+    ],
+    [
+     "rabbit",
+     "r"
+    ],
+    [
+     "rat",
+     "r"
+    ],
+    [
+     "monkey",
+     "m"
+    ],
+    [
+     "elephant",
+     "y"
+    ],
+    [
+     "whale",
+     "w"
+    ],
+    [
+     "dolphin",
+     "o"
+    ],
+    [
+     "squirrel",
+     "n"
+    ],
+    [
+     "camel",
+     "t"
+    ],
+    [
+     "donkey",
+     "d"
+    ],
+    [
+     "zebra",
+     "z"
+    ],
+    [
+     "giraffe",
+     "r"
+    ],
+    [
+     "kangaroo",
+     "r"
+    ],
+    [
+     "otter",
+     "o"
+    ],
+    [
+     "seal",
+     "e"
+    ],
+    [
+     "beaver",
+     "y"
+    ]
+   ]
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 17.9,
+   "distinct answers": 11,
+   "wrong": [
+    [
+     "apple",
+     "x"
+    ],
+    [
+     "banana",
+     "m"
+    ],
+    [
+     "grape",
+     "g"
+    ],
+    [
+     "peach",
+     "n"
+    ],
+    [
+     "plum",
+     "y"
+    ],
+    [
+     "cherry",
+     "r"
+    ],
+    [
+     "lemon",
+     "e"
+    ],
+    [
+     "lime",
+     "l"
+    ],
+    [
+     "melon",
+     "m"
+    ],
+    [
+     "kiwi",
+     "n"
+    ],
+    [
+     "blueberry",
+     "r"
+    ],
+    [
+     "raspberry",
+     "r"
+    ],
+    [
+     "pineapple",
+     "p"
+    ],
+    [
+     "apricot",
+     "p"
+    ],
+    [
+     "fig",
+     "n"
+    ],
+    [
+     "coconut",
+     "c"
+    ],
+    [
+     "papaya",
+     "p"
+    ],
+    [
+     "watermelon",
+     "a"
+    ],
+    [
+     "grapefruit",
+     "p"
+    ],
+    [
+     "pomegranate",
+     "p"
+    ],
+    [
+     "cranberry",
+     "e"
+    ],
+    [
+     "blackberry",
+     "r"
+    ],
+    [
+     "lychee",
+     "l"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 10.0,
+   "distinct answers": 14,
+   "wrong": [
+    [
+     "red",
+     "r"
+    ],
+    [
+     "blue",
+     "o"
+    ],
+    [
+     "yellow",
+     "n"
+    ],
+    [
+     "purple",
+     "r"
+    ],
+    [
+     "pink",
+     "p"
+    ],
+    [
+     "brown",
+     "o"
+    ],
+    [
+     "black",
+     "o"
+    ],
+    [
+     "white",
+     "w"
+    ],
+    [
+     "gray",
+     "r"
+    ],
+    [
+     "violet",
+     "v"
+    ],
+    [
+     "indigo",
+     "i"
+    ],
+    [
+     "crimson",
+     "t"
+    ],
+    [
+     "scarlet",
+     "r"
+    ],
+    [
+     "turquoise",
+     "t"
+    ],
+    [
+     "maroon",
+     "m"
+    ],
+    [
+     "magenta",
+     "m"
+    ],
+    [
+     "cyan",
+     "o"
+    ],
+    [
+     "tan",
+     "t"
+    ],
+    [
+     "teal",
+     "e"
+    ],
+    [
+     "lavender",
+     "l"
+    ],
+    [
+     "silver",
+     "n"
+    ],
+    [
+     "navy",
+     "n"
+    ],
+    [
+     "ivory",
+     "i"
+    ],
+    [
+     "amber",
+     "n"
+    ],
+    [
+     "khaki",
+     "k"
+    ],
+    [
+     "lilac",
+     "a"
+    ],
+    [
+     "azure",
+     "r"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 0.0,
+   "distinct answers": 10,
+   "wrong": [
+    [
+     "France",
+     "j"
+    ],
+    [
+     "Germany",
+     "j"
+    ],
+    [
+     "Spain",
+     "o"
+    ],
+    [
+     "Italy",
+     "e"
+    ],
+    [
+     "Japan",
+     "y"
+    ],
+    [
+     "China",
+     "y"
+    ],
+    [
+     "Brazil",
+     "y"
+    ],
+    [
+     "Canada",
+     "j"
+    ],
+    [
+     "Egypt",
+     "n"
+    ],
+    [
+     "Russia",
+     "m"
+    ],
+    [
+     "Poland",
+     "s"
+    ],
+    [
+     "Sweden",
+     "r"
+    ],
+    [
+     "Norway",
+     "j"
+    ],
+    [
+     "Greece",
+     "g"
+    ],
+    [
+     "Denmark",
+     "j"
+    ],
+    [
+     "Kenya",
+     "n"
+    ],
+    [
+     "Peru",
+     "o"
+    ],
+    [
+     "Chile",
+     "s"
+    ],
+    [
+     "Cuba",
+     "m"
+    ],
+    [
+     "Iran",
+     "e"
+    ],
+    [
+     "Iraq",
+     "e"
+    ],
+    [
+     "Ireland",
+     "e"
+    ],
+    [
+     "Portugal",
+     "g"
+    ],
+    [
+     "Vietnam",
+     "t"
+    ],
+    [
+     "Thailand",
+     "t"
+    ],
+    [
+     "Nigeria",
+     "n"
+    ],
+    [
+     "Australia",
+     "e"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 14.8,
+   "distinct answers": 12,
+   "wrong": [
+    [
+     "hammer",
+     "m"
+    ],
+    [
+     "saw",
+     "s"
+    ],
+    [
+     "drill",
+     "r"
+    ],
+    [
+     "wrench",
+     "n"
+    ],
+    [
+     "screwdriver",
+     "d"
+    ],
+    [
+     "shovel",
+     "s"
+    ],
+    [
+     "rake",
+     "r"
+    ],
+    [
+     "chisel",
+     "m"
+    ],
+    [
+     "ladder",
+     "l"
+    ],
+    [
+     "knife",
+     "n"
+    ],
+    [
+     "hoe",
+     "o"
+    ],
+    [
+     "sander",
+     "s"
+    ],
+    [
+     "clamp",
+     "r"
+    ],
+    [
+     "mallet",
+     "w"
+    ],
+    [
+     "pickaxe",
+     "p"
+    ],
+    [
+     "spade",
+     "d"
+    ],
+    [
+     "trowel",
+     "e"
+    ],
+    [
+     "sickle",
+     "s"
+    ],
+    [
+     "stapler",
+     "s"
+    ],
+    [
+     "vise",
+     "v"
+    ],
+    [
+     "lathe",
+     "l"
+    ],
+    [
+     "sledgehammer",
+     "m"
+    ],
+    [
+     "corkscrew",
+     "s"
+    ]
+   ]
+  }
+ },
+ "copy": {
+  "animal": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 100.0,
+   "distinct answers": 28,
+   "wrong": []
+  },
+  "color": {
+   "n": 30,
+   "right %": 100.0,
+   "distinct answers": 30,
+   "wrong": []
+  },
+  "country": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  },
+  "tool": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  }
+ },
+ "kind": {
+  "animal": {
+   "n": 27,
+   "right %": 92.6,
+   "distinct answers": 3,
+   "wrong": [
+    [
+     "bat",
+     "insect"
+    ],
+    [
+     "seal",
+     "seal"
+    ]
+   ]
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 78.6,
+   "distinct answers": 5,
+   "wrong": [
+    [
+     "grape",
+     "grape"
+    ],
+    [
+     "lime",
+     "citrus fruit"
+    ],
+    [
+     "kiwi",
+     "bird"
+    ],
+    [
+     "blueberry",
+     "berry"
+    ],
+    [
+     "grapefruit",
+     "grape"
+    ],
+    [
+     "blackberry",
+     "berry"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 76.7,
+   "distinct answers": 5,
+   "wrong": [
+    [
+     "violet",
+     "flower"
+    ],
+    [
+     "lavender",
+     "flower"
+    ],
+    [
+     "gold",
+     "metal"
+    ],
+    [
+     "silver",
+     "metal"
+    ],
+    [
+     "ivory",
+     "material"
+    ],
+    [
+     "khaki",
+     "clothing"
+    ],
+    [
+     "lilac",
+     "flower"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 85.2,
+   "distinct answers": 5,
+   "wrong": [
+    [
+     "Egypt",
+     "land"
+    ],
+    [
+     "Greece",
+     "city"
+    ],
+    [
+     "Chile",
+     "continent"
+    ],
+    [
+     "Cuba",
+     "island"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 77.8,
+   "distinct answers": 7,
+   "wrong": [
+    [
+     "ladder",
+     "ladder"
+    ],
+    [
+     "clamp",
+     "fastening"
+    ],
+    [
+     "sickle",
+     "weapon"
+    ],
+    [
+     "lathe",
+     "machine"
+    ],
+    [
+     "corkscrew",
+     "screw"
+    ],
+    [
+     "ruler",
+     "ruler"
+    ]
+   ]
+  }
+ },
+ "twice": {
+  "animal": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 96.4,
+   "distinct answers": 28,
+   "wrong": [
+    [
+     "raspberry",
+     "raspberry raspberries"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 100.0,
+   "distinct answers": 30,
+   "wrong": []
+  },
+  "country": {
+   "n": 27,
+   "right %": 96.3,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "Kenya",
+     "Kenya"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 100.0,
+   "distinct answers": 27,
+   "wrong": []
+  }
+ },
+ "spell": {
+  "animal": {
+   "n": 27,
+   "right %": 0.0,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "dog",
+     "d d o u r"
+    ],
+    [
+     "cat",
+     "c t"
+    ],
+    [
+     "horse",
+     "h e l e r"
+    ],
+    [
+     "cow",
+     "c n o m"
+    ],
+    [
+     "pig",
+     "p u r t u g a l"
+    ],
+    [
+     "goat",
+     "g o r n"
+    ],
+    [
+     "lion",
+     "l n e r"
+    ],
+    [
+     "tiger",
+     "t g e r"
+    ],
+    [
+     "bear",
+     "b e r e"
+    ],
+    [
+     "wolf",
+     "w o l l"
+    ],
+    [
+     "fox",
+     "f e n s e"
+    ],
+    [
+     "rabbit",
+     "r u r e"
+    ],
+    [
+     "rat",
+     "r t"
+    ],
+    [
+     "monkey",
+     "m e n o r"
+    ],
+    [
+     "elephant",
+     "e l l e"
+    ],
+    [
+     "whale",
+     "w a l"
+    ],
+    [
+     "dolphin",
+     "d l e r"
+    ],
+    [
+     "bat",
+     "b t u m"
+    ],
+    [
+     "squirrel",
+     "s u r e n"
+    ],
+    [
+     "camel",
+     "m r e l"
+    ],
+    [
+     "donkey",
+     "d o n d"
+    ],
+    [
+     "zebra",
+     "z e r e"
+    ],
+    [
+     "giraffe",
+     "g e r e"
+    ],
+    [
+     "kangaroo",
+     "k o r e n"
+    ],
+    [
+     "otter",
+     "o t u t"
+    ],
+    [
+     "seal",
+     "s l e"
+    ],
+    [
+     "beaver",
+     "b e w e"
+    ]
+   ]
+  },
+  "fruit": {
+   "n": 28,
+   "right %": 0.0,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "apple",
+     "a n e p"
+    ],
+    [
+     "banana",
+     "b o n g"
+    ],
+    [
+     "grape",
+     "g e r"
+    ],
+    [
+     "pear",
+     "p r e n"
+    ],
+    [
+     "peach",
+     "p e r e n"
+    ],
+    [
+     "plum",
+     "p l o n"
+    ],
+    [
+     "cherry",
+     "c r e n"
+    ],
+    [
+     "lemon",
+     "l e m e"
+    ],
+    [
+     "lime",
+     "l e m o n"
+    ],
+    [
+     "melon",
+     "m e n d"
+    ],
+    [
+     "kiwi",
+     "k i n k e"
+    ],
+    [
+     "strawberry",
+     "s t e r e"
+    ],
+    [
+     "blueberry",
+     "b r o w y"
+    ],
+    [
+     "raspberry",
+     "r y e t"
+    ],
+    [
+     "pineapple",
+     "p r e n"
+    ],
+    [
+     "apricot",
+     "a p e t o"
+    ],
+    [
+     "fig",
+     "i t e"
+    ],
+    [
+     "coconut",
+     "c o m e"
+    ],
+    [
+     "papaya",
+     "P e r u"
+    ],
+    [
+     "watermelon",
+     "m e r"
+    ],
+    [
+     "grapefruit",
+     "f e r l e"
+    ],
+    [
+     "pomegranate",
+     "p r o m e"
+    ],
+    [
+     "tangerine",
+     "t e n e"
+    ],
+    [
+     "nectarine",
+     "n e r e l"
+    ],
+    [
+     "cranberry",
+     "c n e r"
+    ],
+    [
+     "blackberry",
+     "b e r y"
+    ],
+    [
+     "guava",
+     "g u v e r"
+    ],
+    [
+     "lychee",
+     "l y e s"
+    ]
+   ]
+  },
+  "color": {
+   "n": 30,
+   "right %": 3.3,
+   "distinct answers": 29,
+   "wrong": [
+    [
+     "blue",
+     "b l a c k"
+    ],
+    [
+     "green",
+     "g e r e"
+    ],
+    [
+     "yellow",
+     "y e n"
+    ],
+    [
+     "purple",
+     "p r u o i s e"
+    ],
+    [
+     "pink",
+     "p r e n p e"
+    ],
+    [
+     "brown",
+     "r e d"
+    ],
+    [
+     "black",
+     "b a t"
+    ],
+    [
+     "white",
+     "w a r e"
+    ],
+    [
+     "gray",
+     "g r a l e t"
+    ],
+    [
+     "violet",
+     "v y o n"
+    ],
+    [
+     "indigo",
+     "i d e n"
+    ],
+    [
+     "crimson",
+     "r o m e n"
+    ],
+    [
+     "scarlet",
+     "r e s t"
+    ],
+    [
+     "turquoise",
+     "t o r e"
+    ],
+    [
+     "beige",
+     "b e e"
+    ],
+    [
+     "maroon",
+     "m r o n o m"
+    ],
+    [
+     "magenta",
+     "m g a n"
+    ],
+    [
+     "cyan",
+     "c n e r"
+    ],
+    [
+     "tan",
+     "t a n e r"
+    ],
+    [
+     "teal",
+     "t e l a n"
+    ],
+    [
+     "lavender",
+     "l a n e r"
+    ],
+    [
+     "gold",
+     "gold"
+    ],
+    [
+     "silver",
+     "s l e m a"
+    ],
+    [
+     "navy",
+     "n l u n"
+    ],
+    [
+     "ivory",
+     "i l o m e"
+    ],
+    [
+     "amber",
+     "m o n k e y"
+    ],
+    [
+     "khaki",
+     "k i l e"
+    ],
+    [
+     "lilac",
+     "l e w"
+    ],
+    [
+     "azure",
+     "a z r e l"
+    ]
+   ]
+  },
+  "country": {
+   "n": 27,
+   "right %": 0.0,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "France",
+     "f o r e"
+    ],
+    [
+     "Germany",
+     "H w e r d e n"
+    ],
+    [
+     "Spain",
+     "S e p e r"
+    ],
+    [
+     "Italy",
+     "il n e l e"
+    ],
+    [
+     "Japan",
+     "j i n e r"
+    ],
+    [
+     "China",
+     "ch y u"
+    ],
+    [
+     "Brazil",
+     "B b r e s"
+    ],
+    [
+     "Canada",
+     "c n a l"
+    ],
+    [
+     "Egypt",
+     "e m a n d"
+    ],
+    [
+     "Russia",
+     "r m o l"
+    ],
+    [
+     "Poland",
+     "P w r e"
+    ],
+    [
+     "Sweden",
+     "S m e l i"
+    ],
+    [
+     "Norway",
+     "n o l o n"
+    ],
+    [
+     "Greece",
+     "G h e o"
+    ],
+    [
+     "Denmark",
+     "d y n"
+    ],
+    [
+     "Kenya",
+     "k i n e l i n"
+    ],
+    [
+     "Peru",
+     "P r o n e"
+    ],
+    [
+     "Chile",
+     "H e l e n"
+    ],
+    [
+     "Cuba",
+     "C e r m a n y"
+    ],
+    [
+     "Iran",
+     "e r i n"
+    ],
+    [
+     "Iraq",
+     "i l l i"
+    ],
+    [
+     "Ireland",
+     "I r e n i"
+    ],
+    [
+     "Portugal",
+     "P r e l"
+    ],
+    [
+     "Vietnam",
+     "v n t"
+    ],
+    [
+     "Thailand",
+     "th e r e"
+    ],
+    [
+     "Nigeria",
+     "n l e n e"
+    ],
+    [
+     "Australia",
+     "A r e n t a m"
+    ]
+   ]
+  },
+  "tool": {
+   "n": 27,
+   "right %": 0.0,
+   "distinct answers": 27,
+   "wrong": [
+    [
+     "hammer",
+     "m a t"
+    ],
+    [
+     "saw",
+     "s w a n"
+    ],
+    [
+     "drill",
+     "d r e l"
+    ],
+    [
+     "wrench",
+     "w r e"
+    ],
+    [
+     "screwdriver",
+     "s o r d u r"
+    ],
+    [
+     "axe",
+     "a m e l"
+    ],
+    [
+     "shovel",
+     "s t r a w b e r"
+    ],
+    [
+     "rake",
+     "r a r"
+    ],
+    [
+     "chisel",
+     "c e n s e l"
+    ],
+    [
+     "ladder",
+     "l o m n"
+    ],
+    [
+     "knife",
+     "k o n t"
+    ],
+    [
+     "crowbar",
+     "r o n d o m"
+    ],
+    [
+     "hoe",
+     "h o m"
+    ],
+    [
+     "sander",
+     "s d e r"
+    ],
+    [
+     "clamp",
+     "l c l e"
+    ],
+    [
+     "mallet",
+     "m a l t h e"
+    ],
+    [
+     "pickaxe",
+     "p i n e t a m"
+    ],
+    [
+     "spade",
+     "s p a"
+    ],
+    [
+     "trowel",
+     "t o r e l"
+    ],
+    [
+     "hatchet",
+     "h t e r e"
+    ],
+    [
+     "sickle",
+     "s h i n"
+    ],
+    [
+     "stapler",
+     "s l e p a r"
+    ],
+    [
+     "vise",
+     "v e s t"
+    ],
+    [
+     "lathe",
+     "l i n g h e"
+    ],
+    [
+     "sledgehammer",
+     "s h e m a r"
+    ],
+    [
+     "corkscrew",
+     "c o m e s"
+    ],
+    [
+     "ruler",
+     "r e l u r"
+    ]
+   ]
+  }
+ }
+}
