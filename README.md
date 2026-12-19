@@ -27,15 +27,16 @@ These are displacements from the initial keys and values across all 30 layers. T
 
 ## Run the examples
 
-The pretrained prefix files are pending release on Hugging Face. Both demos require them. You can already [inspect the saved results](#inspect-the-evidence) or [train and export the prefixes](#reproduce-the-main-experiments).
-
-Use Python 3.12 on Linux. Put the accompanying Hugging Face prefix files in a directory called `huggingface` next to this repository, or pass `--prefixes /path/to/files`. The base model is a separate download. Run from the repository root.
+Use Python 3.12 on Linux. Run these commands from the repository root to cache the base model and download the [prefix files from Hugging Face](https://huggingface.co/stein-robotics/prefix-assembly-languages). The demos look for the prefixes in `../huggingface` by default. For another location, pass `--prefixes /path/to/files`.
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 hf download HuggingFaceTB/SmolLM2-135M-Instruct --revision 12fd25f77366fa6b3b4b768ec3050bf629380bac
+hf download stein-robotics/prefix-assembly-languages \
+  controller.json controller.safetensors machine.json machine.safetensors \
+  --local-dir ../huggingface
 python demo.py controller --cpu
 python demo.py controller --reverse --cpu
 python demo.py machine --cpu
