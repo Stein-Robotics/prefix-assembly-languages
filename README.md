@@ -109,3 +109,7 @@ After training, run `python export_prefixes.py ~/models/wsp-keep/skill ./prefixe
 The machine harness rebuilds state every eight cycles from model outputs. Reference execution sets length limits. The controller simulation takes its force from the generated action. A trajectory can match the reference exactly and still fall. These are development evaluations. No physical robot was used.
 
 The runnable code covers the two examples and their primary comparisons. The word experiments are included as results only. The paper also describes separate experiments on word scripts, visual perception, continuous operands and interventions.
+
+## License
+
+The code in this repository is licensed under the [Apache License, Version 2.0](LICENSE). The [learned prefixes](https://huggingface.co/stein-robotics/prefix-assembly-languages) are also available under Apache 2.0. The paper, base model and third-party dependencies retain their own licenses.
