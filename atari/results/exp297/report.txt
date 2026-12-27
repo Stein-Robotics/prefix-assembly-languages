@@ -1,0 +1,83 @@
+| Errors put in | Program | Starts | Mean, standard error | Points for / against | Stopped at the cap | Lines a decision | Wrong buttons, saved cells wrong, a 1,000 decisions |
+|---|---|---:|---:|---:|---:|---:|---:|
+| none | short20 | 48 | 11.38, 0.70 | 705 / 201 | 28 | 47 | 0.0, 0.0 |
+| none | lite | 30 | 7.73, 1.38 | 534 / 429 | 13 | 107 | 0.0, 0.0 |
+| none | track | 48 | 6.98, 0.98 | 790 / 622 | 25 | 199 | 0.0, 0.0 |
+| readings | short20 | 48 | 12.90, 0.56 | 935 / 390 | 19 | 52 | 0.0, 0.0 |
+| readings | lite | 30 | 8.60, 1.03 | 556 / 381 | 13 | 107 | 0.0, 0.0 |
+| readings | track | 48 | 8.38, 0.74 | 792 / 518 | 26 | 196 | 0.0, 0.0 |
+| writing | short20 | 48 | 10.42, 0.60 | 732 / 290 | 27 | 47 | 10.7, 11.6 |
+| writing | lite | 30 | 5.33, 1.67 | 550 / 540 | 10 | 111 | 25.3, 39.3 |
+| writing | track | 48 | 1.90, 1.21 | 846 / 884 | 9 | 225 | 50.5, 88.6 |
+| both | short20 | 48 | 10.12, 0.97 | 924 / 519 | 16 | 55 | 12.5, 11.6 |
+| both | lite | 30 | 8.10, 1.34 | 538 / 468 | 14 | 104 | 23.4, 39.4 |
+| both | track | 48 | 2.75, 1.33 | 799 / 874 | 14 | 209 | 46.4, 87.7 |
+
+| Errors put in | Program | Share of points won: mean of games, standard error | all points pooled | Games played to the end: number, mean score, standard error |
+|---|---|---:|---:|---:|
+| none | short20 | 76.1, 2.1 | 77.8 | 20, 15.50, 0.59 |
+| none | lite | 56.0, 1.9 | 55.5 | 17, 3.35, 1.65 |
+| none | track | 57.2, 1.5 | 55.9 | 23, 1.91, 1.17 |
+| readings | short20 | 71.5, 1.3 | 70.6 | 29, 11.41, 0.69 |
+| readings | lite | 60.3, 1.5 | 59.3 | 17, 4.76, 0.91 |
+| readings | track | 61.9, 1.5 | 60.5 | 22, 5.18, 1.03 |
+| writing | short20 | 71.2, 2.1 | 71.6 | 21, 12.29, 0.80 |
+| writing | lite | 50.5, 1.4 | 50.5 | 20, 0.10, 1.36 |
+| writing | track | 48.9, 1.2 | 48.9 | 39, -1.10, 0.97 |
+| both | short20 | 65.8, 1.7 | 64.0 | 32, 7.75, 1.19 |
+| both | lite | 53.2, 1.7 | 53.5 | 16, 3.06, 1.42 |
+| both | track | 47.6, 1.4 | 47.8 | 34, -1.76, 1.18 |
+
+| Errors put in | track less short20, start by start | standard error | 95% interval | starts where it is ahead / level / behind |
+|---|---:|---:|---:|---:|
+| none | -4.40 | 1.48 | -7.37 to -1.42 | 18 / 3 / 27 |
+| readings | -4.52 | 0.76 | -6.04 to -3.00 | 9 / 2 / 37 |
+| writing | -8.52 | 1.27 | -11.08 to -5.96 | 7 / 1 / 40 |
+| both | -7.38 | 1.28 | -9.95 to -4.80 | 8 / 1 / 39 |
+
+| Errors put in | lite less short20, start by start | standard error | 95% interval | starts where it is ahead / level / behind |
+|---|---:|---:|---:|---:|
+| none | -4.30 | 1.95 | -8.21 to -0.39 | 14 / 0 / 16 |
+| readings | -4.37 | 0.91 | -6.19 to -2.54 | 5 / 3 / 22 |
+| writing | -5.03 | 1.96 | -8.96 to -1.10 | 12 / 0 / 18 |
+| both | -1.80 | 1.27 | -4.33 to 0.73 | 12 / 3 / 15 |
+
+| pong-short20: share of points won, arm less `none`, start by start | difference in points of share | standard error | starts |
+|---|---:|---:|---:|
+| readings | -4.6 | 2.7 | 48 |
+| writing | -4.9 | 3.1 | 48 |
+| both | -10.3 | 2.7 | 48 |
+
+| pong-track: share of points won, arm less `none`, start by start | difference in points of share | standard error | starts |
+|---|---:|---:|---:|
+| readings | 4.7 | 1.9 | 48 |
+| writing | -8.3 | 1.6 | 48 |
+| both | -9.6 | 2.0 | 48 |
+
+| pong-lite: share of points won, arm less `none`, start by start | difference in points of share | standard error | starts |
+|---|---:|---:|---:|
+| readings | 4.3 | 2.0 | 30 |
+| writing | -5.5 | 2.4 | 30 |
+| both | -2.8 | 2.5 | 30 |
+
+| Errors put in | share of points won, track less short20, start by start | standard error | starts |
+|---|---:|---:|---:|
+| none | -18.9 | 2.8 | 48 |
+| readings | -9.6 | 1.9 | 48 |
+| writing | -22.4 | 2.3 | 48 |
+| both | -18.2 | 2.1 | 48 |
+
+| Errors put in | Program | Games ended before the cap | of |
+|---|---|---:|---:|
+| none | short20 | 20 | 48 |
+| none | lite | 17 | 30 |
+| none | track | 23 | 48 |
+| readings | short20 | 29 | 48 |
+| readings | lite | 17 | 30 |
+| readings | track | 22 | 48 |
+| writing | short20 | 21 | 48 |
+| writing | lite | 20 | 30 |
+| writing | track | 39 | 48 |
+| both | short20 | 32 | 48 |
+| both | lite | 16 | 30 |
+| both | track | 34 | 48 |

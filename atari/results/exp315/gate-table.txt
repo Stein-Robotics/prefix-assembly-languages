@@ -1,0 +1,15 @@
+gate: starts 32100 to 32243; crossings (standard error) | less old:, paired | hits a game | chicken wrong % | test fires a game | lane row wrong % | ahead not on a car % | beside not on a car % | UP %
+  old:                               x1 26.02 (0.17) | +0.00 (0.00) | 19.2 | 14.3 | 152 | 16.0 | 6.8 | 74.9 | 83
+  way-m9:                            x1 27.50 (0.14) | +1.48 (0.20) | 13.9 | 12.3 | 129 | 14.2 | 6.6 | 75.0 | 82
+gate: starts 32100 to 32147; crossings (standard error) | less old:, paired | hits a game | chicken wrong % | test fires a game | lane row wrong % | ahead not on a car % | beside not on a car % | UP %
+  old:                               x1 26.06 (0.28) | +0.00 (0.00) | 18.8 | 14.7 | 157 | 16.3 | 6.8 | 75.0 | 83
+  way-m9:                            x1 27.98 (0.20) | +1.92 (0.31) | 12.9 | 12.2 | 128 | 14.0 | 6.4 | 74.9 | 82
+gate: starts 32100 to 32111; crossings (standard error) | less old:, paired | hits a game | chicken wrong % | test fires a game | lane row wrong % | ahead not on a car % | beside not on a car % | UP %
+  old:                               x1 26.17 (0.58) | +0.00 (0.00) | 19.6 | 15.2 | 159 | 17.0 | 6.8 | 75.5 | 84
+  way-m9:                            x1 27.75 (0.39) | +1.58 (0.68) | 13.8 | 12.3 | 129 | 14.2 | 6.7 | 75.0 | 82
+gate: starts 32112 to 32243; crossings (standard error) | less old:, paired | hits a game | chicken wrong % | test fires a game | lane row wrong % | ahead not on a car % | beside not on a car % | UP %
+  old:                               x1 26.01 (0.17) | +0.00 (0.00) | 19.2 | 14.2 | 151 | 15.9 | 6.8 | 74.9 | 83
+  way-m9:                            x1 27.48 (0.15) | +1.47 (0.21) | 13.9 | 12.3 | 129 | 14.2 | 6.6 | 75.0 | 82
+gate: starts 32112 to 32147; crossings (standard error) | less old:, paired | hits a game | chicken wrong % | test fires a game | lane row wrong % | ahead not on a car % | beside not on a car % | UP %
+  old:                               x1 26.03 (0.33) | +0.00 (0.00) | 18.6 | 14.5 | 157 | 16.1 | 6.8 | 74.8 | 82
+  way-m9:                            x1 28.06 (0.24) | +2.03 (0.35) | 12.6 | 12.1 | 128 | 13.9 | 6.3 | 74.8 | 82

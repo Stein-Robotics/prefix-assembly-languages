@@ -1,0 +1,61 @@
+{
+ "name": "paper304",
+ "about": "arcade53 and, ON PAPER, the operations of notes/visual-language-v2.md section 4 (exp304). Nothing here was trained or run by the model except the ops of arcade53, `look`, one-digit `take` and `save` in their older forms. A place (80 steps each way) is written as the reader's two digits (exp305 `pd`): `tokens` = v2's cost of the line plus one for every place written in it. `tokens_word` = v2's own costs, a place as one token.",
+ "ops": {
+  "add": {"args": ["to", "in", "in"], "tokens": 13},
+  "times": {"args": ["to", "in", "in"], "tokens": 13},
+  "flip": {"args": ["to", "in"], "tokens": 10},
+  "size": {"args": ["to", "in"], "tokens": 10},
+  "quarter": {"args": ["to", "in"], "tokens": 10},
+  "set": {"args": ["to", "any"], "tokens": 8, "tokens_word": 6},
+  "jpos": {"args": ["in", "label"], "tokens": 11},
+  "jnot": {"args": ["in", "label"], "tokens": 11, "lowered_to": "jpos"},
+  "min": {"args": ["to", "in", "in"], "tokens": 13},
+  "max": {"args": ["to", "in", "in"], "tokens": 13},
+  "near": {"args": ["to", "in", "in"], "tokens": 13},
+  "gap": {"args": ["to", "place", "place"], "tokens": 17, "tokens_word": 13},
+  "move": {"args": ["to", "place", "in"], "tokens": 17, "tokens_word": 13},
+  "look": {"args": ["to", "word", "place", "place", "place", "place"], "tokens": 99, "tokens_word": 95},
+  "take": {"args": ["to", "word", "word", "in"], "tokens": 9, "tokens_word": 8},
+  "jnone": {"args": ["any", "label"], "tokens": 12, "tokens_word": 11},
+  "save": {"args": ["any", "word"], "tokens": 9, "tokens_word": 7, "saves": true},
+  "press": {"args": ["word"], "tokens": 3, "ends": true},
+  "look8": {"args": ["to", "word", "in", "in", "in", "in", "in", "in", "in", "in"], "tokens": 99},
+  "digit": {"args": ["to", "word", "word", "word", "in"], "tokens": 6}
+ },
+ "notes": {
+  "look": "one thing listed 89 (words 85); 5 for each further thing, three at most: the figure here is the upper bound with three",
+  "look8": "look with each bound as two digit cells; only in freeway-digit.pal",
+  "digit": "today's take, one digit of the k-th thing; only in freeway-digit.pal",
+  "set, save, jnone, opening cell": "counted as if they held a place; a number is one or two tokens less",
+  "gap, move, set, save": "a value stands twice in the written line, so a place adds two",
+  "jnone": "v2 section 4; min and max: exp295, in the book only"
+ },
+ "roles": {
+  "take": "take",
+  "difference": "gap",
+  "move": "move"
+ },
+ "jump_above_0": "jpos",
+ "opposites": [
+  ["jpos", "jnot"]
+ ],
+ "end": "end",
+ "opening_tokens": 3,
+ "tokens_per_opening_cell": 4,
+ "tokens_per_opening_cell_word": 3,
+ "places": 80,
+ "numbers": [-179, -149, -124, -103, -86, -72, -60, -50, -42, -35, -29, -24, -20, -17, -14, -12, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 17, 20, 24, 29, 35, 42, 50, 60, 72, 86, 103, 124, 149, 179],
+ "limits": {
+  "lines": 96,
+  "cells": 48
+ },
+ "practised": {
+  "checkpoint": "exp264 i",
+  "lines": [45, 90],
+  "page_tokens": 1250,
+  "read_reach": 900,
+  "loops": false,
+  "why": "exp268: scores hold with 400 extra tokens (pages of about 1,000 to 1,250) and collapse with 800. Read reach: Freeway's furthest reads, 1.4% wrong"
+ }
+}

@@ -1,0 +1,61 @@
+
+######## step3000
+AGAIN, the same answers: {'old': '539 of 539', 'new': '959 of 959', 'edge': '291 of 291', 'ahead': '600 of 600', 'beside': '600 of 600', 'slid': '192 of 192', 'tall': '573 of 573', 'lane': '573 of 573', 'lanecut': '573 of 573', 'hen program': '600 of 600', 'hen digit': '600 of 600'}
+1  on it, a twin outside        81.1 (326 of 402) | new cases  77.4 (476 of 615)
+2  none on an empty field       68.7 (178 of 259)
+3  false none                    6.6 (30 of 454) | new cases   7.6 (53 of 700)
+4  next line's name wrong        0.0 (0 of 539)
+6  pages without a wrong word   93.7 (281 of 300) | new cases  95.8 (482 of 503)
+A  thing 0 to 1 pixel inside: on it  62.2 (181 of 291) false none  20.3 (59 of 291)
+B  Freeway ahead, 0 rows inside  61.7 (92 of 149) | never practised  47.8 (44 of 92) | the rest  84.2 (48 of 57) | another car within 2 rows outside  61.1 (88 of 144) | none so near  80.0 (4 of 5) | lane 4  12.5 (2 of 16) | others  67.7 (90 of 133) {'on': 92, 'car': 25, 'hen or place': 10, 'none': 22}
+B  Freeway ahead, 1 rows inside  83.0 (146 of 176) | never practised - | the rest  83.0 (146 of 176) | another car within 2 rows outside  80.5 (120 of 149) | none so near  96.3 (26 of 27) | lane 4  31.2 (5 of 16) | others  88.1 (141 of 160) {'car': 15, 'on': 146, 'hen or place': 7, 'none': 8}
+   2 rows and more              98.2 (220 of 224)
+C  none, a fitting thing within 8 pixels outside  61.3 (114 of 186) | under 2 pixels: no such item here; in E's empty halves  20.8 (25 of 120) | E, 2 to 8 pixels  45.1 (101 of 224)
+   none, no fitting thing within 8 pixels  79.7 (126 of 158)
+D  none, Freeway's empty field beside  33.9 (137 of 404) {'none': 137, 'the chicken': 192, 'a car': 65, 'place': 10}
+E  both questions of a pair right  35.7 (214 of 600) | in and out  27.3 (94 of 344) | neighbour  46.9 (120 of 256) | the thing inside  72.5 (621 of 856) false none  10.9 (93 of 856) | the empty halves  36.6 (126 of 344)
+   both answers the same thing (the border did not matter)  28.7 (172 of 600)
+   thing 0 to 1 pixels inside:  56.2 (73 of 130) | empty, nearest 0 to 1 outside:  17.2 (11 of 64)
+   thing 1 to 2.6 pixels inside:  67.1 (210 of 313) | empty, nearest 1 to 2.6 outside:  30.0 (33 of 110)
+   thing 2.6 to 5.2 pixels inside:  82.2 (258 of 314) | empty, nearest 2.6 to 5.2 outside:  41.3 (50 of 121)
+   thing 5.2 to 9 pixels inside:  80.8 (80 of 99) | empty, nearest 5.2 to 9 outside:  65.3 (32 of 49)
+
+######## step1000
+1  on it, a twin outside        80.1 (322 of 402) | new cases  72.5 (445 of 614)
+2  none on an empty field       72.5 (187 of 258)
+3  false none                    9.9 (45 of 454) | new cases  14.3 (100 of 699)
+4  next line's name wrong        0.0 (0 of 538)
+6  pages without a wrong word   92.7 (278 of 300) | new cases  94.4 (475 of 503)
+A  thing 0 to 1 pixel inside: on it  62.9 (183 of 291) false none  23.0 (67 of 291)
+B  Freeway ahead, 0 rows inside  63.1 (94 of 149) | never practised  48.9 (45 of 92) | the rest  86.0 (49 of 57) | another car within 2 rows outside  62.5 (90 of 144) | none so near  80.0 (4 of 5) | lane 4  18.8 (3 of 16) | others  68.4 (91 of 133) {'on': 94, 'car': 28, 'none': 21, 'hen or place': 6}
+B  Freeway ahead, 1 rows inside  80.1 (141 of 176) | never practised - | the rest  80.1 (141 of 176) | another car within 2 rows outside  77.9 (116 of 149) | none so near  92.6 (25 of 27) | lane 4  37.5 (6 of 16) | others  84.4 (135 of 160) {'car': 17, 'on': 141, 'hen or place': 11, 'none': 7}
+   2 rows and more              95.5 (214 of 224)
+C  none, a fitting thing within 8 pixels outside  65.8 (121 of 184) | under 2 pixels: no such item here; in E's empty halves  30.0 (36 of 120) | E, 2 to 8 pixels  58.9 (132 of 224)
+   none, no fitting thing within 8 pixels  82.9 (131 of 158)
+D  none, Freeway's empty field beside  42.1 (170 of 404) {'none': 170, 'the chicken': 168, 'a car': 60, 'place': 6}
+E  both questions of a pair right  39.5 (237 of 600) | in and out  34.3 (118 of 344) | neighbour  46.5 (119 of 256) | the thing inside  69.9 (598 of 856) false none  13.1 (112 of 856) | the empty halves  48.8 (168 of 344)
+   both answers the same thing (the border did not matter)  20.8 (125 of 600)
+   thing 0 to 1 pixels inside:  55.4 (72 of 130) | empty, nearest 0 to 1 outside:  28.1 (18 of 64)
+   thing 1 to 2.6 pixels inside:  64.2 (201 of 313) | empty, nearest 1 to 2.6 outside:  41.8 (46 of 110)
+   thing 2.6 to 5.2 pixels inside:  78.7 (247 of 314) | empty, nearest 2.6 to 5.2 outside:  57.0 (69 of 121)
+   thing 5.2 to 9 pixels inside:  78.8 (78 of 99) | empty, nearest 5.2 to 9 outside:  71.4 (35 of 49)
+
+######## step2000
+1  on it, a twin outside        80.8 (325 of 402) | new cases  76.4 (470 of 615)
+2  none on an empty field       70.7 (183 of 259)
+3  false none                    8.1 (37 of 454) | new cases   8.6 (60 of 699)
+4  next line's name wrong        0.0 (0 of 538)
+6  pages without a wrong word   96.3 (289 of 300) | new cases  96.0 (483 of 503)
+A  thing 0 to 1 pixel inside: on it  65.3 (190 of 291) false none  21.0 (61 of 291)
+B  Freeway ahead, 0 rows inside  63.1 (94 of 149) | never practised  47.8 (44 of 92) | the rest  87.7 (50 of 57) | another car within 2 rows outside  62.5 (90 of 144) | none so near  80.0 (4 of 5) | lane 4  12.5 (2 of 16) | others  69.2 (92 of 133) {'on': 94, 'car': 28, 'none': 22, 'hen or place': 5}
+B  Freeway ahead, 1 rows inside  80.7 (142 of 176) | never practised - | the rest  80.7 (142 of 176) | another car within 2 rows outside  78.5 (117 of 149) | none so near  92.6 (25 of 27) | lane 4  37.5 (6 of 16) | others  85.0 (136 of 160) {'car': 13, 'on': 142, 'hen or place': 11, 'none': 10}
+   2 rows and more              97.3 (218 of 224)
+C  none, a fitting thing within 8 pixels outside  63.8 (118 of 185) | under 2 pixels: no such item here; in E's empty halves  26.7 (32 of 120) | E, 2 to 8 pixels  52.7 (118 of 224)
+   none, no fitting thing within 8 pixels  81.6 (129 of 158)
+D  none, Freeway's empty field beside  44.3 (179 of 404) {'none': 179, 'the chicken': 157, 'a car': 63, 'place': 5}
+E  both questions of a pair right  39.2 (235 of 600) | in and out  30.5 (105 of 344) | neighbour  50.8 (130 of 256) | the thing inside  72.9 (624 of 856) false none  10.6 (91 of 856) | the empty halves  43.6 (150 of 344)
+   both answers the same thing (the border did not matter)  23.0 (138 of 600)
+   thing 0 to 1 pixels inside:  56.9 (74 of 130) | empty, nearest 0 to 1 outside:  23.4 (15 of 64)
+   thing 1 to 2.6 pixels inside:  68.7 (215 of 313) | empty, nearest 1 to 2.6 outside:  33.6 (37 of 110)
+   thing 2.6 to 5.2 pixels inside:  81.2 (255 of 314) | empty, nearest 2.6 to 5.2 outside:  51.2 (62 of 121)
+   thing 5.2 to 9 pixels inside:  80.8 (80 of 99) | empty, nearest 5.2 to 9 outside:  73.5 (36 of 49)

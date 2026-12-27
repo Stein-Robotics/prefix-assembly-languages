@@ -1,0 +1,33 @@
+looks with a car in the field | step3000: on the car meant / none / another car / elsewhere, % | step 2,000 | change (paired standard error, one look a frame)
+all                                566 | 94 / 3 / 2 / 1 | 88 / 3 / 4 / 5 | -5.7 (1.3) | 43 lost, 11 gained
+  lane 0                            45 | 98 / 0 / 0 / 2 | 93 / 0 / 0 / 7 | -4.4 (3.1) | 2 lost, 0 gained
+  lane 1                            44 | 100 / 0 / 0 / 0 | 93 / 0 / 0 / 7 | -6.8 (3.8) | 3 lost, 0 gained
+  lane 2                            54 | 94 / 6 / 0 / 0 | 80 / 15 / 2 / 4 | -14.8 (4.8) | 8 lost, 0 gained
+  lane 3                            55 | 100 / 0 / 0 / 0 | 100 / 0 / 0 / 0 | +0.0 (0.0) | 0 lost, 0 gained
+  lane 4                            62 | 68 / 15 / 13 / 5 | 81 / 2 / 8 / 10 | +12.9 (5.3) | 2 lost, 10 gained
+  lane 5                            47 | 96 / 4 / 0 / 0 | 91 / 4 / 0 / 4 | -4.3 (2.9) | 2 lost, 0 gained
+  lane 6                            45 | 93 / 2 / 4 / 0 | 91 / 2 / 7 / 0 | -2.2 (2.2) | 1 lost, 0 gained
+  lane 7                            44 | 100 / 0 / 0 / 0 | 98 / 2 / 0 / 0 | -2.3 (2.2) | 1 lost, 0 gained
+  lane 8                            78 | 94 / 4 / 3 / 0 | 92 / 6 / 0 / 1 | -1.3 (2.2) | 2 lost, 1 gained
+  lane 9                            92 | 100 / 0 / 0 / 0 | 76 / 1 / 13 / 10 | -23.9 (4.4) | 22 lost, 0 gained
+  height 3                           4 | 75 / 0 / 0 / 25 | 50 / 0 / 0 / 50 | -25.0 (21.7) | 1 lost, 0 gained
+  height 4                          99 | 96 / 2 / 2 / 0 | 89 / 5 / 3 / 3 | -7.1 (2.6) | 7 lost, 0 gained
+  height 5                          87 | 97 / 2 / 1 / 0 | 97 / 2 / 0 / 1 | +0.0 (1.6) | 1 lost, 1 gained
+  height 6                          87 | 98 / 2 / 0 / 0 | 92 / 2 / 0 / 6 | -5.7 (3.0) | 6 lost, 1 gained
+  height 7                         289 | 92 / 4 / 3 / 1 | 85 / 3 / 6 / 5 | -6.6 (2.1) | 28 lost, 9 gained
+  middle 0                          13 | 92 / 0 / 0 / 8 | 69 / 8 / 0 / 23 | -23.1 (11.7) | 3 lost, 0 gained
+  middle 1                         102 | 96 / 2 / 2 / 0 | 91 / 4 / 3 / 2 | -4.9 (2.1) | 5 lost, 0 gained
+  middle 2                         389 | 93 / 4 / 3 / 1 | 92 / 4 / 2 / 3 | -1.0 (1.3) | 15 lost, 11 gained
+  middle 3                          62 | 100 / 0 / 0 / 0 | 68 / 0 / 19 / 13 | -32.3 (5.9) | 20 lost, 0 gained
+  edge -2                            3 | 100 / 0 / 0 / 0 | 67 / 0 / 0 / 33 | -33.3 (27.2) | 1 lost, 0 gained
+  edge -1                          100 | 95 / 2 / 2 / 1 | 88 / 5 / 3 / 4 | -7.0 (2.6) | 7 lost, 0 gained
+  edge 0                           335 | 93 / 3 / 3 / 1 | 93 / 2 / 2 / 4 | -0.6 (1.5) | 13 lost, 11 gained
+  edge 1                           128 | 95 / 4 / 1 / 0 | 78 / 5 / 9 / 7 | -17.2 (3.3) | 22 lost, 0 gained
+  out -4                           282 | 97 / 1 / 1 / 0 | 87 / 2 / 5 / 5 | -10.3 (1.9) | 30 lost, 1 gained
+  out -3                            91 | 96 / 3 / 1 / 0 | 90 / 5 / 0 / 4 | -5.5 (2.8) | 6 lost, 1 gained
+  out -2                           193 | 89 / 6 / 4 / 2 | 90 / 4 / 3 / 4 | +1.0 (2.1) | 7 lost, 9 gained
+  cut False                        525 | 96 / 2 / 2 / 1 | 91 / 1 / 3 / 4 | -4.2 (1.3) | 33 lost, 11 gained
+  cut True                          41 | 73 / 20 / 5 / 2 | 49 / 32 / 10 / 10 | -24.4 (6.7) | 10 lost, 0 gained
+  lost 3 or more: lane 2, height 4  10 | 100 / 0 / 0 / 0 | 60 / 20 / 0 / 20 | -40.0 (15.5) | 4 lost, 0 gained
+  lost 3 or more: lane 2, height 7  29 | 93 / 7 / 0 / 0 | 79 / 17 / 3 / 0 | -13.8 (6.4) | 4 lost, 0 gained
+  lost 3 or more: lane 9, height 7  62 | 100 / 0 / 0 / 0 | 68 / 0 / 19 / 13 | -32.3 (5.9) | 20 lost, 0 gained

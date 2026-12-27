@@ -1,0 +1,92 @@
+  1  look pad
+  2  take py1 3
+  3  take py2 4
+  4  look ball
+  5  take bx1 1
+  6  take bx2 2
+  7  take by1 3
+  8  take by2 4
+  9  set slot 2
+ 10  add there by1 py1
+ 11  add there there was1
+ 12  add there there pwas1
+ 13  add there there 1
+ 14  jnot there 89
+ 15  flip t was1
+ 16  add t1 by1 t
+ 17  times vel t1 10
+ 18  flip t was2
+ 19  add t1 by2 t
+ 20  add vel vel t1
+ 21  add t vel -2
+ 22  jnot t 24
+ 23  set vel 2
+ 24  add t vel 3
+ 25  jpos t 27
+ 26  set vel -2
+ 27  flip t bx1
+ 28  add t1 t 7
+ 29  times lead t1 10
+ 30  flip t bx2
+ 31  add lead lead t
+ 32  times lead lead 2
+ 33  add t lead -20
+ 34  jnot t 36
+ 35  set lead 20
+ 36  add t lead 1
+ 37  jpos t 39
+ 38  set lead 0
+ 39  times shift lead vel
+ 40  add t1 by1 -1
+ 41  times top t1 10
+ 42  add t1 by2 -3
+ 43  add top top t1
+ 44  times top top 2
+ 45  add over top shift
+ 46  jnot over 48
+ 47  set over 0
+ 48  flip t over
+ 49  add shift shift t
+ 50  flip t over
+ 51  add shift shift t
+ 52  flip t by1
+ 53  add t1 t 7
+ 54  times room t1 10
+ 55  flip t by2
+ 56  add t1 t 4
+ 57  add room room t1
+ 58  times room room 2
+ 59  flip t shift
+ 60  add over room t
+ 61  jnot over 63
+ 62  set over 0
+ 63  add shift shift over
+ 64  add shift shift over
+ 65  flip t py1
+ 66  add t1 by1 t
+ 67  times err t1 10
+ 68  flip t py2
+ 69  add t1 by2 t
+ 70  add err err t1
+ 71  times err err 2
+ 72  add err err shift
+ 73  flip t pwas1
+ 74  add t1 py1 t
+ 75  times slide t1 10
+ 76  flip t pwas2
+ 77  add t1 py2 t
+ 78  add slide slide t1
+ 79  times slide slide 2
+ 80  flip t slide
+ 81  add err err t
+ 82  set slot 1
+ 83  add t err 3
+ 84  jnot t 89
+ 85  set slot 2
+ 86  add t err -2
+ 87  jnot t 89
+ 88  set slot 3
+ 89  save by1 was1
+ 90  save by2 was2
+ 91  save py1 pwas1
+ 92  save py2 pwas2

@@ -4,6 +4,13 @@ A programmer can choose both the operations a language provides and the way a pr
 
 This repository accompanies *Prefix Assembly Languages* by Mike Fink, Stein Robotics. It contains two working examples for SmolLM2-135M-Instruct, the research scripts for the machine, feedback controller and text interpreter, and selected development results. We trained the prefix parameters without fine-tuning any model weights.
 
+## Studies in this repository
+
+| Date | Study | Where |
+|---|---|---|
+| 19 December 2026 | [Prefix Assembly Languages](https://steinrobotics.no/research/prefix-assembly/): register programs, behavior scripts and feedback controllers for SmolLM2-135M | This folder. The rest of this README describes it |
+| 27 December 2026 | [One Prefix Assembly Language for Three Atari Games](https://steinrobotics.no/research/pal-atari/): programs for Freeway, Pong and Skiing that SmolVLM-256M runs from the game screen | [`atari/`](atari/), with its own README |
+
 ## Compile one controller rule
 
 When a pole leans slightly to the right and has no angular velocity, the first demo applies a force of +3 N. The program expresses that decision in one line.

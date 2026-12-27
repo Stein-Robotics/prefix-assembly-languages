@@ -1,0 +1,295 @@
+# exp315: freeway-lanecut-lines.pal (played by the model in exp310: 26.75 crossings) with two changes on page `decide`:
+# a move of the car ahead against its lane's direction counts as 0 (rows L6 to W3), and the car ahead is `near` or `meets me` within 9 pixels, not 8.
+# lines: way-m9
+# exp310: freeway-lanecut-guard.pal (the program that passed the gate) in lines the model has practised; the same play (scripts/exp310_page.py, check).
+# The field ahead lies on the lane ahead: rows c-3 to c+3, never below hy-2. 67 and 6 (rows HOLD) are two numbers of Freeway's layout.
+every 4
+page hen
+opens wt wu kt ku
+# my chicken, near its last place: rows hy-4 to hy+3, with a borrow or a carry; without a last place, or with one above row 10 (I am about to be back at the start), all rows
+jnot wt ALL
+add p1u wu -4
+set p1t wt
+add j p1u 1
+jpos j P1
+add p1u p1u 10
+add p1t p1t -1
+P1: add q1u wu 3
+set q1t wt
+add j q1u -9
+jnot j EYE
+add q1u q1u -10
+add q1t q1t 1
+jpos q1t EYE
+ALL: set p1t 0
+set p1u 0
+set q1t 7
+set q1u 9
+EYE: look yellow small rows p1t p1u q1t q1u cols 2 0 2 6
+digit ht 1 down 1
+digit hu 1 down 2
+# c, the row of the lane ahead, two digits kept from decision to decision. Freeway's own two numbers: the lowest lane is at row 67, lanes are 6 rows apart, the highest is held at 13
+jnot kt BOTTOM
+jnot ht KEEP
+add a ht -6
+jpos a BOTTOM
+# hy - c, tens first
+flip m kt
+add a ht m
+times a a 10
+flip m ku
+add m hu m
+add a a m
+# under 2: the next lane up; over 7: one lane down
+add j a -1
+jpos j DOWN
+add ku ku -6
+add j ku 1
+jpos j KEEP
+add ku ku 10
+add kt kt -1
+jpos kt KEEP
+set kt 1
+set ku 3
+jpos ku KEEP
+DOWN: add j a -7
+jnot j KEEP
+# 6 more on the last digit without passing 10 (the book has no 15): from 4 on, one ten more and 4 less
+add j ku -3
+jpos j CARRY
+add ku ku 6
+jpos ku KEEP
+CARRY: add ku ku -4
+add kt kt 1
+jpos kt KEEP
+BOTTOM: set kt 6
+set ku 7
+# the last row of the field: c+3
+KEEP: set bt kt
+add bu ku 3
+add j bu -9
+jnot j FIELD
+add bu bu -10
+add bt bt 1
+# but never below hy-2, so that the chicken itself is outside
+FIELD: flip m bt
+add a ht m
+times a a 10
+flip m bu
+add m hu m
+add a a m
+add a a -1
+jpos a SAVE
+set bt ht
+add bu hu -2
+add j bu 1
+jpos j SAVE
+add bu bu 10
+add bt bt -1
+SAVE: save ht wt
+save hu wu
+save kt kt
+save ku ku
+save bt bt
+save bu bu
+end
+page see
+opens wt wu kt ku bt bu was1 was2
+# not found, or at row 13 or above, where the last lane is behind me and the score's digits (small) would stand in the field ahead: nothing to ask
+add j wt -1
+times j j 10
+add j j wu
+add j j -3
+jnot j LOST
+# the car ahead: rows c-3 to the last row from page `hen`, all columns
+set tt kt
+add tu ku -3
+add j tu 1
+jpos j TOP
+add tu tu 10
+add tt tt -1
+TOP: look small rows tt tu bt bu cols 0 0 7 9
+digit ct 1 right 1
+digit cu 1 right 2
+digit dt 1 down 1
+digit du 1 down 2
+# nothing listed: far away
+add j ct 1
+jpos j S1
+set dy1 0
+set dr1 0
+set cu 0
+set dx1 103
+jpos dx1 E1
+# from the chicken, tens first, in pixels; its column is 2 3
+S1: add a ct -2
+times a a 10
+add b cu -3
+add a a b
+times dx1 a 2
+flip m wt
+add a dt m
+times a a 10
+flip m wu
+add b du m
+add a a b
+# a step down is 2.6 pixels: 3, not freeway-digit's 2 (exact eyes, 9 starts: 29.2 against 27.7 crossings)
+times dy1 a 3
+# its move since the decision before, from the last digits
+flip m was1
+add dr1 cu m
+times dr1 dr1 2
+# the car beside (E1): rows hy-1 to hy+3 (further down it cannot reach me, so its place down is not needed), and the columns cars come from: right of me down to row 39, left of me from row 40 on
+E1: add p2u wu -1
+set p2t wt
+add j p2u 1
+jpos j P3
+add p2u p2u 10
+add p2t p2t -1
+P3: add q2u wu 3
+set q2t wt
+add j q2u -9
+jnot j Q3
+add q2u q2u -10
+add q2t q2t 1
+Q3: add j wt -3
+jpos j LEFT
+set lt 2
+set lu 6
+set rt 7
+set ru 9
+jpos ru ASK
+LEFT: set lt 0
+set lu 0
+set rt 2
+set ru 0
+ASK: look small rows p2t p2u q2t q2u cols lt lu rt ru
+digit ct 1 right 1
+digit cv 1 right 2
+add j ct 1
+jpos j S2
+set dr2 0
+set cv 0
+set dx2 103
+jpos dx2 E2
+S2: add a ct -2
+times a a 10
+add b cv -3
+add a a b
+times dx2 a 2
+flip m was2
+add dr2 cv m
+times dr2 dr2 2
+# an answer within 5 pixels of my own column is outside the field: no car
+size m dx2
+add m m -5
+jpos m E2
+set dr2 0
+set cv 0
+set dx2 103
+E2: save dx1 dx1
+save dy1 dy1
+save dr1 dr1
+save cu was1
+save dx2 dx2
+save dr2 dr2
+save cv was2
+LOST: end
+page decide
+opens dx1 dy1 dr1 dx2 dr2 kt
+set dy2 0
+# from here on the rows of lookout-prims.pal as exp264 lowers them; the drift comes doubled (pixels), so it wraps at 20
+L2: set up 1
+set stay 1
+set drift dr1
+add t drift -10
+jnot t L3
+add drift drift -20
+L3: add t drift 12
+jpos t L4
+add drift drift 20
+L4: add t drift -4
+jnot t L5
+set drift 4
+L5: add t drift 5
+jpos t L6
+set drift -4
+# the cars above row 40 go left, the ones below it right
+L6: add t kt -3
+jpos t W1
+jnot drift W3
+set drift 0
+jnot drift W3
+W1: jpos drift W3
+set drift 0
+W3: flip rise dy1
+add enter rise -9
+add t enter -8
+jnot t L7
+set enter 8
+L7: add t enter 1
+jpos t L8
+set enter 0
+L8: times move drift enter
+quarter move move
+add miss dx1 move
+size miss miss
+add t miss -9
+jpos t L9
+set up 0
+L9: add t rise -8
+jnot t L10
+set rise 8
+L10: add t rise 1
+jpos t L11
+set rise 0
+L11: times move drift rise
+quarter move move
+add miss dx1 move
+size miss miss
+add t miss -9
+jpos t L12
+set up 0
+L12: add near dx1 drift
+size near near
+add t dy1 9
+jpos t L13
+set near 103
+L13: add t near -9
+jpos t L14
+set stay 0
+L14: set drift dr2
+add t drift -10
+jnot t L15
+add drift drift -20
+L15: add t drift 12
+jpos t L16
+add drift drift 20
+L16: add t drift -4
+jnot t L17
+set drift 4
+L17: add t drift 5
+jpos t L18
+set drift -4
+L18: add near dx2 drift
+size near near
+set miss dx2
+size miss miss
+add t dy2 -8
+jnot t L19
+set near 103
+L19: add t dy2 -8
+jnot t L20
+set miss 103
+L20: add t near -8
+jpos t L21
+set stay 0
+L21: add t miss -8
+jpos t L22
+set up 0
+L22: set slot 0
+jnot up L23
+set slot 4
+L23: jpos stay L24
+set slot 4
+L24: end

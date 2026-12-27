@@ -1,0 +1,8 @@
+# What the scripts of this study import, at the versions installed on the computer that played the reported games (read 27 December 2026; Python 3.12.3, Linux).
+torch==2.15.0
+transformers==5.27.1
+safetensors==0.8.0
+huggingface_hub==2.7.0
+numpy==2.5.5
+pillow==13.0.0
+ale-py==0.12.1

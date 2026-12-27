@@ -1,0 +1,149 @@
+exp299: a field of view by number. Made-up scenes, 2,000 fixed cases; per cent. One training seed an arm.
+twinned = the target is there and at least one twin with its words stands outside the field. alone = no twin. empty = nothing with the words inside the field (`none` is right).
+
+1. By step (practised pairs, then unseen pairs)
+                            twinned  on it  in 2px  a twin   none | alone on | empty: none | plain wide: on, 2px | plain old: on, 2px
+look3000, own page, no field pract   732   6.1   4.1  47.5  17.5  81.2  19.2  76.4  67.8  74.7  62.4
+look3000, own page, no field unsee   291   8.9   5.5  31.3  44.3  64.6  42.6  67.9  60.7  75.0  67.9
+enc  step  1000           pract   732  57.1  39.8  16.5   1.9  82.1  17.2  79.3  60.9  78.8  57.6
+enc  step  1000           unsee   291  56.0  36.1  13.1   5.2  79.2  34.4  72.6  57.1  71.4  44.0
+enc  step  2000           pract   732  65.0  50.7  11.5   4.6  85.5  36.4  78.7  67.2  81.2  61.8
+enc  step  2000           unsee   291  63.9  50.5   8.9   8.9  85.4  55.7  71.4  61.9  77.4  63.1
+enc  step  4000           pract   732  69.3  53.4   8.7   5.9  83.8  43.7  77.6  63.8  80.6  65.9
+enc  step  4000           unsee   291  65.3  49.8   6.5  11.0  87.5  55.7  65.5  52.4  70.2  63.1
+enc  step  6000           pract   732  81.7  66.8   4.5   3.3  88.9  48.3  85.6  77.0  82.9  72.9
+enc  step  6000           unsee   291  78.0  67.0   4.5   4.5  85.4  54.1  73.8  60.7  84.5  73.8
+   enc: the stop rule at 2,000: on the thing meant 65.0, goes on
+   enc watch 500: on it 43.9, a twin 19.6, none when empty 27.9 (300 practised field cases)
+   enc watch 1500: on it 58.3, a twin 13.0, none when empty 23.3 (300 practised field cases)
+   enc watch 2500: on it 68.7, a twin 9.1, none when empty 27.9 (300 practised field cases)
+   enc watch 3000: on it 66.5, a twin 11.3, none when empty 37.2 (300 practised field cases)
+   enc watch 3500: on it 73.9, a twin 6.1, none when empty 53.5 (300 practised field cases)
+   enc watch 4500: on it 74.8, a twin 7.4, none when empty 37.2 (300 practised field cases)
+   enc watch 5000: on it 77.8, a twin 7.0, none when empty 65.1 (300 practised field cases)
+   enc watch 5500: on it 81.3, a twin 5.7, none when empty 46.5 (300 practised field cases)
+lm   step  1000           pract   732  10.8   6.7  46.2   0.1  81.2   6.6  74.1  57.5  75.9  53.5
+lm   step  1000           unsee   291  13.1   7.9  47.8   0.0  75.0   9.8  67.9  48.8  75.0  53.6
+lm   step  2000           pract   732  14.9  10.1  54.1   7.1  85.5  15.2  75.9  62.6  76.5  58.8
+lm   step  2000           unsee   291  15.1  12.0  41.2  12.4  72.9  26.2  64.3  52.4  73.8  57.1
+   lm: the stop rule at 2,000: on the thing meant 14.9, stopped
+   lm watch 500: on it 4.8, a twin 38.3, none when empty 18.6 (300 practised field cases)
+   lm watch 1500: on it 10.9, a twin 53.5, none when empty 7.0 (300 practised field cases)
+
+2. The last scored step, twinned cases of both sets, by what varies (n, on it, within 2 pixels, a twin taken, none)
+enc, step 6000
+   twins 1 to 2                            169  83.4  69.2   1.2   4.1
+   twins 3 to 6                            272  83.5  65.8   5.5   2.6
+   twins 7 to 10                           269  78.1  69.5   5.6   3.3
+   twins 11 or more                        313  78.9  64.2   4.5   4.5
+   a twin in the target's image token      144  63.9  43.8   9.0   3.5
+   no twin in its token                    879  83.4  70.6   3.8   3.6
+   nearest twin under 6 pixels outside     490  75.5  61.0   7.6   3.7
+   nearest twin 6 to 20 outside            367  84.7  74.1   2.5   3.8
+   nearest twin 20 or more outside         166  86.7  68.1   0.0   3.0
+   band 3 to 5 eightieths                  231  71.0  56.7  10.8   3.9
+   band 6 to 9                             205  81.0  64.4   4.9   1.0
+   band 10 to 24                           309  82.8  71.5   2.9   3.9
+   band 25 or more                         278  86.0  71.9   0.7   5.0
+   rows only                               434  82.9  69.8   3.2   3.9
+   columns only                            283  76.3  65.4   6.0   3.5
+   rows and columns                        306  81.4  64.1   4.9   3.3
+   a line crosses the target               296  78.7  57.1   8.8   4.7
+   no line crosses it                      727  81.4  70.8   2.8   3.2
+   target under 3 pixels inside            238  74.8  58.0   7.1   4.6
+   wide colours                            717  79.6  65.1   4.9   3.9
+   old colours                             306  83.0  70.9   3.6   2.9
+   a twin is clutter or a digit            190  79.5  65.3   4.2   6.3
+   target cut by the edge                  134  78.4  63.4   8.2   4.5
+   one word in the line                    161  78.3  64.0   5.0   6.2
+   two or more words                       862  81.1  67.4   4.4   3.1
+   not on it: 198 of 1023: none 37, on a twin 46, elsewhere 115; of the answers not on it, 110 lie inside the field asked
+   empty field: 212; answered a place in 106, on a twin outside in 68
+    0 pieces of text before the look (first 400 practised field cases):   305  84.6  74.1   3.9   1.6  87.9  48.4    -    -    -    -
+   40 pieces of text before the look (first 400 practised field cases):   305  83.9  69.2   3.0   2.0  87.9  51.6    -    -    -    -
+   the old line, no numbers anywhere, plain cases, practised:     0    -    -    -    -    -    -  85.1  71.3  80.0  64.7
+   the old line, no numbers anywhere, plain cases, unseen:     0    -    -    -    -    -    -  77.4  65.5  82.1  67.9
+lm, step 2000
+   twins 1 to 2                            169  33.1  26.6  46.2   7.7
+   twins 3 to 6                            272  17.3  12.9  52.2   8.5
+   twins 7 to 10                           269  12.6   7.4  50.9   7.8
+   twins 11 or more                        313   5.1   2.9  50.8   9.9
+   a twin in the target's image token      144   4.9   2.1  48.6   6.9
+   no twin in its token                    879  16.6  12.1  50.7   8.9
+   nearest twin under 6 pixels outside     490   9.0   6.1  51.0   9.4
+   nearest twin 6 to 20 outside            367  16.1  11.2  51.0   8.4
+   nearest twin 20 or more outside         166  30.1  22.9  47.6   6.6
+   band 3 to 5 eightieths                  231  13.4   8.2  45.5   8.2
+   band 6 to 9                             205  13.7  11.2  52.7   9.8
+   band 10 to 24                           309  15.2  10.7  48.9   9.7
+   band 25 or more                         278  16.9  12.2  54.7   6.8
+   rows only                               434  16.6  12.4  44.2   9.9
+   columns only                            283   9.9   6.7  59.7   7.1
+   rows and columns                        306  17.3  11.8  50.7   8.2
+   a line crosses the target               296  18.6  10.1  51.4   8.1
+   no line crosses it                      727  13.5  10.9  50.1   8.8
+   target under 3 pixels inside            238  13.9   7.6  47.9   7.6
+   wide colours                            717  14.9  10.3  50.6   8.8
+   old colours                             306  15.0  11.4  50.0   8.2
+   a twin is clutter or a digit            190  21.1  14.2  42.6   9.5
+   target cut by the edge                  134  13.4  10.4  53.0  10.4
+   one word in the line                    161  16.8  13.7  48.4  11.8
+   two or more words                       862  14.6  10.1  50.8   8.0
+   not on it: 870 of 1023: none 88, on a twin 516, elsewhere 266; of the answers not on it, 35 lie inside the field asked
+   empty field: 212; answered a place in 173, on a twin outside in 126
+
+3. Whole game frames, no practice on them, the whole frame and the band's numbers (fixed constants). 600 frames a game.
+enc: bands {'lanes': [[9, 14], [15, 20], [21, 27], [27, 33], [33, 39], [39, 45], [45, 51], [51, 57], [57, 63], [64, 69]], 'chicken': [20, 27], 'paddle': [69, 73]}
+   Freeway, `look small rows <lane> cols 00 79`, by lane: car whole in view n | on its car | within 2 px | within 1 px | across within 2 | down within 2 || instead: none, the chicken in the lane, another thing, nowhere || no car in view: none
+   lane 0 rows [9, 14]:  548 |  96.0 |  91.6 |  20.1 |  95.6 |  94.2 || 0, 20, 0, 2 || 5:  40.0   middle error down +1.1
+   lane 1 rows [15, 20]:  549 |  98.4 |  97.3 |  59.4 |  98.2 |  98.2 || 0, 8, 0, 1 || 4:   0.0   middle error down +0.2
+   lane 2 rows [21, 27]:  542 |  95.0 |  92.8 |  77.5 |  93.0 |  96.5 || 0, 24, 0, 3 || 3:  33.3   middle error down -0.7
+   lane 3 rows [27, 33]:  540 |  97.6 |  93.3 |  53.0 |  96.9 |  95.2 || 0, 9, 0, 4 || 1: 100.0   middle error down -0.3
+   lane 4 rows [33, 39]:  545 |   5.5 |   4.8 |   2.4 |   5.1 |   5.3 || 510, 2, 3, 0 || 11:  54.5   middle error down -0.5
+   lane 5 rows [39, 45]:  544 |   5.9 |   5.1 |   0.9 |  11.2 |   6.1 || 305, 2, 1, 204 || 2: 100.0   middle error down +1.2
+   lane 6 rows [45, 51]:  551 |  82.9 |  78.0 |  45.7 |  78.6 |  82.6 || 8, 31, 46, 9 || 1: 100.0   middle error down +0.3
+   lane 7 rows [51, 57]:  542 |  92.1 |  86.9 |  66.1 |  88.7 |  90.8 || 17, 18, 7, 1 || 5:  20.0   middle error down +0.7
+   lane 8 rows [57, 63]:  548 |  83.4 |  71.9 |  28.8 |  80.5 |  78.1 || 5, 7, 60, 19 || 3:   0.0   middle error down +0.5
+   lane 9 rows [64, 69]:  552 |  94.0 |  88.8 |  61.4 |  92.2 |  92.2 || 5, 13, 0, 15 || 4:  50.0   middle error down -0.5
+   all lanes: 5461 cars whole in view, on the car 75.1, within 2 pixels 71.1
+   Freeway, the chicken, `look yellow small rows 00 79 cols [20, 27]`: 600 frames, on it  67.3, within 2 px  52.3, within 1 px  21.0; instead {'none': 0, 'other_chicken': 0, 'car': 135, 'other': 7, 'nowhere': 54}
+   Pong, the paddle, `look green tall rows 00 79 cols [69, 73]`: 600 frames with it, within 2 px  93.2, on it (4 by 16)  96.8, none   0.0, across within 2  98.2, down within 2  94.0; no paddle: 0, none    -
+
+3b. A check for diagnosis, enc, step 6000: Freeway's cars asked again with narrower bands (fixed constants, the same rule for every lane; the whole frame as always)
+   band = the car's own ten rows:
+   Freeway, `look small rows <lane> cols 00 79`, by lane: car whole in view n | on its car | within 2 px | within 1 px | across within 2 | down within 2 || instead: none, the chicken in the lane, another thing, nowhere || no car in view: none
+   lane 0 rows [10, 13]:  548 |  96.2 |  89.2 |  46.7 |  90.7 |  96.7 || 0, 17, 2, 2 || 5:  20.0   middle error down +0.5
+   lane 1 rows [16, 19]:  549 |  98.5 |  98.2 |  67.9 |  98.4 |  99.3 || 0, 7, 1, 0 || 4: 100.0   middle error down +0.2
+   lane 2 rows [22, 25]:  542 |  96.9 |  96.1 |  84.5 |  96.1 |  98.2 || 0, 17, 0, 0 || 3:  66.7   middle error down -0.7
+   lane 3 rows [28, 32]:  540 |  91.3 |  89.3 |  65.7 |  90.4 |  92.6 || 7, 35, 0, 5 || 1: 100.0   middle error down -0.9
+   lane 4 rows [34, 38]:  545 |   4.2 |   1.5 |   0.4 |   2.2 |   3.9 || 370, 7, 3, 142 || 11:  45.5   middle error down -0.5
+   lane 5 rows [40, 44]:  544 |  94.3 |  89.0 |  59.0 |  89.9 |  95.8 || 8, 22, 0, 1 || 2: 100.0   middle error down -0.1
+   lane 6 rows [46, 50]:  551 |  79.1 |  73.3 |  26.9 |  74.8 |  78.9 || 28, 45, 30, 12 || 1: 100.0   middle error down -1.0
+   lane 7 rows [52, 56]:  542 |  53.5 |  46.7 |  31.5 |  48.2 |  53.7 || 206, 15, 24, 7 || 5:  80.0   middle error down +0.7
+   lane 8 rows [59, 62]:  548 |  94.7 |  87.6 |  42.5 |  92.3 |  90.9 || 5, 9, 6, 9 || 3:   0.0   middle error down +0.5
+   lane 9 rows [65, 68]:  552 |  98.9 |  93.8 |  70.8 |  95.8 |  96.9 || 0, 0, 2, 4 || 4:  25.0   middle error down -0.5
+   all lanes: 5461 cars whole in view, on the car 80.8, within 2 pixels 76.5
+   band = the car's middle row and one step either side:
+   Freeway, `look small rows <lane> cols 00 79`, by lane: car whole in view n | on its car | within 2 px | within 1 px | across within 2 | down within 2 || instead: none, the chicken in the lane, another thing, nowhere || no car in view: none
+   lane 0 rows [11, 13]:  548 |  97.8 |  95.1 |  61.3 |  96.4 |  98.2 || 0, 11, 1, 0 || 5:  40.0   middle error down +0.5
+   lane 1 rows [17, 19]:  549 |  98.4 |  96.2 |  55.7 |  97.6 |  97.4 || 0, 5, 1, 3 || 4:  25.0   middle error down -0.4
+   lane 2 rows [23, 25]:  542 |  95.9 |  95.2 |  69.4 |  95.2 |  98.2 || 1, 20, 0, 1 || 3:  66.7   middle error down -0.7
+   lane 3 rows [29, 31]:  540 |  94.8 |  92.2 |  60.4 |  93.7 |  95.0 || 8, 17, 1, 2 || 1: 100.0   middle error down -0.3
+   lane 4 rows [35, 37]:  545 |  19.4 |  15.6 |   7.9 |  17.1 |  21.8 || 228, 32, 0, 179 || 11:  36.4   middle error down -0.5
+   lane 5 rows [41, 43]:  544 |  93.8 |  88.2 |  53.3 |  89.9 |  94.7 || 0, 30, 0, 4 || 2: 100.0   middle error down -0.1
+   lane 6 rows [47, 49]:  551 |  78.8 |  77.3 |  27.8 |  77.7 |  79.9 || 78, 39, 0, 0 || 1: 100.0   middle error down -1.0
+   lane 7 rows [53, 55]:  542 |  87.1 |  80.8 |  40.2 |  81.0 |  87.6 || 57, 5, 8, 0 || 5:  80.0   middle error down +0.0
+   lane 8 rows [59, 61]:  548 |  77.2 |  57.3 |  21.7 |  77.6 |  60.8 || 8, 4, 71, 42 || 3:   0.0   middle error down -0.2
+   lane 9 rows [66, 68]:  552 |  99.5 |  93.7 |  68.1 |  94.4 |  98.6 || 0, 0, 1, 2 || 4:  25.0   middle error down +0.2
+   all lanes: 5461 cars whole in view, on the car 84.3, within 2 pixels 79.2
+
+4. What look3000's encoder marks, no practice: a plain line fitted per image token to "a thing with the words has its middle here" (practised field cases; fitted on fresh ones).
+   cells = image tokens holding such a thing (target or twin). found = share of them among the k best-marked tokens; best is one = the best-marked token holds one; chance = k / 64.
+   with the words     cells 1          n  130: found 79.2, best is one 79.2, target among the k 77.8, target is the best 77.8, chance 1.6
+   with the words     cells 2 to 3     n  153: found 77.6, best is one 90.2, target among the k 80.7, target is the best 30.3, chance 3.9
+   with the words     cells 4 to 7     n  257: found 79.8, best is one 94.2, target among the k 81.8, target is the best 17.3, chance 8.7
+   with the words     cells 8 or more  n  443: found 81.7, best is one 97.5, target among the k 82.0, target is the best 8.5, chance 17.6
+   without the words  cells 1          n  130: found 23.1, best is one 23.1, target among the k 23.1, target is the best 23.1, chance 1.6
+   without the words  cells 2 to 3     n  153: found 44.1, best is one 47.7, target among the k 38.7, target is the best 19.3, chance 3.9
+   without the words  cells 4 to 7     n  257: found 62.5, best is one 78.6, target among the k 66.2, target is the best 15.1, chance 8.7
+   without the words  cells 8 or more  n  443: found 73.7, best is one 91.9, target among the k 78.4, target is the best 13.7, chance 17.6

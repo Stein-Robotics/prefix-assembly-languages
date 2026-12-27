@@ -1,0 +1,134 @@
+e304free commit 91daa5f games 456 args e304free free 91daa5f 29900 24 9000 gap:exact:meant,gap:exact:list,gap:readings:meant,gap:readings:list,gap:miss:meant,gap:false5:meant,gap:false50:meant,printed:exact:meant,printed:exact:list,nodrift:exact:meant,nodrift:readings:meant,nobox:exact:meant,nobox:readings:meant,nobox:false5:meant,nobox:
+e304freefix commit 72f0a72 games 168 args e304freefix free 72f0a72 29900 24 9000 wide53:exact:meant,wide53:exact:list,wide53:readings:meant,wide53:readings:list,wide53:miss:meant,wide53:false5:meant,wide53:false50:meant
+
+| Arm | Games | Crossings, mean (standard error) | Least, most | Not finished | Rows a decision: mean, most | Tokens | Looks | WAIT % | No button |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| gap:exact:meant | 24 | 20.79 (0.28) | 18, 24 | 0 | 32.9, 53 | 583 | 2.18 | 22 | 0 |
+| gap:exact:list | 24 | 19.50 (0.43) | 16, 24 | 0 | 31.4, 57 | 559 | 2.10 | 23 | 0 |
+| gap:readings:meant | 24 | 21.12 (0.34) | 19, 24 | 0 | 32.4, 53 | 574 | 2.14 | 22 | 0 |
+| gap:readings:list | 24 | 20.25 (0.26) | 17, 22 | 0 | 30.5, 57 | 543 | 2.03 | 25 | 0 |
+| gap:miss:meant | 24 | 21.21 (0.34) | 17, 24 | 0 | 30.7, 53 | 547 | 2.07 | 25 | 0 |
+| gap:false5:meant | 24 | 20.96 (0.29) | 19, 23 | 0 | 32.6, 53 | 576 | 2.14 | 22 | 0 |
+| gap:false50:meant | 24 | 21.29 (0.31) | 19, 24 | 0 | 34.1, 53 | 597 | 2.15 | 22 | 0 |
+| printed:exact:meant | 24 | 18.46 (0.16) | 17, 19 | 0 | 24.6, 28 | 488 | 2.48 | 52 | 0 |
+| printed:exact:list | 24 | 18.54 (0.15) | 17, 19 | 0 | 24.3, 32 | 482 | 2.43 | 53 | 0 |
+| nodrift:exact:meant | 24 | 18.46 (0.16) | 17, 19 | 0 | 32.2, 43 | 592 | 2.48 | 52 | 0 |
+| nodrift:readings:meant | 24 | 18.17 (0.17) | 17, 20 | 0 | 31.9, 43 | 586 | 2.46 | 51 | 0 |
+| nobox:exact:meant | 24 | 20.79 (0.28) | 18, 24 | 0 | 27.1, 40 | 503 | 2.18 | 22 | 0 |
+| nobox:readings:meant | 24 | 21.12 (0.34) | 19, 24 | 0 | 26.7, 40 | 496 | 2.14 | 22 | 0 |
+| nobox:false5:meant | 24 | 21.08 (0.33) | 18, 24 | 0 | 27.0, 40 | 501 | 2.16 | 22 | 0 |
+| nobox:false50:meant | 24 | 20.04 (0.18) | 19, 22 | 0 | 30.2, 40 | 551 | 2.27 | 17 | 0 |
+| today:pixel:meant | 24 | 30.21 (0.22) | 28, 32 | 0 | 0.0, 0 | 0 | 0.00 | 20 | 0 |
+| today:exact:meant | 24 | 29.79 (0.21) | 27, 31 | 0 | 0.0, 0 | 0 | 0.00 | 19 | 0 |
+| today:readings:meant | 24 | 22.46 (0.29) | 19, 25 | 0 | 0.0, 0 | 0 | 0.00 | 16 | 0 |
+| today:miss:meant | 24 | 22.25 (0.33) | 19, 25 | 0 | 0.0, 0 | 0 | 0.00 | 15 | 0 |
+| wide53:exact:meant | 24 | 26.96 (0.21) | 25, 29 | 0 | 34.4, 56 | 605 | 2.22 | 28 | 0 |
+| wide53:exact:list | 24 | 26.29 (0.18) | 25, 28 | 0 | 32.8, 60 | 579 | 2.13 | 31 | 0 |
+| wide53:readings:meant | 24 | 25.08 (0.35) | 22, 28 | 0 | 34.1, 56 | 599 | 2.20 | 28 | 0 |
+| wide53:readings:list | 24 | 22.88 (0.33) | 20, 26 | 0 | 31.9, 60 | 565 | 2.08 | 31 | 0 |
+| wide53:miss:meant | 24 | 23.38 (0.37) | 20, 26 | 0 | 32.3, 56 | 571 | 2.13 | 30 | 0 |
+| wide53:false5:meant | 24 | 24.92 (0.30) | 22, 28 | 0 | 34.3, 56 | 603 | 2.20 | 28 | 0 |
+| wide53:false50:meant | 24 | 24.00 (0.36) | 19, 27 | 0 | 36.1, 56 | 627 | 2.22 | 28 | 0 |
+
+Paired by start
+gap:exact:meant less today:exact:meant: -9.00 (standard error 0.35), 0 starts higher, 24 lower of 24
+gap:exact:meant less wide53:exact:meant: -6.17 (standard error 0.27), 0 starts higher, 24 lower of 24
+printed:exact:meant less today:exact:meant: -11.33 (standard error 0.25), 0 starts higher, 24 lower of 24
+printed:exact:meant less gap:exact:meant: -2.33 (standard error 0.29), 0 starts higher, 24 lower of 24
+printed:exact:meant less wide53:exact:meant: -8.50 (standard error 0.23), 0 starts higher, 24 lower of 24
+nodrift:exact:meant less today:exact:meant: -11.33 (standard error 0.25), 0 starts higher, 24 lower of 24
+nodrift:exact:meant less gap:exact:meant: -2.33 (standard error 0.29), 0 starts higher, 24 lower of 24
+nodrift:exact:meant less wide53:exact:meant: -8.50 (standard error 0.23), 0 starts higher, 24 lower of 24
+nobox:exact:meant less today:exact:meant: -9.00 (standard error 0.35), 0 starts higher, 24 lower of 24
+nobox:exact:meant less gap:exact:meant: +0.00 (standard error 0.00), 0 starts higher, 0 lower of 24
+nobox:exact:meant less wide53:exact:meant: -6.17 (standard error 0.27), 0 starts higher, 24 lower of 24
+today:exact:meant less gap:exact:meant: +9.00 (standard error 0.35), 24 starts higher, 0 lower of 24
+today:exact:meant less wide53:exact:meant: +2.83 (standard error 0.34), 22 starts higher, 2 lower of 24
+wide53:exact:meant less today:exact:meant: -2.83 (standard error 0.34), 2 starts higher, 22 lower of 24
+wide53:exact:meant less gap:exact:meant: +6.17 (standard error 0.27), 24 starts higher, 0 lower of 24
+gap:readings:meant less today:readings:meant: -1.33 (standard error 0.39), 5 starts higher, 16 lower of 24
+gap:readings:meant less wide53:readings:meant: -3.96 (standard error 0.55), 2 starts higher, 20 lower of 24
+nodrift:readings:meant less today:readings:meant: -4.29 (standard error 0.37), 1 starts higher, 23 lower of 24
+nodrift:readings:meant less gap:readings:meant: -2.96 (standard error 0.36), 0 starts higher, 23 lower of 24
+nodrift:readings:meant less wide53:readings:meant: -6.92 (standard error 0.37), 0 starts higher, 24 lower of 24
+nobox:readings:meant less today:readings:meant: -1.33 (standard error 0.39), 5 starts higher, 16 lower of 24
+nobox:readings:meant less gap:readings:meant: +0.00 (standard error 0.00), 0 starts higher, 0 lower of 24
+nobox:readings:meant less wide53:readings:meant: -3.96 (standard error 0.55), 2 starts higher, 20 lower of 24
+today:readings:meant less gap:readings:meant: +1.33 (standard error 0.39), 16 starts higher, 5 lower of 24
+today:readings:meant less wide53:readings:meant: -2.62 (standard error 0.43), 2 starts higher, 19 lower of 24
+wide53:readings:meant less today:readings:meant: +2.62 (standard error 0.43), 19 starts higher, 2 lower of 24
+wide53:readings:meant less gap:readings:meant: +3.96 (standard error 0.55), 20 starts higher, 2 lower of 24
+gap:miss:meant less today:miss:meant: -1.04 (standard error 0.58), 7 starts higher, 13 lower of 24
+gap:miss:meant less wide53:miss:meant: -2.17 (standard error 0.47), 3 starts higher, 18 lower of 24
+today:miss:meant less gap:miss:meant: +1.04 (standard error 0.58), 13 starts higher, 7 lower of 24
+today:miss:meant less wide53:miss:meant: -1.12 (standard error 0.55), 8 starts higher, 14 lower of 24
+wide53:miss:meant less today:miss:meant: +1.12 (standard error 0.55), 14 starts higher, 8 lower of 24
+wide53:miss:meant less gap:miss:meant: +2.17 (standard error 0.47), 18 starts higher, 3 lower of 24
+gap:false5:meant less wide53:false5:meant: -3.96 (standard error 0.45), 0 starts higher, 23 lower of 24
+nobox:false5:meant less gap:false5:meant: +0.12 (standard error 0.30), 9 starts higher, 9 lower of 24
+nobox:false5:meant less wide53:false5:meant: -3.83 (standard error 0.46), 0 starts higher, 22 lower of 24
+wide53:false5:meant less gap:false5:meant: +3.96 (standard error 0.45), 23 starts higher, 0 lower of 24
+gap:false50:meant less wide53:false50:meant: -2.71 (standard error 0.42), 1 starts higher, 21 lower of 24
+nobox:false50:meant less gap:false50:meant: -1.25 (standard error 0.39), 5 starts higher, 16 lower of 24
+nobox:false50:meant less wide53:false50:meant: -3.96 (standard error 0.44), 1 starts higher, 22 lower of 24
+wide53:false50:meant less gap:false50:meant: +2.71 (standard error 0.42), 21 starts higher, 1 lower of 24
+gap:false5:meant less gap:readings:meant: -0.17 (standard error 0.21), 4 starts higher, 9 lower of 24
+gap:false50:meant less gap:readings:meant: +0.17 (standard error 0.37), 10 starts higher, 9 lower of 24
+nobox:false5:meant less nobox:readings:meant: -0.04 (standard error 0.33), 7 starts higher, 10 lower of 24
+nobox:false50:meant less nobox:readings:meant: -1.08 (standard error 0.40), 3 starts higher, 12 lower of 24
+gap:exact:list less gap:exact:meant: -1.29 (standard error 0.37), 7 starts higher, 17 lower of 24
+gap:readings:list less gap:readings:meant: -0.88 (standard error 0.33), 5 starts higher, 15 lower of 24
+gap:readings:meant less gap:exact:meant: +0.33 (standard error 0.35), 10 starts higher, 8 lower of 24
+today:readings:meant less today:exact:meant: -7.33 (standard error 0.33), 0 starts higher, 24 lower of 24
+
+Looks, all games of the arm (look 0 the chicken, 1 the lane ahead, 2 beside)
+gap:exact:meant | 0 48682; 0: empty 499; 0: other things in the box 2605; 1 46030; 1: empty 28681; 2 11237; 2: empty 10006
+gap:exact:list | 0 48682; 0: empty 643; 0: more than one 3935; 0: more than three 80; 0: other things in the box 6021; 1 43992; 1: empty 29303; 1: more than one 90; 1: other things in the box 399; 2 9401; 2: empty 8400
+gap:readings:meant | 0 48682; 0: empty 1094; 0: other things in the box 4044; 1 45336; 1: empty 28910; 1: more than one 132; 2 10268; 2: empty 9486
+gap:readings:list | 0 48682; 0: empty 1176; 0: more than one 5767; 0: more than three 77; 0: other things in the box 7830; 1 42010; 1: empty 28470; 1: more than one 145; 1: other things in the box 246; 2 8354; 2: empty 7585
+gap:miss:meant | 0 48682; 0: empty 3502; 0: missed 2457; 0: other things in the box 4432; 1 42914; 1: empty 28678; 1: missed 732; 1: more than one 108; 2 9259; 2: empty 8610; 2: missed 42
+gap:false5:meant | 0 48682; 0: empty 1068; 0: false place 53; 0: other things in the box 4130; 1 45389; 1: empty 28986; 1: false place 1484; 1: more than one 123; 1: other things in the box 2; 2 10343; 2: empty 9557; 2: false place 492
+gap:false50:meant | 0 48682; 0: empty 1055; 0: false place 508; 0: other things in the box 3976; 1 45381; 1: empty 29507; 1: false place 14810; 1: more than one 101; 1: other things in the box 9; 2 10821; 2: empty 10003; 2: false place 4964; 2: other things in the box 3
+printed:exact:meant | 0 48682; 0: empty 443; 0: other things in the box 1375; 1 46356; 1: empty 20522; 2 25834; 2: empty 25103
+printed:exact:list | 0 48682; 0: empty 469; 0: more than one 2619; 0: other things in the box 2872; 1 45027; 1: empty 20408; 2 24619; 2: empty 23836
+nodrift:exact:meant | 0 48682; 0: empty 443; 0: other things in the box 1375; 1 46356; 1: empty 20522; 2 25834; 2: empty 25103
+nodrift:readings:meant | 0 48682; 0: empty 859; 0: other things in the box 4346; 1 45886; 1: empty 20866; 1: more than one 110; 2 25020; 2: empty 24165
+nobox:exact:meant | 0 48682; 0: empty 499; 0: other things in the box 2605; 1 46030; 1: empty 28681; 2 11237; 2: empty 10006
+nobox:readings:meant | 0 48682; 0: empty 1094; 0: other things in the box 4044; 1 45336; 1: empty 28910; 1: more than one 132; 2 10268; 2: empty 9486
+nobox:false5:meant | 0 48682; 0: empty 1093; 0: false place 78; 0: other things in the box 3822; 1 45419; 1: empty 29823; 1: false place 1525; 1: more than one 122; 1: other things in the box 2; 2 10991; 2: empty 10195; 2: false place 519
+nobox:false50:meant | 0 48682; 0: empty 1648; 0: false place 846; 0: other things in the box 3403; 1 45737; 1: empty 31964; 1: false place 15931; 1: more than one 75; 1: other things in the box 49; 2 15901; 2: empty 14871; 2: false place 7458; 2: other things in the box 5
+today:pixel:meant | 0 48682; 1 48682; 1: empty 2664; 2 48682; 2: empty 10793
+today:exact:meant | 0 48682; 1 48682; 1: empty 3663; 2 48682; 2: empty 10561
+today:readings:meant | 0 48682; 0: empty 330; 1 48682; 1: empty 6923; 2 48682; 2: empty 10828
+today:miss:meant | 0 48682; 0: empty 2830; 0: missed 2490; 1 48682; 1: empty 9122; 1: missed 2115; 2 48682; 2: empty 12687; 2: missed 1887
+wide53:exact:meant | 0 48682; 0: empty 647; 0: other things in the box 1677; 1 45237; 1: empty 27480; 2 14071; 2: empty 13162
+wide53:exact:list | 0 48682; 0: empty 726; 0: more than one 3898; 0: more than three 136; 0: other things in the box 4882; 1 42398; 1: empty 26586; 1: more than one 84; 1: other things in the box 322; 2 12469; 2: empty 11521
+wide53:readings:meant | 0 48682; 0: empty 1062; 0: other things in the box 4156; 1 44952; 1: empty 27583; 1: more than one 101; 2 13410; 2: empty 12394
+wide53:readings:list | 0 48682; 0: empty 1110; 0: more than one 6221; 0: more than three 144; 0: other things in the box 7953; 1 41326; 1: empty 26823; 1: more than one 116; 1: other things in the box 291; 2 11018; 2: empty 10033
+wide53:miss:meant | 0 48682; 0: empty 3438; 0: missed 2455; 0: other things in the box 4368; 1 42736; 1: empty 27390; 1: missed 815; 1: more than one 102; 2 12064; 2: empty 11162; 2: missed 42
+wide53:false5:meant | 0 48682; 0: empty 1077; 0: false place 51; 0: other things in the box 4089; 1 44940; 1: empty 27516; 1: false place 1374; 1: more than one 103; 1: other things in the box 2; 2 13519; 2: empty 12442; 2: false place 685
+wide53:false50:meant | 0 48682; 0: empty 1092; 0: false place 546; 0: other things in the box 4056; 1 45056; 1: empty 27822; 1: false place 13895; 1: more than one 104; 1: other things in the box 7; 2 14295; 2: empty 13165; 2: false place 6673; 2: other things in the box 3
+
+Guards (jump: taken of met)
+gap:exact:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 499/48682; 12 jpos t LOST 0/48183; 14 jpos t LOST 0/48183; 17 jpos t ROAD 46030/48183; 22 jpos t LOWER 29925/46030; 24 jpos t MID 1704/16105; 29 jpos 1 ASK 14401/14401; 34 jpos 1 ASK 1704/1704; 41 jnone cx GO 28681/46030; 44 jpos t GO 0/17349; 46 jpos t GO 0/17349; 56 jpos g GO 6112/17349; 61 jnone ox STAY 10006/11237; 63 jpos t STAY 0/1231; 65 jpos t STAY 0/1231
+gap:exact:list | 5 jnone tw ONE 44747/48682; 10 jnone ny LOST 2663/48682; 12 jpos t LOST 0/46019; 14 jpos t LOST 0/46019; 17 jpos t ROAD 43992/46019; 22 jpos t LOWER 28439/43992; 24 jpos t MID 2183/15553; 29 jpos 1 ASK 13370/13370; 34 jpos 1 ASK 2183/2183; 41 jnone cx GO 29303/43992; 44 jpos t GO 0/14689; 46 jpos t GO 0/14689; 56 jpos g GO 5288/14689; 61 jnone ox STAY 8400/9401; 63 jpos t STAY 0/1001; 65 jpos t STAY 0/1001
+gap:readings:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1094/48682; 12 jpos t LOST 0/47588; 14 jpos t LOST 0/47588; 17 jpos t ROAD 45336/47588; 22 jpos t LOWER 26925/45336; 24 jpos t MID 1990/18411; 29 jpos 1 ASK 16421/16421; 34 jpos 1 ASK 1990/1990; 41 jnone cx GO 28910/45336; 44 jpos t GO 0/16426; 46 jpos t GO 0/16426; 56 jpos g GO 6158/16426; 61 jnone ox STAY 9486/10268; 63 jpos t STAY 0/782; 65 jpos t STAY 0/782
+gap:readings:list | 5 jnone tw ONE 42915/48682; 10 jnone ny LOST 4570/48682; 12 jpos t LOST 0/44112; 14 jpos t LOST 0/44112; 17 jpos t ROAD 42010/44112; 22 jpos t LOWER 24394/42010; 24 jpos t MID 2108/17616; 29 jpos 1 ASK 15508/15508; 34 jpos 1 ASK 2108/2108; 41 jnone cx GO 28470/42010; 44 jpos t GO 0/13540; 46 jpos t GO 0/13540; 56 jpos g GO 5186/13540; 61 jnone ox STAY 7585/8354; 63 jpos t STAY 0/769; 65 jpos t STAY 0/769
+gap:miss:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 3502/48682; 12 jpos t LOST 0/45180; 14 jpos t LOST 0/45180; 17 jpos t ROAD 42914/45180; 22 jpos t LOWER 24343/42914; 24 jpos t MID 2049/18571; 29 jpos 1 ASK 16522/16522; 34 jpos 1 ASK 2049/2049; 41 jnone cx GO 28678/42914; 44 jpos t GO 0/14236; 46 jpos t GO 0/14236; 56 jpos g GO 4977/14236; 61 jnone ox STAY 8610/9259; 63 jpos t STAY 0/649; 65 jpos t STAY 0/649
+gap:false5:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1015/48682; 12 jpos t LOST 11/47667; 14 jpos t LOST 36/47656; 17 jpos t ROAD 45389/47620; 22 jpos t LOWER 27134/45389; 24 jpos t MID 1888/18255; 29 jpos 1 ASK 16367/16367; 34 jpos 1 ASK 1888/1888; 41 jnone cx GO 27502/45389; 44 jpos t GO 794/17887; 46 jpos t GO 619/17093; 56 jpos g GO 6131/16474; 61 jnone ox STAY 9065/10343; 63 jpos t STAY 83/1278; 65 jpos t STAY 352/1195
+gap:false50:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 547/48682; 12 jpos t LOST 98/48135; 14 jpos t LOST 348/48037; 17 jpos t ROAD 45381/47689; 22 jpos t LOWER 27142/45381; 24 jpos t MID 1956/18239; 29 jpos 1 ASK 16283/16283; 34 jpos 1 ASK 1956/1956; 41 jnone cx GO 14697/45381; 44 jpos t GO 7839/30684; 46 jpos t GO 5982/22845; 56 jpos g GO 6042/16863; 61 jnone ox STAY 5039/10821; 63 jpos t STAY 928/5782; 65 jpos t STAY 3552/4854
+printed:exact:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 443/48682; 13 jpos t ROAD 46356/48239; 18 jpos t LOWER 23602/46356; 23 jpos 1 ASK 22754/22754; 30 jnone cx GO 20522/46356; 35 jnone ox STAY 25103/25834
+printed:exact:list | 5 jnone tw ONE 46063/48682; 10 jnone ny LOST 1765/48682; 13 jpos t ROAD 45027/46917; 18 jpos t LOWER 22853/45027; 23 jpos 1 ASK 22174/22174; 30 jnone cx GO 20408/45027; 35 jnone ox STAY 23836/24619
+nodrift:exact:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 443/48682; 12 jpos t LOST 0/48239; 14 jpos t LOST 0/48239; 17 jpos t ROAD 46356/48239; 22 jpos t LOWER 23602/46356; 24 jpos t MID 1554/22754; 29 jpos 1 ASK 21200/21200; 34 jpos 1 ASK 1554/1554; 41 jnone cx GO 20522/46356; 44 jpos t GO 0/25834; 46 jpos t GO 0/25834; 51 jnone ox STAY 25103/25834; 53 jpos t STAY 0/731; 55 jpos t STAY 0/731
+nodrift:readings:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 859/48682; 12 jpos t LOST 0/47823; 14 jpos t LOST 0/47823; 17 jpos t ROAD 45886/47823; 22 jpos t LOWER 23147/45886; 24 jpos t MID 1901/22739; 29 jpos 1 ASK 20838/20838; 34 jpos 1 ASK 1901/1901; 41 jnone cx GO 20866/45886; 44 jpos t GO 0/25020; 46 jpos t GO 0/25020; 51 jnone ox STAY 24165/25020; 53 jpos t STAY 0/855; 55 jpos t STAY 0/855
+nobox:exact:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 499/48682; 13 jpos t ROAD 46030/48183; 18 jpos t LOWER 29925/46030; 20 jpos t MID 1704/16105; 25 jpos 1 ASK 14401/14401; 30 jpos 1 ASK 1704/1704; 37 jnone cx GO 28681/46030; 47 jpos g GO 6112/17349; 52 jnone ox STAY 10006/11237
+nobox:readings:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1094/48682; 13 jpos t ROAD 45336/47588; 18 jpos t LOWER 26925/45336; 20 jpos t MID 1990/18411; 25 jpos 1 ASK 16421/16421; 30 jpos 1 ASK 1990/1990; 37 jnone cx GO 28910/45336; 47 jpos g GO 6158/16426; 52 jnone ox STAY 9486/10268
+nobox:false5:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1015/48682; 13 jpos t ROAD 45419/47667; 18 jpos t LOWER 26887/45419; 20 jpos t MID 2103/18532; 25 jpos 1 ASK 16429/16429; 30 jpos 1 ASK 2103/2103; 37 jnone cx GO 28298/45419; 47 jpos g GO 6130/17121; 52 jnone ox STAY 9676/10991
+nobox:false50:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 802/48682; 13 jpos t ROAD 45737/47880; 18 jpos t LOWER 27032/45737; 20 jpos t MID 2616/18705; 25 jpos 1 ASK 16089/16089; 30 jpos 1 ASK 2616/2616; 37 jnone cx GO 16033/45737; 47 jpos g GO 13803/29704; 52 jnone ox STAY 7413/15901
+wide53:exact:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 647/48682; 12 jpos t LOST 0/48035; 14 jpos t LOST 0/48035; 17 jpos t ROAD 45237/48035; 22 jpos t LOWER 25420/45237; 24 jpos t MID 2150/19817; 29 jpos 1 ASK 17667/17667; 34 jpos 1 ASK 2150/2150; 41 jnone cx GO 27480/45237; 44 jpos t GO 0/17757; 46 jpos t GO 0/17757; 59 jpos g GO 3686/17757; 64 jnone ox STAY 13162/14071; 66 jpos t STAY 0/909; 68 jpos t STAY 0/909
+wide53:exact:list | 5 jnone tw ONE 44784/48682; 10 jnone ny LOST 3564/48682; 12 jpos t LOST 0/45118; 14 jpos t LOST 0/45118; 17 jpos t ROAD 42398/45118; 22 jpos t LOWER 22526/42398; 24 jpos t MID 2400/19872; 29 jpos 1 ASK 17472/17472; 34 jpos 1 ASK 2400/2400; 41 jnone cx GO 26586/42398; 44 jpos t GO 0/15812; 46 jpos t GO 0/15812; 59 jpos g GO 3343/15812; 64 jnone ox STAY 11521/12469; 66 jpos t STAY 0/948; 68 jpos t STAY 0/948
+wide53:readings:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1062/48682; 12 jpos t LOST 0/47620; 14 jpos t LOST 0/47620; 17 jpos t ROAD 44952/47620; 22 jpos t LOWER 25511/44952; 24 jpos t MID 2218/19441; 29 jpos 1 ASK 17223/17223; 34 jpos 1 ASK 2218/2218; 41 jnone cx GO 27583/44952; 44 jpos t GO 0/17369; 46 jpos t GO 0/17369; 59 jpos g GO 3959/17369; 64 jnone ox STAY 12394/13410; 66 jpos t STAY 0/1016; 68 jpos t STAY 0/1016
+wide53:readings:list | 5 jnone tw ONE 42461/48682; 10 jnone ny LOST 4951/48682; 12 jpos t LOST 0/43731; 14 jpos t LOST 0/43731; 17 jpos t ROAD 41326/43731; 22 jpos t LOWER 21982/41326; 24 jpos t MID 2359/19344; 29 jpos 1 ASK 16985/16985; 34 jpos 1 ASK 2359/2359; 41 jnone cx GO 26823/41326; 44 jpos t GO 0/14503; 46 jpos t GO 0/14503; 59 jpos g GO 3485/14503; 64 jnone ox STAY 10033/11018; 66 jpos t STAY 0/985; 68 jpos t STAY 0/985
+wide53:miss:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 3438/48682; 12 jpos t LOST 0/45244; 14 jpos t LOST 0/45244; 17 jpos t ROAD 42736/45244; 22 jpos t LOWER 23778/42736; 24 jpos t MID 2256/18958; 29 jpos 1 ASK 16702/16702; 34 jpos 1 ASK 2256/2256; 41 jnone cx GO 27390/42736; 44 jpos t GO 0/15346; 46 jpos t GO 0/15346; 59 jpos g GO 3282/15346; 64 jnone ox STAY 11162/12064; 66 jpos t STAY 0/902; 68 jpos t STAY 0/902
+wide53:false5:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 1026/48682; 12 jpos t LOST 8/47656; 14 jpos t LOST 35/47648; 17 jpos t ROAD 44940/47613; 22 jpos t LOWER 25007/44940; 24 jpos t MID 2337/19933; 29 jpos 1 ASK 17596/17596; 34 jpos 1 ASK 2337/2337; 41 jnone cx GO 26142/44940; 44 jpos t GO 741/18798; 46 jpos t GO 544/18057; 59 jpos g GO 3994/17513; 64 jnone ox STAY 11757/13519; 66 jpos t STAY 116/1762; 68 jpos t STAY 500/1646
+wide53:false50:meant | 5 jnone tw ONE 48682/48682; 10 jnone ny LOST 546/48682; 12 jpos t LOST 90/48136; 14 jpos t LOST 395/48046; 17 jpos t ROAD 45056/47651; 22 jpos t LOWER 25454/45056; 24 jpos t MID 2338/19602; 29 jpos 1 ASK 17264/17264; 34 jpos 1 ASK 2338/2338; 41 jnone cx GO 13927/45056; 44 jpos t GO 7263/31129; 46 jpos t GO 5701/23866; 59 jpos g GO 3870/18165; 64 jnone ox STAY 6492/14295; 66 jpos t STAY 1260/7803; 68 jpos t STAY 4728/6543

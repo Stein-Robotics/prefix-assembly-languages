@@ -1,0 +1,9 @@
+{
+ "seed": 204,
+ "pool": [
+  "breakout",
+  "pong"
+ ],
+ "game": "pong",
+ "version": "0.12.1"
+}

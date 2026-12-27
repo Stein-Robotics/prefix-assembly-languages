@@ -1,0 +1,133 @@
+{
+ "freeway": {
+  "pages": 73005,
+  "lines": 4467667,
+  "slips": 257,
+  "pages without a slip": 72749,
+  "line jnot": 417554,
+  "line set": 569255,
+  "line look": 69875,
+  "line take": 185290,
+  "line add": 1638522,
+  "line flip": 197970,
+  "line times": 279459,
+  "line jpos": 617221,
+  "line save": 305400,
+  "tokens on the pages": 54831695,
+  "saved cells": 305400,
+  "line quarter": 48670,
+  "line size": 138451,
+  "decisions": 24335,
+  "decisions whole": 24081,
+  "button as from its own digits": 24330,
+  "slips in add": 4,
+  "wrong add": 3,
+  "slips in times": 112,
+  "wrong times": 110,
+  "slips in set": 66,
+  "slips in flip": 61,
+  "wrong flip": 61,
+  "slips in look": 9,
+  "slips in jpos": 3,
+  "slips in jnot": 2,
+  "sum lines": 2303072,
+  "sum lines with a number wrong": 174,
+  "share of sum lines with every number right, %": 99.992,
+  "by operation, %": {
+   "add": 100.0,
+   "times": 99.961,
+   "flip": 99.969,
+   "size": 100.0,
+   "quarter": 100.0
+  },
+  "share of lines without a slip, at least, %": 99.994,
+  "pages_with_two_slips_kept": 1,
+  "by_page": {
+   "hen": {
+    "pages": 24335,
+    "whole": 24330,
+    "with save lines": 24335,
+    "every saved cell right": 24335
+   },
+   "see": {
+    "pages": 24335,
+    "whole": 24152,
+    "with save lines": 22770,
+    "every saved cell right": 22587
+   },
+   "decide": {
+    "pages": 24335,
+    "whole": 24267
+   }
+  }
+ },
+ "pong": {
+  "pages": 463766,
+  "lines": 38371853,
+  "slips": 32856,
+  "pages without a slip": 445876,
+  "line look": 927532,
+  "line take": 2782596,
+  "line set": 2501146,
+  "line add": 15194459,
+  "line jnot": 2904036,
+  "line save": 1855064,
+  "pages with every saved cell right": 460872,
+  "tokens on the pages": 500863387,
+  "line flip": 6103510,
+  "line times": 5231580,
+  "line jpos": 871930,
+  "slips in add": 16724,
+  "wrong add": 12502,
+  "slips in flip": 11166,
+  "wrong flip": 11166,
+  "slips in times": 4786,
+  "wrong times": 4786,
+  "slips in look": 31,
+  "slips in take": 141,
+  "slips in jnot": 8,
+  "sum lines": 26529549,
+  "sum lines with a number wrong": 28454,
+  "share of sum lines with every number right, %": 99.893,
+  "by operation, %": {
+   "add": 99.918,
+   "times": 99.909,
+   "flip": 99.817
+  },
+  "share of lines without a slip, at least, %": 99.914,
+  "commonest": [
+   [
+    "row 58 ' w' -> ' y'",
+    3673
+   ],
+   [
+    "row 60 ' u' -> ' v'",
+    3601
+   ],
+   [
+    "row 12 ' none' -> '3'",
+    2819
+   ],
+   [
+    "row 73 ' none' -> '3'",
+    2750
+   ],
+   [
+    "row 86 ' Y' -> ' yes'",
+    2549
+   ],
+   [
+    "row 76 ' none' -> '5'",
+    2392
+   ],
+   [
+    "row 18 ' none' -> ' B'",
+    2253
+   ],
+   [
+    "row 12 ' winter' -> ' friend'",
+    1630
+   ]
+  ]
+ }
+}

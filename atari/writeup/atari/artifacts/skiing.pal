@@ -1,0 +1,110 @@
+# exp317: Skiing on one page. Steer to the middle of the next gate; brake by the skier's own speed across, which is weighed more than the place.
+every 8
+page ski
+opens w1 w2 w3 u n
+# slot 1 = LEFT, 2 = nothing, 3 = RIGHT; a missing place leaves it at 2
+set slot 2
+# the skier: always at rows 15 to 22
+look red medium rows 1 2 2 6 cols 0 0 7 9
+digit x1 1 right 1
+digit x2 1 right 2
+# a flag of the next gate: from the skier's feet to one gate's distance below
+look blue small rows 2 2 6 0 cols 0 0 7 9
+digit a1 1 right 1
+digit a2 1 right 2
+digit a3 1 down 2
+# no skier or no flag found: nothing to steer by, but a skier who stands still would get the same picture and the same answer for ever
+add j x1 1
+jnot j BACK
+add j a1 1
+jnot j BACK
+# the flag stands on the same row as at the last decision: the skier has turned across the slope and stands still
+flip m w3
+add g a3 m
+size g g
+flip g g
+add g g 1
+jpos g BACK
+# he moves
+set n 0
+# is there another one 8 steps or more to its right? (a gate is 16 steps wide)
+set l1 a1
+add l2 a2 8
+add j l2 -9
+jnot j FIT
+add l2 l2 -10
+add l1 l1 1
+FIT: add j l1 -7
+jnot j ASK
+set l1 7
+ASK: look blue small rows 2 2 6 0 cols l1 l2 7 9
+digit b1 1 right 1
+digit b2 1 right 2
+# side: 8 steps to the right of flag a, unless the second answer does not lie about 16 steps from it
+set side -8
+# no second flag: a is the right one, and nothing is computed on `none`
+add j b1 1
+jnot j MID
+flip m a1
+add g b1 m
+times g g 10
+flip m a2
+add t b2 m
+add g g t
+add g g -17
+size g g
+flip g g
+add g g 4
+jnot g MID
+set side 8
+MID: flip m x1
+add q a1 m
+times q q 10
+flip m x2
+add t a2 m
+add q q t
+add q q side
+# at most 8 steps count
+add j q -8
+jnot j LOW
+set q 8
+LOW: add j q 8
+jpos j MOVE
+set q -8
+# steps moved since the last decision
+MOVE: flip m w1
+add v x1 m
+times v v 10
+flip m w2
+add t x2 m
+add v v t
+# the last move that was not 0 is kept
+size z v
+jnot z SAME
+set u v
+SAME: times v v -6
+add q q v
+# press against what is left over
+add j q -2
+jnot j NOT
+set slot 3
+NOT: flip m q
+add j m -2
+jnot j GO
+set slot 1
+GO: jpos slot SAVE
+# lost, or standing still across the slope: turn against the last move, seven times; if that did not help, the other way
+BACK: add n n 1
+add j n -7
+jnot j TURN
+flip u u
+set n 0
+TURN: set slot 1
+jpos u SAVE
+set slot 3
+SAVE: save x1 w1
+save x2 w2
+save a3 w3
+save u u
+save n n
+end

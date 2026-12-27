@@ -1,0 +1,28 @@
+{
+  "name": "arcade53",
+  "about": "Pong and Freeway over one arithmetic book (exp264). One slot a line; every value written beside its cell.",
+  "ops": {
+    "add":     {"args": ["to", "in", "in"], "tokens": 13},
+    "times":   {"args": ["to", "in", "in"], "tokens": 13},
+    "flip":    {"args": ["to", "in"], "tokens": 10},
+    "size":    {"args": ["to", "in"], "tokens": 10},
+    "quarter": {"args": ["to", "in"], "tokens": 10},
+    "set":     {"args": ["to", "in"], "tokens": 6},
+    "jpos":    {"args": ["in", "label"], "tokens": 11},
+    "jnot":    {"args": ["in", "label"], "tokens": 11, "lowered_to": "jpos"}
+  },
+  "opposites": [["jpos", "jnot"]],
+  "end": "end",
+  "opening_tokens": 3,
+  "tokens_per_opening_cell": 3,
+  "numbers": [-179, -149, -124, -103, -86, -72, -60, -50, -42, -35, -29, -24, -20, -17, -14, -12, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 17, 20, 24, 29, 35, 42, 50, 60, 72, 86, 103, 124, 149, 179],
+  "limits": {"lines": 96, "cells": 48},
+  "practised": {
+    "checkpoint": "exp264 i",
+    "lines": [45, 90],
+    "page_tokens": 1250,
+    "read_reach": 900,
+    "loops": false,
+    "why": "exp268: scores hold with 400 extra tokens (pages of about 1,000 to 1,250) and collapse with 800. Read reach: Freeway's furthest reads, 1.4% wrong"
+  }
+}

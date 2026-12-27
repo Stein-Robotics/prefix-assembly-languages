@@ -1,0 +1,406 @@
+Python: found the true places by one rule, chose the thing, laid the box round its TRUE place, wrote words and numbers, inserted the picture, graded. Whole frames. The boxes come from the truth: the best case, not play. Late levels are not in the frames.
+
+======== draw `rule`; second fit in the 8-step field, share of kinds: {'freeway': 20.1, 'pong': 0.0, 'asterix': 26.6, 'seaquest': 33.7, 'space_invaders': 32.3, 'asteroids': 21.2, 'ms_pacman': 30.1, 'riverraid': 31.3, 'skiing': 5.7}
+---- field 1, weighted back to the shares of kinds
+freeway                                                  160  on 91.0  fit in 0.0  fit out 1.3  other 3.2  nothing 3.5  none 1.0
+pong                                                      80  on 95.0  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 2.5
+asterix                                                  160  on 89.7  fit in 0.0  fit out 0.0  other 4.9  nothing 1.9  none 3.4
+seaquest                                                 160  on 86.6  fit in 3.0  fit out 0.4  other 2.1  nothing 2.1  none 5.8
+space_invaders                                           160  on 70.5  fit in 0.4  fit out 1.6  other 6.2  nothing 4.6  none 16.6
+asteroids                                                160  on 93.4  fit in 0.0  fit out 0.8  other 1.0  nothing 2.0  none 2.8
+ms_pacman                                                160  on 76.7  fit in 0.0  fit out 0.4  other 0.0  nothing 1.6  none 21.3
+riverraid                                                160  on 47.8  fit in 0.0  fit out 0.4  other 7.7  nothing 26.2  none 17.9
+skiing                                                   160  on 92.6  fit in 0.0  fit out 0.1  other 0.0  nothing 3.6  none 3.6
+five games that passed                                   800  on 78.2  fit in 0.7  fit out 0.7  other 3.4  nothing 7.7  none 9.3
+---- field 4, weighted back to the shares of kinds
+freeway                                                  160  on 69.0  fit in 1.0  fit out 1.5  other 7.2  nothing 9.8  none 11.5
+pong                                                      80  on 88.8  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 8.8
+asterix                                                  160  on 63.9  fit in 5.6  fit out 2.7  other 8.0  nothing 3.2  none 16.6
+seaquest                                                 160  on 67.5  fit in 1.3  fit out 0.4  other 6.7  nothing 1.7  none 22.4
+space_invaders                                           160  on 39.2  fit in 1.6  fit out 2.8  other 17.1  nothing 3.3  none 35.9
+asteroids                                                160  on 81.6  fit in 2.6  fit out 1.3  other 0.0  nothing 2.5  none 12.0
+ms_pacman                                                160  on 56.8  fit in 1.1  fit out 0.4  other 2.5  nothing 3.9  none 35.3
+riverraid                                                160  on 47.3  fit in 3.1  fit out 0.0  other 13.0  nothing 15.9  none 20.7
+skiing                                                   160  on 79.7  fit in 0.0  fit out 0.2  other 1.2  nothing 11.9  none 7.1
+five games that passed                                   800  on 63.1  fit in 1.7  fit out 1.0  other 7.6  nothing 7.0  none 19.6
+---- field 8, weighted back to the shares of kinds
+freeway                                                  160  on 68.2  fit in 4.3  fit out 0.0  other 15.2  nothing 6.5  none 5.7
+pong                                                      80  on 91.3  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 6.2
+asterix                                                  160  on 83.1  fit in 2.7  fit out 0.0  other 5.8  nothing 5.3  none 3.1
+seaquest                                                 160  on 80.7  fit in 3.0  fit out 0.0  other 6.7  nothing 2.5  none 7.1
+space_invaders                                           160  on 64.0  fit in 6.9  fit out 0.0  other 15.0  nothing 3.4  none 10.8
+asteroids                                                160  on 82.5  fit in 2.9  fit out 0.0  other 0.0  nothing 3.3  none 11.3
+ms_pacman                                                160  on 66.7  fit in 1.1  fit out 0.0  other 5.5  nothing 6.2  none 20.4
+riverraid                                                160  on 46.1  fit in 2.7  fit out 0.0  other 9.0  nothing 22.1  none 20.1
+skiing                                                   160  on 83.1  fit in 0.4  fit out 0.0  other 2.4  nothing 10.6  none 3.5
+five games that passed                                   800  on 71.3  fit in 3.2  fit out 0.0  other 6.6  nothing 8.4  none 10.6
+---- field 8 off, weighted back to the shares of kinds
+freeway                                                  160  on 69.2  fit in 4.5  fit out 0.0  other 12.2  nothing 7.0  none 7.0
+pong                                                      80  on 83.8  fit in 0.0  fit out 0.0  other 1.2  nothing 0.0  none 15.0
+asterix                                                  160  on 69.4  fit in 13.8  fit out 1.0  other 4.6  nothing 2.5  none 8.7
+seaquest                                                 160  on 62.0  fit in 7.6  fit out 0.0  other 12.9  nothing 2.5  none 15.0
+space_invaders                                           160  on 43.1  fit in 5.7  fit out 1.7  other 23.6  nothing 5.4  none 20.4
+asteroids                                                160  on 82.6  fit in 7.1  fit out 0.0  other 0.0  nothing 1.1  none 9.3
+ms_pacman                                                160  on 51.3  fit in 4.5  fit out 0.0  other 8.5  nothing 2.9  none 32.8
+riverraid                                                160  on 42.7  fit in 2.7  fit out 0.0  other 13.5  nothing 20.6  none 20.4
+skiing                                                   160  on 85.0  fit in 1.5  fit out 0.1  other 3.5  nothing 5.1  none 4.8
+five games that passed                                   800  on 63.1  fit in 4.9  fit out 0.3  other 10.7  nothing 6.9  none 14.0
+---- as asked (not weighted)
+five passed, 1, one fit                                  721  on 80.0  fit in 0.0  fit out 1.2  other 2.9  nothing 6.9  none 8.9
+five passed, 1, one fit, next 9+ outside                 566  on 84.6  fit in 0.0  fit out 0.4  other 1.8  nothing 6.9  none 6.4
+five passed, 1, several fits                              79  on 45.6  fit in 10.1  fit out 2.5  other 12.7  nothing 6.3  none 22.8
+five passed, 4, one fit                                  638  on 70.5  fit in 0.0  fit out 2.5  other 4.1  nothing 5.0  none 17.9
+five passed, 4, one fit, next 9+ outside                 456  on 69.1  fit in 0.0  fit out 0.2  other 4.8  nothing 6.6  none 19.3
+five passed, 4, several fits                             162  on 28.4  fit in 15.4  fit out 0.0  other 26.5  nothing 9.9  none 19.8
+five passed, 8, one fit                                  400  on 77.8  fit in 0.0  fit out 0.0  other 5.8  nothing 8.5  none 8.0
+five passed, 8, one fit, next 9+ outside                 392  on 78.3  fit in 0.0  fit out 0.0  other 5.6  nothing 8.4  none 7.7
+five passed, 8, several fits                             400  on 56.8  fit in 11.8  fit out 0.0  other 8.0  nothing 6.5  none 17.0
+five passed, 8 off, one fit                              497  on 72.0  fit in 0.0  fit out 0.4  other 8.7  nothing 6.4  none 12.5
+five passed, 8 off, one fit, next 9+ outside             420  on 71.2  fit in 0.0  fit out 0.0  other 9.3  nothing 7.1  none 12.4
+five passed, 8 off, several fits                         303  on 36.6  fit in 22.1  fit out 0.7  other 15.2  nothing 7.9  none 17.5
+Freeway and Pong, 1, one fit                             240  on 90.8  fit in 0.0  fit out 2.1  other 1.7  nothing 4.2  none 1.2
+Freeway and Pong, 1, one fit, next 9+ outside            178  on 93.8  fit in 0.0  fit out 0.6  other 1.7  nothing 2.2  none 1.7
+Freeway and Pong, 4, one fit                             194  on 76.8  fit in 0.0  fit out 3.1  other 3.6  nothing 7.2  none 9.3
+Freeway and Pong, 4, one fit, next 9+ outside            160  on 80.6  fit in 0.0  fit out 0.0  other 4.4  nothing 5.0  none 10.0
+Freeway and Pong, 4, several fits                         46  on 52.2  fit in 8.7  fit out 0.0  other 2.2  nothing 19.6  none 17.4
+Freeway and Pong, 8, one fit                             160  on 80.6  fit in 0.0  fit out 0.0  other 9.4  nothing 3.8  none 6.2
+Freeway and Pong, 8, one fit, next 9+ outside            156  on 80.1  fit in 0.0  fit out 0.0  other 9.6  nothing 3.8  none 6.4
+Freeway and Pong, 8, several fits                         80  on 61.2  fit in 21.2  fit out 0.0  other 1.2  nothing 12.5  none 3.8
+Freeway and Pong, 8 off, one fit                         177  on 79.1  fit in 0.0  fit out 0.0  other 7.3  nothing 2.8  none 10.7
+Freeway and Pong, 8 off, one fit, next 9+ outside        157  on 77.7  fit in 0.0  fit out 0.0  other 7.6  nothing 3.2  none 11.5
+Freeway and Pong, 8 off, several fits                     63  on 47.6  fit in 28.6  fit out 0.0  other 6.3  nothing 12.7  none 4.8
+freeway, 1, one fit                                      160  on 88.8  fit in 0.0  fit out 3.1  other 2.5  nothing 5.0  none 0.6
+freeway, 1, one fit, next 9+ outside                      98  on 92.9  fit in 0.0  fit out 1.0  other 3.1  nothing 2.0  none 1.0
+freeway, 4, one fit                                      114  on 68.4  fit in 0.0  fit out 5.3  other 6.1  nothing 10.5  none 9.6
+freeway, 4, one fit, next 9+ outside                      80  on 72.5  fit in 0.0  fit out 0.0  other 8.8  nothing 7.5  none 11.2
+freeway, 4, several fits                                  46  on 52.2  fit in 8.7  fit out 0.0  other 2.2  nothing 19.6  none 17.4
+freeway, 8, one fit                                       80  on 70.0  fit in 0.0  fit out 0.0  other 18.8  nothing 5.0  none 6.2
+freeway, 8, one fit, next 9+ outside                      77  on 68.8  fit in 0.0  fit out 0.0  other 19.5  nothing 5.2  none 6.5
+freeway, 8, several fits                                  80  on 61.2  fit in 21.2  fit out 0.0  other 1.2  nothing 12.5  none 3.8
+freeway, 8 off, one fit                                   97  on 75.3  fit in 0.0  fit out 0.0  other 12.4  nothing 5.2  none 7.2
+freeway, 8 off, one fit, next 9+ outside                  78  on 71.8  fit in 0.0  fit out 0.0  other 14.1  nothing 6.4  none 7.7
+freeway, 8 off, several fits                              63  on 47.6  fit in 28.6  fit out 0.0  other 6.3  nothing 12.7  none 4.8
+pong, 1, one fit                                          80  on 95.0  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 2.5
+pong, 1, one fit, next 9+ outside                         80  on 95.0  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 2.5
+pong, 4, one fit                                          80  on 88.8  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 8.8
+pong, 4, one fit, next 9+ outside                         80  on 88.8  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 8.8
+pong, 8, one fit                                          80  on 91.2  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 6.2
+pong, 8, one fit, next 9+ outside                         79  on 91.1  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 6.3
+pong, 8 off, one fit                                      80  on 83.8  fit in 0.0  fit out 0.0  other 1.2  nothing 0.0  none 15.0
+pong, 8 off, one fit, next 9+ outside                     79  on 83.5  fit in 0.0  fit out 0.0  other 1.3  nothing 0.0  none 15.2
+asterix, 1, one fit                                      160  on 90.6  fit in 0.0  fit out 0.0  other 3.8  nothing 2.5  none 3.1
+asterix, 1, one fit, next 9+ outside                     100  on 91.0  fit in 0.0  fit out 0.0  other 5.0  nothing 1.0  none 3.0
+asterix, 4, one fit                                      111  on 65.8  fit in 0.0  fit out 7.2  other 7.2  nothing 1.8  none 18.0
+asterix, 4, one fit, next 9+ outside                      80  on 66.2  fit in 0.0  fit out 0.0  other 10.0  nothing 2.5  none 21.2
+asterix, 4, several fits                                  49  on 53.1  fit in 34.7  fit out 0.0  other 4.1  nothing 8.2  none 0.0
+asterix, 8, one fit                                       80  on 83.8  fit in 0.0  fit out 0.0  other 7.5  nothing 5.0  none 3.8
+asterix, 8, one fit, next 9+ outside                      59  on 79.7  fit in 0.0  fit out 0.0  other 10.2  nothing 6.8  none 3.4
+asterix, 8, several fits                                  80  on 81.2  fit in 10.0  fit out 0.0  other 1.2  nothing 6.2  none 1.2
+asterix, 8 off, one fit                                   84  on 79.8  fit in 0.0  fit out 1.2  other 6.0  nothing 2.4  none 10.7
+asterix, 8 off, one fit, next 9+ outside                  66  on 77.3  fit in 0.0  fit out 0.0  other 7.6  nothing 3.0  none 12.1
+asterix, 8 off, several fits                              76  on 50.0  fit in 40.8  fit out 2.6  other 0.0  nothing 2.6  none 3.9
+seaquest, 1, one fit                                     144  on 92.4  fit in 0.0  fit out 0.7  other 0.7  nothing 2.1  none 4.2
+seaquest, 1, one fit, next 9+ outside                    130  on 94.6  fit in 0.0  fit out 0.0  other 0.8  nothing 1.5  none 3.1
+seaquest, 1, several fits                                 16  on 12.5  fit in 43.8  fit out 0.0  other 18.8  nothing 0.0  none 25.0   (under 20: not read)
+seaquest, 4, one fit                                     131  on 74.0  fit in 0.0  fit out 0.8  other 3.1  nothing 1.5  none 20.6
+seaquest, 4, one fit, next 9+ outside                     93  on 68.8  fit in 0.0  fit out 0.0  other 2.2  nothing 2.2  none 26.9
+seaquest, 4, several fits                                 29  on 34.5  fit in 10.3  fit out 0.0  other 34.5  nothing 3.4  none 17.2
+seaquest, 8, one fit                                      80  on 88.8  fit in 0.0  fit out 0.0  other 3.8  nothing 1.2  none 6.2
+seaquest, 8, one fit, next 9+ outside                     78  on 89.7  fit in 0.0  fit out 0.0  other 2.6  nothing 1.3  none 6.4
+seaquest, 8, several fits                                 80  on 65.0  fit in 8.8  fit out 0.0  other 12.5  nothing 5.0  none 8.8
+seaquest, 8 off, one fit                                  97  on 70.1  fit in 0.0  fit out 0.0  other 13.4  nothing 1.0  none 15.5
+seaquest, 8 off, one fit, next 9+ outside                 84  on 67.9  fit in 0.0  fit out 0.0  other 14.3  nothing 1.2  none 16.7
+seaquest, 8 off, several fits                             63  on 42.9  fit in 28.6  fit out 0.0  other 11.1  nothing 6.3  none 11.1
+space_invaders, 1, one fit                               127  on 65.4  fit in 0.0  fit out 3.1  other 6.3  nothing 4.7  none 20.5
+space_invaders, 1, one fit, next 9+ outside               85  on 74.1  fit in 0.0  fit out 0.0  other 4.7  nothing 7.1  none 14.1
+space_invaders, 1, several fits                           33  on 81.8  fit in 3.0  fit out 0.0  other 9.1  nothing 0.0  none 6.1
+space_invaders, 4, one fit                               112  on 38.4  fit in 0.0  fit out 6.2  other 13.4  nothing 2.7  none 39.3
+space_invaders, 4, one fit, next 9+ outside               80  on 41.2  fit in 0.0  fit out 0.0  other 16.2  nothing 3.8  none 38.8
+space_invaders, 4, several fits                           48  on 37.5  fit in 8.3  fit out 0.0  other 27.1  nothing 4.2  none 22.9
+space_invaders, 8, one fit                                80  on 70.0  fit in 0.0  fit out 0.0  other 16.2  nothing 5.0  none 8.8
+space_invaders, 8, one fit, next 9+ outside               76  on 72.4  fit in 0.0  fit out 0.0  other 17.1  nothing 3.9  none 6.6
+space_invaders, 8, several fits                           80  on 51.2  fit in 21.2  fit out 0.0  other 12.5  nothing 0.0  none 15.0
+space_invaders, 8 off, one fit                            79  on 51.9  fit in 0.0  fit out 1.3  other 22.8  nothing 5.1  none 19.0
+space_invaders, 8 off, one fit, next 9+ outside           72  on 52.8  fit in 0.0  fit out 0.0  other 22.2  nothing 5.6  none 19.4
+space_invaders, 8 off, several fits                       81  on 27.2  fit in 14.8  fit out 2.5  other 28.4  nothing 4.9  none 22.2
+asteroids, 1, one fit                                    156  on 92.9  fit in 0.0  fit out 1.3  other 0.6  nothing 1.9  none 3.2
+asteroids, 1, one fit, next 9+ outside                   106  on 94.3  fit in 0.0  fit out 0.0  other 0.9  nothing 1.9  none 2.8
+asteroids, 1, several fits                                 4  on 25.0  fit in 0.0  fit out 25.0  other 0.0  nothing 50.0  none 0.0   (under 20: not read)
+asteroids, 4, one fit                                    141  on 82.3  fit in 0.0  fit out 3.5  other 0.0  nothing 1.4  none 12.8
+asteroids, 4, one fit, next 9+ outside                    81  on 85.2  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 12.3
+asteroids, 4, several fits                                19  on 36.8  fit in 52.6  fit out 0.0  other 0.0  nothing 10.5  none 0.0   (under 20: not read)
+asteroids, 8, one fit                                     80  on 91.2  fit in 0.0  fit out 0.0  other 0.0  nothing 2.5  none 6.2
+asteroids, 8, one fit, next 9+ outside                    78  on 91.0  fit in 0.0  fit out 0.0  other 0.0  nothing 2.6  none 6.4
+asteroids, 8, several fits                                80  on 50.0  fit in 13.8  fit out 0.0  other 0.0  nothing 6.2  none 30.0
+asteroids, 8 off, one fit                                100  on 90.0  fit in 0.0  fit out 0.0  other 0.0  nothing 0.0  none 10.0
+asteroids, 8 off, one fit, next 9+ outside                81  on 90.1  fit in 0.0  fit out 0.0  other 0.0  nothing 0.0  none 9.9
+asteroids, 8 off, several fits                            60  on 43.3  fit in 40.0  fit out 0.0  other 0.0  nothing 6.7  none 10.0
+ms_pacman, 1, one fit                                    160  on 71.2  fit in 0.0  fit out 0.6  other 0.0  nothing 1.9  none 26.2
+ms_pacman, 1, one fit, next 9+ outside                   111  on 85.6  fit in 0.0  fit out 0.0  other 0.0  nothing 0.9  none 13.5
+ms_pacman, 4, one fit                                    126  on 63.5  fit in 0.0  fit out 0.8  other 2.4  nothing 3.2  none 30.2
+ms_pacman, 4, one fit, next 9+ outside                    82  on 67.1  fit in 0.0  fit out 0.0  other 2.4  nothing 4.9  none 25.6
+ms_pacman, 4, several fits                                34  on 2.9  fit in 8.8  fit out 0.0  other 2.9  nothing 2.9  none 82.4
+ms_pacman, 8, one fit                                     80  on 75.0  fit in 0.0  fit out 0.0  other 6.2  nothing 6.2  none 12.5
+ms_pacman, 8, one fit, next 9+ outside                    75  on 78.7  fit in 0.0  fit out 0.0  other 5.3  nothing 5.3  none 10.7
+ms_pacman, 8, several fits                                80  on 47.5  fit in 3.8  fit out 0.0  other 3.8  nothing 6.2  none 38.8
+ms_pacman, 8 off, one fit                                100  on 58.0  fit in 0.0  fit out 0.0  other 10.0  nothing 3.0  none 29.0
+ms_pacman, 8 off, one fit, next 9+ outside                77  on 67.5  fit in 0.0  fit out 0.0  other 9.1  nothing 2.6  none 20.8
+ms_pacman, 8 off, several fits                            60  on 25.0  fit in 20.0  fit out 0.0  other 3.3  nothing 3.3  none 48.3
+riverraid, 1, one fit                                    134  on 49.3  fit in 0.0  fit out 0.0  other 8.2  nothing 25.4  none 17.2
+riverraid, 1, one fit, next 9+ outside                    87  on 51.7  fit in 0.0  fit out 0.0  other 4.6  nothing 28.7  none 14.9
+riverraid, 1, several fits                                26  on 23.1  fit in 0.0  fit out 3.8  other 15.4  nothing 11.5  none 46.2
+riverraid, 4, one fit                                     94  on 58.5  fit in 0.0  fit out 0.0  other 6.4  nothing 14.9  none 20.2
+riverraid, 4, one fit, next 9+ outside                    81  on 56.8  fit in 0.0  fit out 0.0  other 7.4  nothing 16.0  none 19.8
+riverraid, 4, several fits                                66  on 16.7  fit in 12.1  fit out 0.0  other 30.3  nothing 16.7  none 24.2
+riverraid, 8, one fit                                     80  on 56.2  fit in 0.0  fit out 0.0  other 6.2  nothing 22.5  none 15.0
+riverraid, 8, one fit, next 9+ outside                    80  on 56.2  fit in 0.0  fit out 0.0  other 6.2  nothing 22.5  none 15.0
+riverraid, 8, several fits                                80  on 23.8  fit in 8.8  fit out 0.0  other 15.0  nothing 21.2  none 31.2
+riverraid, 8 off, one fit                                 97  on 52.6  fit in 0.0  fit out 0.0  other 9.3  nothing 20.6  none 17.5
+riverraid, 8 off, one fit, next 9+ outside                83  on 54.2  fit in 0.0  fit out 0.0  other 9.6  nothing 22.9  none 13.3
+riverraid, 8 off, several fits                            63  on 12.7  fit in 11.1  fit out 0.0  other 25.4  nothing 15.9  none 34.9
+skiing, 1, one fit                                       160  on 93.8  fit in 0.0  fit out 1.2  other 0.0  nothing 2.5  none 2.5
+skiing, 1, one fit, next 9+ outside                      158  on 93.7  fit in 0.0  fit out 1.3  other 0.0  nothing 2.5  none 2.5
+skiing, 4, one fit                                       160  on 86.9  fit in 0.0  fit out 1.9  other 0.6  nothing 6.9  none 3.8
+skiing, 4, one fit, next 9+ outside                      121  on 85.1  fit in 0.0  fit out 0.8  other 0.8  nothing 8.3  none 5.0
+skiing, 8, one fit                                        80  on 82.5  fit in 0.0  fit out 0.0  other 2.5  nothing 11.2  none 3.8
+skiing, 8, one fit, next 9+ outside                       80  on 82.5  fit in 0.0  fit out 0.0  other 2.5  nothing 11.2  none 3.8
+skiing, 8, several fits                                   80  on 93.8  fit in 6.2  fit out 0.0  other 0.0  nothing 0.0  none 0.0
+skiing, 8 off, one fit                                   124  on 87.1  fit in 0.0  fit out 0.8  other 2.4  nothing 5.6  none 4.0
+skiing, 8 off, one fit, next 9+ outside                  100  on 86.0  fit in 0.0  fit out 0.0  other 3.0  nothing 6.0  none 5.0
+skiing, 8 off, several fits                               36  on 77.8  fit in 16.7  fit out 0.0  other 0.0  nothing 5.6  none 0.0
+---- the five, one fit in the field, next look-alike by distance
+1, next <2.6                                              50  on 38.0  fit in 0.0  fit out 8.0  other 12.0  nothing 14.0  none 28.0
+1, next 2.6-9                                            105  on 75.2  fit in 0.0  fit out 2.9  other 4.8  nothing 3.8  none 13.3
+1, next 9+                                               566  on 84.6  fit in 0.0  fit out 0.4  other 1.8  nothing 6.9  none 6.4
+4, next <2.6                                              84  on 59.5  fit in 0.0  fit out 11.9  other 2.4  nothing 2.4  none 23.8
+4, next 2.6-9                                             98  on 86.7  fit in 0.0  fit out 5.1  other 2.0  nothing 0.0  none 6.1
+4, next 9+                                               456  on 69.1  fit in 0.0  fit out 0.2  other 4.8  nothing 6.6  none 19.3
+8, next <2.6                                               3  on 33.3  fit in 0.0  fit out 0.0  other 33.3  nothing 0.0  none 33.3   (under 20: not read)
+8, next 2.6-9                                              5  on 60.0  fit in 0.0  fit out 0.0  other 0.0  nothing 20.0  none 20.0   (under 20: not read)
+8, next 9+                                               392  on 78.3  fit in 0.0  fit out 0.0  other 5.6  nothing 8.4  none 7.7
+8 off, next <2.6                                          29  on 65.5  fit in 0.0  fit out 3.4  other 10.3  nothing 3.4  none 17.2
+8 off, next 2.6-9                                         48  on 83.3  fit in 0.0  fit out 2.1  other 2.1  nothing 2.1  none 10.4
+8 off, next 9+                                           420  on 71.2  fit in 0.0  fit out 0.0  other 9.3  nothing 7.1  none 12.4
+---- the five, one fit, next 9+ outside, 4 and 8 steps, by look
+thin True                                                177  on 41.2  fit in 0.0  fit out 0.0  other 13.6  nothing 18.6  none 26.6
+thin False                                               671  on 81.8  fit in 0.0  fit out 0.1  other 3.0  nothing 4.5  none 10.6
+1 pixel thick True                                        91  on 30.8  fit in 0.0  fit out 0.0  other 16.5  nothing 26.4  none 26.4
+1 pixel thick False                                      757  on 78.5  fit in 0.0  fit out 0.1  other 3.8  nothing 5.2  none 12.4
+colour outside True                                      149  on 68.5  fit in 0.0  fit out 0.0  other 6.0  nothing 15.4  none 10.1
+colour outside False                                     699  on 74.4  fit in 0.0  fit out 0.1  other 5.0  nothing 5.7  none 14.7
+mixed True                                               129  on 79.1  fit in 0.0  fit out 0.0  other 1.6  nothing 7.8  none 11.6
+mixed False                                              719  on 72.3  fit in 0.0  fit out 0.1  other 5.8  nothing 7.4  none 14.3
+none of these                                            449  on 81.3  fit in 0.0  fit out 0.2  other 2.7  nothing 3.3  none 12.5
+skiing green large tall                                   43  on 97.7  fit in 0.0  fit out 2.3  other 0.0  nothing 0.0  none 0.0
+---- several fits: the one named, % having the property (chance = 1 / fits)
+five passed, 4           71 chance 44 {'largest': 83, 'largest, if one is larger': 69, 'nearest the middle': 59, 'first in reading order': 55, 'topmost': 72, 'lowest': 58, 'leftmost': 45, 'rightmost': 38}
+five passed, 8           274 chance 46 {'largest': 83, 'largest, if one is larger': 58, 'nearest the middle': 80, 'first in reading order': 54, 'topmost': 64, 'lowest': 42, 'leftmost': 55, 'rightmost': 54}
+five passed, 8 off       178 chance 45 {'largest': 82, 'largest, if one is larger': 58, 'nearest the middle': 71, 'first in reading order': 48, 'topmost': 63, 'lowest': 51, 'leftmost': 52, 'rightmost': 55}
+all nine, 4              146 chance 45 {'largest': 84, 'largest, if one is larger': 68, 'nearest the middle': 64, 'first in reading order': 54, 'topmost': 65, 'lowest': 59, 'leftmost': 55, 'rightmost': 39}
+all nine, 8              454 chance 45 {'largest': 83, 'largest, if one is larger': 60, 'nearest the middle': 82, 'first in reading order': 48, 'topmost': 61, 'lowest': 48, 'leftmost': 51, 'rightmost': 52}
+all nine, 8 off          322 chance 45 {'largest': 82, 'largest, if one is larger': 58, 'nearest the middle': 73, 'first in reading order': 41, 'topmost': 58, 'lowest': 59, 'leftmost': 54, 'rightmost': 53}
+
+======== draw `leaves`; second fit in the 8-step field, share of kinds: {'freeway': 12.8, 'pong': 0.0, 'asterix': 5.8, 'seaquest': 25.7, 'space_invaders': 39.2, 'asteroids': 1.6, 'ms_pacman': 14.2, 'riverraid': 16.3, 'skiing': 5.8}
+---- field 1, weighted back to the shares of kinds
+freeway                                                  160  on 96.7  fit in 0.0  fit out 1.1  other 0.0  nothing 1.1  none 1.1
+pong                                                      80  on 98.8  fit in 0.0  fit out 0.0  other 0.0  nothing 1.2  none 0.0
+asterix                                                  160  on 88.0  fit in 0.0  fit out 0.0  other 6.0  nothing 2.4  none 3.7
+seaquest                                                 160  on 83.4  fit in 0.6  fit out 0.3  other 4.1  nothing 3.1  none 8.4
+space_invaders                                           160  on 73.8  fit in 0.5  fit out 1.5  other 4.5  nothing 2.3  none 17.5
+asteroids                                                140  on 96.1  fit in 0.0  fit out 0.1  other 0.0  nothing 0.1  none 3.7
+ms_pacman                                                160  on 86.4  fit in 0.0  fit out 0.0  other 1.6  nothing 0.2  none 11.8
+riverraid                                                160  on 55.7  fit in 0.8  fit out 0.4  other 5.2  nothing 23.6  none 14.3
+skiing                                                   160  on 90.1  fit in 0.0  fit out 0.2  other 0.0  nothing 0.0  none 9.7
+five games that passed                                   780  on 79.8  fit in 0.4  fit out 0.5  other 2.8  nothing 5.8  none 10.7
+---- field 4, weighted back to the shares of kinds
+freeway                                                  160  on 77.5  fit in 0.8  fit out 1.4  other 5.6  nothing 7.7  none 7.0
+pong                                                      80  on 88.8  fit in 0.0  fit out 0.0  other 1.2  nothing 1.2  none 8.8
+asterix                                                  160  on 73.5  fit in 1.0  fit out 0.5  other 7.3  nothing 1.8  none 15.9
+seaquest                                                 160  on 66.9  fit in 1.6  fit out 0.0  other 6.9  nothing 2.5  none 22.1
+space_invaders                                           160  on 45.1  fit in 2.0  fit out 3.9  other 14.0  nothing 6.4  none 28.6
+asteroids                                                140  on 82.0  fit in 0.3  fit out 0.2  other 1.2  nothing 5.0  none 11.3
+ms_pacman                                                160  on 72.3  fit in 0.2  fit out 0.7  other 5.4  nothing 3.0  none 18.4
+riverraid                                                160  on 49.7  fit in 1.6  fit out 0.0  other 6.0  nothing 16.3  none 26.4
+skiing                                                   160  on 80.8  fit in 0.1  fit out 0.1  other 0.0  nothing 6.0  none 13.0
+five games that passed                                   780  on 64.9  fit in 1.1  fit out 0.9  other 5.6  nothing 7.2  none 20.3
+---- field 8, weighted back to the shares of kinds
+freeway                                                  160  on 79.5  fit in 2.2  fit out 0.0  other 9.8  nothing 5.8  none 2.7
+pong                                                      80  on 87.5  fit in 0.0  fit out 0.0  other 1.2  nothing 2.5  none 8.8
+asterix                                                  160  on 83.8  fit in 0.3  fit out 0.0  other 7.1  nothing 5.1  none 3.7
+seaquest                                                 160  on 78.6  fit in 2.2  fit out 0.0  other 6.5  nothing 3.1  none 9.4
+space_invaders                                           160  on 59.8  fit in 10.3  fit out 0.0  other 12.0  nothing 7.3  none 10.5
+asteroids                                                140  on 89.7  fit in 0.2  fit out 0.0  other 0.0  nothing 3.9  none 6.2
+ms_pacman                                                160  on 85.7  fit in 0.2  fit out 0.0  other 4.8  nothing 2.1  none 7.1
+riverraid                                                160  on 52.6  fit in 1.4  fit out 0.0  other 5.6  nothing 23.3  none 17.0
+skiing                                                   160  on 83.1  fit in 0.4  fit out 0.0  other 1.2  nothing 9.4  none 5.9
+five games that passed                                   780  on 72.8  fit in 2.9  fit out 0.0  other 5.1  nothing 9.4  none 9.8
+---- field 8 off, weighted back to the shares of kinds
+freeway                                                  160  on 80.3  fit in 3.5  fit out 0.2  other 8.1  nothing 4.4  none 3.6
+pong                                                      80  on 86.2  fit in 0.0  fit out 0.0  other 2.5  nothing 1.2  none 10.0
+asterix                                                  160  on 69.3  fit in 7.6  fit out 0.1  other 8.3  nothing 2.6  none 12.0
+seaquest                                                 160  on 65.2  fit in 6.4  fit out 0.0  other 9.4  nothing 0.9  none 18.0
+space_invaders                                           160  on 46.7  fit in 8.8  fit out 0.0  other 21.7  nothing 4.0  none 18.8
+asteroids                                                140  on 79.8  fit in 0.4  fit out 0.0  other 0.0  nothing 6.3  none 13.6
+ms_pacman                                                160  on 70.4  fit in 2.0  fit out 0.0  other 9.5  nothing 2.9  none 15.3
+riverraid                                                160  on 45.7  fit in 1.8  fit out 0.0  other 8.9  nothing 21.9  none 21.6
+skiing                                                   160  on 80.0  fit in 1.0  fit out 0.0  other 2.4  nothing 7.1  none 9.5
+five games that passed                                   780  on 63.5  fit in 3.7  fit out 0.0  other 8.5  nothing 8.0  none 16.3
+---- as asked (not weighted)
+five passed, 1, one fit                                  711  on 80.3  fit in 0.0  fit out 1.1  other 3.1  nothing 4.6  none 10.8
+five passed, 1, one fit, next 9+ outside                 595  on 83.9  fit in 0.0  fit out 0.5  other 1.8  nothing 4.7  none 9.1
+five passed, 1, several fits                              69  on 53.6  fit in 10.1  fit out 5.8  other 7.2  nothing 10.1  none 13.0
+five passed, 4, one fit                                  639  on 68.7  fit in 0.0  fit out 2.7  other 3.6  nothing 6.1  none 18.9
+five passed, 4, one fit, next 9+ outside                 463  on 69.3  fit in 0.0  fit out 0.4  other 4.5  nothing 6.0  none 19.7
+five passed, 4, several fits                             141  on 31.2  fit in 19.9  fit out 0.0  other 20.6  nothing 9.2  none 19.1
+five passed, 8, one fit                                  400  on 75.2  fit in 0.0  fit out 0.0  other 5.0  nothing 10.2  none 9.5
+five passed, 8, one fit, next 9+ outside                 392  on 75.8  fit in 0.0  fit out 0.0  other 5.1  nothing 9.9  none 9.2
+five passed, 8, several fits                             380  on 62.4  fit in 12.9  fit out 0.0  other 6.3  nothing 7.6  none 10.8
+five passed, 8 off, one fit                              494  on 71.1  fit in 0.0  fit out 0.0  other 6.9  nothing 6.5  none 15.6
+five passed, 8 off, one fit, next 9+ outside             433  on 69.1  fit in 0.0  fit out 0.0  other 7.4  nothing 6.9  none 16.6
+five passed, 8 off, several fits                         286  on 38.1  fit in 26.6  fit out 0.0  other 15.0  nothing 7.3  none 12.9
+Freeway and Pong, 1, one fit                             240  on 95.8  fit in 0.0  fit out 2.9  other 0.0  nothing 0.8  none 0.4
+Freeway and Pong, 1, one fit, next 9+ outside            196  on 97.4  fit in 0.0  fit out 1.0  other 0.0  nothing 1.0  none 0.5
+Freeway and Pong, 4, one fit                             215  on 80.9  fit in 0.0  fit out 4.2  other 2.8  nothing 5.6  none 6.5
+Freeway and Pong, 4, one fit, next 9+ outside            161  on 83.9  fit in 0.0  fit out 0.0  other 3.7  nothing 4.3  none 8.1
+Freeway and Pong, 4, several fits                         25  on 60.0  fit in 20.0  fit out 0.0  other 4.0  nothing 8.0  none 8.0
+Freeway and Pong, 8, one fit                             160  on 83.8  fit in 0.0  fit out 0.0  other 6.2  nothing 4.4  none 5.6
+Freeway and Pong, 8, one fit, next 9+ outside            155  on 83.2  fit in 0.0  fit out 0.0  other 6.5  nothing 4.5  none 5.8
+Freeway and Pong, 8, several fits                         80  on 76.2  fit in 17.5  fit out 0.0  other 0.0  nothing 2.5  none 3.8
+Freeway and Pong, 8 off, one fit                         178  on 83.7  fit in 0.0  fit out 0.6  other 5.6  nothing 2.8  none 7.3
+Freeway and Pong, 8 off, one fit, next 9+ outside        162  on 84.6  fit in 0.0  fit out 0.0  other 5.6  nothing 3.1  none 6.8
+Freeway and Pong, 8 off, several fits                     62  on 61.3  fit in 35.5  fit out 0.0  other 3.2  nothing 0.0  none 0.0
+freeway, 1, one fit                                      160  on 94.4  fit in 0.0  fit out 4.4  other 0.0  nothing 0.6  none 0.6
+freeway, 1, one fit, next 9+ outside                     116  on 96.6  fit in 0.0  fit out 1.7  other 0.0  nothing 0.9  none 0.9
+freeway, 4, one fit                                      135  on 76.3  fit in 0.0  fit out 6.7  other 3.7  nothing 8.1  none 5.2
+freeway, 4, one fit, next 9+ outside                      81  on 79.0  fit in 0.0  fit out 0.0  other 6.2  nothing 7.4  none 7.4
+freeway, 4, several fits                                  25  on 60.0  fit in 20.0  fit out 0.0  other 4.0  nothing 8.0  none 8.0
+freeway, 8, one fit                                       80  on 80.0  fit in 0.0  fit out 0.0  other 11.2  nothing 6.2  none 2.5
+freeway, 8, one fit, next 9+ outside                      75  on 78.7  fit in 0.0  fit out 0.0  other 12.0  nothing 6.7  none 2.7
+freeway, 8, several fits                                  80  on 76.2  fit in 17.5  fit out 0.0  other 0.0  nothing 2.5  none 3.8
+freeway, 8 off, one fit                                   98  on 81.6  fit in 0.0  fit out 1.0  other 8.2  nothing 4.1  none 5.1
+freeway, 8 off, one fit, next 9+ outside                  82  on 82.9  fit in 0.0  fit out 0.0  other 8.5  nothing 4.9  none 3.7
+freeway, 8 off, several fits                              62  on 61.3  fit in 35.5  fit out 0.0  other 3.2  nothing 0.0  none 0.0
+pong, 1, one fit                                          80  on 98.8  fit in 0.0  fit out 0.0  other 0.0  nothing 1.2  none 0.0
+pong, 1, one fit, next 9+ outside                         80  on 98.8  fit in 0.0  fit out 0.0  other 0.0  nothing 1.2  none 0.0
+pong, 4, one fit                                          80  on 88.8  fit in 0.0  fit out 0.0  other 1.2  nothing 1.2  none 8.8
+pong, 4, one fit, next 9+ outside                         80  on 88.8  fit in 0.0  fit out 0.0  other 1.2  nothing 1.2  none 8.8
+pong, 8, one fit                                          80  on 87.5  fit in 0.0  fit out 0.0  other 1.2  nothing 2.5  none 8.8
+pong, 8, one fit, next 9+ outside                         80  on 87.5  fit in 0.0  fit out 0.0  other 1.2  nothing 2.5  none 8.8
+pong, 8 off, one fit                                      80  on 86.2  fit in 0.0  fit out 0.0  other 2.5  nothing 1.2  none 10.0
+pong, 8 off, one fit, next 9+ outside                     80  on 86.2  fit in 0.0  fit out 0.0  other 2.5  nothing 1.2  none 10.0
+asterix, 1, one fit                                      160  on 91.9  fit in 0.0  fit out 0.0  other 3.8  nothing 1.2  none 3.1
+asterix, 1, one fit, next 9+ outside                      99  on 89.9  fit in 0.0  fit out 0.0  other 5.1  nothing 2.0  none 3.0
+asterix, 4, one fit                                      118  on 72.9  fit in 0.0  fit out 5.9  other 5.1  nothing 1.7  none 14.4
+asterix, 4, one fit, next 9+ outside                      80  on 75.0  fit in 0.0  fit out 0.0  other 7.5  nothing 1.2  none 16.2
+asterix, 4, several fits                                  42  on 33.3  fit in 33.3  fit out 0.0  other 7.1  nothing 16.7  none 9.5
+asterix, 8, one fit                                       80  on 83.8  fit in 0.0  fit out 0.0  other 7.5  nothing 5.0  none 3.8
+asterix, 8, one fit, next 9+ outside                      60  on 78.3  fit in 0.0  fit out 0.0  other 10.0  nothing 6.7  none 5.0
+asterix, 8, several fits                                  80  on 85.0  fit in 5.0  fit out 0.0  other 1.2  nothing 6.2  none 2.5
+asterix, 8 off, one fit                                   89  on 76.4  fit in 0.0  fit out 0.0  other 7.9  nothing 3.4  none 12.4
+asterix, 8 off, one fit, next 9+ outside                  69  on 71.0  fit in 0.0  fit out 0.0  other 10.1  nothing 2.9  none 15.9
+asterix, 8 off, several fits                              71  on 49.3  fit in 40.8  fit out 1.4  other 1.4  nothing 4.2  none 2.8
+seaquest, 1, one fit                                     147  on 87.1  fit in 0.0  fit out 0.0  other 2.7  nothing 2.7  none 7.5
+seaquest, 1, one fit, next 9+ outside                    140  on 88.6  fit in 0.0  fit out 0.0  other 2.9  nothing 2.1  none 6.4
+seaquest, 1, several fits                                 13  on 38.5  fit in 15.4  fit out 7.7  other 23.1  nothing 0.0  none 15.4   (under 20: not read)
+seaquest, 4, one fit                                     140  on 73.6  fit in 0.0  fit out 0.0  other 5.0  nothing 2.9  none 18.6
+seaquest, 4, one fit, next 9+ outside                     92  on 67.4  fit in 0.0  fit out 0.0  other 5.4  nothing 2.2  none 25.0
+seaquest, 4, several fits                                 20  on 25.0  fit in 25.0  fit out 0.0  other 25.0  nothing 0.0  none 25.0
+seaquest, 8, one fit                                      80  on 82.5  fit in 0.0  fit out 0.0  other 7.5  nothing 2.5  none 7.5
+seaquest, 8, one fit, next 9+ outside                     77  on 83.1  fit in 0.0  fit out 0.0  other 7.8  nothing 1.3  none 7.8
+seaquest, 8, several fits                                 80  on 67.5  fit in 8.8  fit out 0.0  other 3.8  nothing 5.0  none 15.0
+seaquest, 8 off, one fit                                 101  on 73.3  fit in 0.0  fit out 0.0  other 9.9  nothing 0.0  none 16.8
+seaquest, 8 off, one fit, next 9+ outside                 89  on 70.8  fit in 0.0  fit out 0.0  other 10.1  nothing 0.0  none 19.1
+seaquest, 8 off, several fits                             59  on 42.4  fit in 33.9  fit out 0.0  other 10.2  nothing 1.7  none 11.9
+space_invaders, 1, one fit                               128  on 70.3  fit in 0.0  fit out 2.3  other 3.9  nothing 2.3  none 21.1
+space_invaders, 1, one fit, next 9+ outside               96  on 75.0  fit in 0.0  fit out 1.0  other 4.2  nothing 3.1  none 16.7
+space_invaders, 1, several fits                           32  on 87.5  fit in 3.1  fit out 0.0  other 6.2  nothing 0.0  none 3.1
+space_invaders, 4, one fit                               115  on 46.1  fit in 0.0  fit out 7.0  other 10.4  nothing 8.7  none 27.8
+space_invaders, 4, one fit, next 9+ outside               80  on 47.5  fit in 0.0  fit out 0.0  other 15.0  nothing 2.5  none 35.0
+space_invaders, 4, several fits                           45  on 40.0  fit in 8.9  fit out 0.0  other 22.2  nothing 4.4  none 24.4
+space_invaders, 8, one fit                                80  on 63.8  fit in 0.0  fit out 0.0  other 12.5  nothing 11.2  none 12.5
+space_invaders, 8, one fit, next 9+ outside               77  on 66.2  fit in 0.0  fit out 0.0  other 13.0  nothing 10.4  none 10.4
+space_invaders, 8, several fits                           80  on 53.8  fit in 26.2  fit out 0.0  other 11.2  nothing 1.2  none 7.5
+space_invaders, 8 off, one fit                            83  on 55.4  fit in 0.0  fit out 0.0  other 19.3  nothing 2.4  none 22.9
+space_invaders, 8 off, one fit, next 9+ outside           79  on 58.2  fit in 0.0  fit out 0.0  other 20.3  nothing 1.3  none 20.3
+space_invaders, 8 off, several fits                       77  on 31.2  fit in 23.4  fit out 0.0  other 26.0  nothing 6.5  none 13.0
+asteroids, 1, one fit                                    136  on 94.1  fit in 0.0  fit out 1.5  other 0.0  nothing 1.5  none 2.9
+asteroids, 1, one fit, next 9+ outside                   111  on 95.5  fit in 0.0  fit out 0.0  other 0.0  nothing 0.9  none 3.6
+asteroids, 1, several fits                                 4  on 25.0  fit in 0.0  fit out 25.0  other 0.0  nothing 50.0  none 0.0   (under 20: not read)
+asteroids, 4, one fit                                    117  on 76.1  fit in 0.0  fit out 6.0  other 0.9  nothing 3.4  none 13.7
+asteroids, 4, one fit, next 9+ outside                    81  on 82.7  fit in 0.0  fit out 0.0  other 1.2  nothing 4.9  none 11.1
+asteroids, 4, several fits                                23  on 43.5  fit in 43.5  fit out 0.0  other 0.0  nothing 13.0  none 0.0
+asteroids, 8, one fit                                     80  on 90.0  fit in 0.0  fit out 0.0  other 0.0  nothing 3.8  none 6.2
+asteroids, 8, one fit, next 9+ outside                    78  on 89.7  fit in 0.0  fit out 0.0  other 0.0  nothing 3.8  none 6.4
+asteroids, 8, several fits                                60  on 73.3  fit in 13.3  fit out 0.0  other 0.0  nothing 11.7  none 1.7
+asteroids, 8 off, one fit                                 92  on 81.5  fit in 0.0  fit out 0.0  other 0.0  nothing 5.4  none 13.0
+asteroids, 8 off, one fit, next 9+ outside                80  on 78.8  fit in 0.0  fit out 0.0  other 0.0  nothing 6.2  none 15.0
+asteroids, 8 off, several fits                            48  on 60.4  fit in 31.2  fit out 0.0  other 0.0  nothing 8.3  none 0.0
+ms_pacman, 1, one fit                                    160  on 74.4  fit in 0.0  fit out 0.0  other 2.5  nothing 0.6  none 22.5
+ms_pacman, 1, one fit, next 9+ outside                   110  on 89.1  fit in 0.0  fit out 0.0  other 0.9  nothing 0.9  none 9.1
+ms_pacman, 4, one fit                                    138  on 66.7  fit in 0.0  fit out 1.4  other 5.8  nothing 2.2  none 23.9
+ms_pacman, 4, one fit, next 9+ outside                    85  on 77.6  fit in 0.0  fit out 0.0  other 5.9  nothing 2.4  none 14.1
+ms_pacman, 4, several fits                                22  on 13.6  fit in 4.5  fit out 9.1  other 9.1  nothing 18.2  none 45.5
+ms_pacman, 8, one fit                                     80  on 91.2  fit in 0.0  fit out 0.0  other 2.5  nothing 1.2  none 5.0
+ms_pacman, 8, one fit, next 9+ outside                    73  on 90.4  fit in 0.0  fit out 0.0  other 2.7  nothing 1.4  none 5.5
+ms_pacman, 8, several fits                                80  on 52.5  fit in 1.2  fit out 0.0  other 18.8  nothing 7.5  none 20.0
+ms_pacman, 8 off, one fit                                108  on 69.4  fit in 0.0  fit out 0.0  other 9.3  nothing 2.8  none 18.5
+ms_pacman, 8 off, one fit, next 9+ outside                81  on 76.5  fit in 0.0  fit out 0.0  other 8.6  nothing 2.5  none 12.3
+ms_pacman, 8 off, several fits                            52  on 36.5  fit in 11.5  fit out 0.0  other 15.4  nothing 5.8  none 30.8
+riverraid, 1, one fit                                    140  on 57.1  fit in 0.0  fit out 0.0  other 9.3  nothing 17.1  none 16.4
+riverraid, 1, one fit, next 9+ outside                    91  on 59.3  fit in 0.0  fit out 0.0  other 3.3  nothing 23.1  none 14.3
+riverraid, 1, several fits                                20  on 15.0  fit in 20.0  fit out 10.0  other 0.0  nothing 25.0  none 30.0
+riverraid, 4, one fit                                    108  on 50.9  fit in 0.0  fit out 0.0  other 2.8  nothing 13.0  none 33.3
+riverraid, 4, one fit, next 9+ outside                    81  on 54.3  fit in 0.0  fit out 0.0  other 3.7  nothing 17.3  none 24.7
+riverraid, 4, several fits                                52  on 21.2  fit in 15.4  fit out 0.0  other 26.9  nothing 15.4  none 21.2
+riverraid, 8, one fit                                     80  on 57.5  fit in 0.0  fit out 0.0  other 3.8  nothing 23.8  none 15.0
+riverraid, 8, one fit, next 9+ outside                    80  on 57.5  fit in 0.0  fit out 0.0  other 3.8  nothing 23.8  none 15.0
+riverraid, 8, several fits                                80  on 27.5  fit in 8.8  fit out 0.0  other 15.0  nothing 21.2  none 27.5
+riverraid, 8 off, one fit                                 94  on 52.1  fit in 0.0  fit out 0.0  other 6.4  nothing 20.2  none 21.3
+riverraid, 8 off, one fit, next 9+ outside                84  on 50.0  fit in 0.0  fit out 0.0  other 6.0  nothing 22.6  none 21.4
+riverraid, 8 off, several fits                            66  on 15.2  fit in 13.6  fit out 0.0  other 25.8  nothing 15.2  none 30.3
+skiing, 1, one fit                                       160  on 90.6  fit in 0.0  fit out 1.9  other 0.0  nothing 0.0  none 7.5
+skiing, 1, one fit, next 9+ outside                      157  on 91.1  fit in 0.0  fit out 1.3  other 0.0  nothing 0.0  none 7.6
+skiing, 4, one fit                                       159  on 87.4  fit in 0.0  fit out 1.3  other 0.0  nothing 4.4  none 6.9
+skiing, 4, one fit, next 9+ outside                      129  on 85.3  fit in 0.0  fit out 1.6  other 0.0  nothing 4.7  none 8.5
+skiing, 4, several fits                                    1  on 0.0  fit in 100.0  fit out 0.0  other 0.0  nothing 0.0  none 0.0   (under 20: not read)
+skiing, 8, one fit                                        80  on 82.5  fit in 0.0  fit out 0.0  other 1.2  nothing 10.0  none 6.2
+skiing, 8, one fit, next 9+ outside                       80  on 82.5  fit in 0.0  fit out 0.0  other 1.2  nothing 10.0  none 6.2
+skiing, 8, several fits                                   80  on 92.5  fit in 7.5  fit out 0.0  other 0.0  nothing 0.0  none 0.0
+skiing, 8 off, one fit                                   124  on 86.3  fit in 0.0  fit out 0.0  other 1.6  nothing 4.8  none 7.3
+skiing, 8 off, one fit, next 9+ outside                  101  on 84.2  fit in 0.0  fit out 0.0  other 2.0  nothing 5.0  none 8.9
+skiing, 8 off, several fits                               36  on 58.3  fit in 38.9  fit out 0.0  other 0.0  nothing 2.8  none 0.0
+---- the five, one fit in the field, next look-alike by distance
+1, next <2.6                                              28  on 28.6  fit in 0.0  fit out 3.6  other 10.7  nothing 3.6  none 53.6
+1, next 2.6-9                                             88  on 72.7  fit in 0.0  fit out 4.5  other 9.1  nothing 4.5  none 9.1
+1, next 9+                                               595  on 83.9  fit in 0.0  fit out 0.5  other 1.8  nothing 4.7  none 9.1
+4, next <2.6                                              66  on 36.4  fit in 0.0  fit out 18.2  other 0.0  nothing 12.1  none 33.3
+4, next 2.6-9                                            110  on 85.5  fit in 0.0  fit out 2.7  other 1.8  nothing 2.7  none 7.3
+4, next 9+                                               463  on 69.3  fit in 0.0  fit out 0.4  other 4.5  nothing 6.0  none 19.7
+8, next <2.6                                               4  on 25.0  fit in 0.0  fit out 0.0  other 0.0  nothing 25.0  none 50.0   (under 20: not read)
+8, next 2.6-9                                              4  on 75.0  fit in 0.0  fit out 0.0  other 0.0  nothing 25.0  none 0.0   (under 20: not read)
+8, next 9+                                               392  on 75.8  fit in 0.0  fit out 0.0  other 5.1  nothing 9.9  none 9.2
+8 off, next <2.6                                          23  on 82.6  fit in 0.0  fit out 0.0  other 4.3  nothing 4.3  none 8.7
+8 off, next 2.6-9                                         38  on 86.8  fit in 0.0  fit out 0.0  other 2.6  nothing 2.6  none 7.9
+8 off, next 9+                                           433  on 69.1  fit in 0.0  fit out 0.0  other 7.4  nothing 6.9  none 16.6
+---- the five, one fit, next 9+ outside, 4 and 8 steps, by look
+thin True                                                177  on 36.7  fit in 0.0  fit out 0.0  other 12.4  nothing 18.1  none 32.8
+thin False                                               678  on 81.6  fit in 0.0  fit out 0.3  other 2.8  nothing 5.2  none 10.2
+1 pixel thick True                                       102  on 28.4  fit in 0.0  fit out 0.0  other 12.7  nothing 18.6  none 40.2
+1 pixel thick False                                      753  on 78.2  fit in 0.0  fit out 0.3  other 3.7  nothing 6.4  none 11.4
+colour outside True                                      131  on 68.7  fit in 0.0  fit out 0.8  other 2.3  nothing 17.6  none 10.7
+colour outside False                                     724  on 72.9  fit in 0.0  fit out 0.1  other 5.2  nothing 6.1  none 15.6
+mixed True                                               135  on 77.0  fit in 0.0  fit out 0.0  other 3.0  nothing 7.4  none 12.6
+mixed False                                              720  on 71.4  fit in 0.0  fit out 0.3  other 5.1  nothing 7.9  none 15.3
+none of these                                            452  on 83.8  fit in 0.0  fit out 0.2  other 2.9  nothing 2.4  none 10.6
+space_invaders yellow small tall                          22  on 40.9  fit in 0.0  fit out 0.0  other 36.4  nothing 13.6  none 9.1
+space_invaders yellow small even                          24  on 66.7  fit in 0.0  fit out 0.0  other 0.0  nothing 0.0  none 33.3
+skiing green large tall                                   53  on 94.3  fit in 0.0  fit out 3.8  other 0.0  nothing 1.9  none 0.0
+space_invaders green small even                           20  on 95.0  fit in 0.0  fit out 0.0  other 0.0  nothing 0.0  none 5.0
+space_invaders pink small even                            24  on 95.8  fit in 0.0  fit out 0.0  other 0.0  nothing 0.0  none 4.2
+---- several fits: the one named, % having the property (chance = 1 / fits)
+five passed, 4           72 chance 43 {'largest': 79, 'largest, if one is larger': 64, 'nearest the middle': 50, 'first in reading order': 44, 'topmost': 57, 'lowest': 54, 'leftmost': 40, 'rightmost': 43}
+five passed, 8           286 chance 43 {'largest': 82, 'largest, if one is larger': 58, 'nearest the middle': 78, 'first in reading order': 52, 'topmost': 57, 'lowest': 38, 'leftmost': 54, 'rightmost': 52}
+five passed, 8 off       185 chance 43 {'largest': 77, 'largest, if one is larger': 48, 'nearest the middle': 61, 'first in reading order': 39, 'topmost': 49, 'lowest': 50, 'leftmost': 54, 'rightmost': 54}
+all nine, 4              124 chance 44 {'largest': 82, 'largest, if one is larger': 66, 'nearest the middle': 55, 'first in reading order': 41, 'topmost': 50, 'lowest': 59, 'leftmost': 52, 'rightmost': 45}
+all nine, 8              476 chance 45 {'largest': 83, 'largest, if one is larger': 63, 'nearest the middle': 83, 'first in reading order': 45, 'topmost': 49, 'lowest': 45, 'leftmost': 53, 'rightmost': 54}
+all nine, 8 off          334 chance 44 {'largest': 80, 'largest, if one is larger': 56, 'nearest the middle': 65, 'first in reading order': 40, 'topmost': 47, 'lowest': 50, 'leftmost': 58, 'rightmost': 53}

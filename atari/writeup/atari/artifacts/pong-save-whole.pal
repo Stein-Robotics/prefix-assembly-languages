@@ -1,0 +1,71 @@
+# pong-short20-whole.pal whose four OLD lines are pong-save.pal's four SAVE lines (exp309): the model itself saves the four cells the next page needs.
+# A LOOK line gives the words and the field of view: rows top bottom cols left right, in steps, 80 to a side of the whole screen. The words and the four numbers stand in the page where the name of the thing would (Python swaps them in; the model writes the name).
+# The paddle's columns are 138 to 147 in pixels. A LOOK line without numbers is a plain look: the name stays. The ball is asked plainly: with rows 13 to 73 the eye says `none` in 7.1% instead of 2.7%, which costs 7.5 (1.6) of 100 points in Python's play (exp309, forecast).
+# pong-short20.pal on the WHOLE screen (exp304, further round, 25 December): only the two walls are changed, from steps 0 and 79 of the cropped screen to 13 and 74 of the whole one; a step down is 2.6 rows.
+# pong-short.pal looking 20 frames ahead, not 24 (exp289: the model has 24 x -1 wrong in 30%).
+# pong-ask.pal (exp288) with a guard for things that are not there (exp289). LOOK names a thing; Python puts the screen on the page there, looked at for that thing, and the model answers with six digits, or `none`.
+# TAKE stores one digit of the newest reading: 1 = tens across, 2 = units across, 3 = tens down, 4 = units down, in steps; 80 steps cross the picture, a step is 2 pixels.
+# Things: pad = green tall, ball = white tiny. `was1` to `pwas2` are written by the model at the end of the page before.
+LOOK pad green tall rows 0 79 cols 69 73
+TAKE py1 3
+TAKE py2 4
+LOOK ball white tiny
+TAKE bx1 1
+TAKE bx2 2
+TAKE by1 3
+TAKE by2 4
+# nothing can be worked out when the ball, the paddle or a cell of the page before is `none`: press WAIT. `none` spreads through sums and is not above 0
+NEED by1 py1 was1 pwas1 ELSE WAIT
+# speed of the ball in rows a frame. Both digits: with one, a move of more than 10 pixels reads as a move the other way
+SUB t1 by1 was1
+MUL vel t1 10
+SUB t1 by2 was2
+ADD vel vel t1
+CLAMP vel -2 2
+# frames until it arrives: tens first, so that short distances stay exact
+SUB t1 7 bx1
+MUL lead t1 10
+SUB lead lead bx2
+MUL lead lead 2
+CLAMP lead 0 20
+MUL shift lead vel
+# bounce off the top wall, then the bottom one
+SUB t1 by1 1
+MUL top t1 10
+SUB t1 by2 3
+ADD top top t1
+MUL top top 2
+ADD over top shift
+IF over > 0 SET over 0
+SUB shift shift over
+SUB shift shift over
+SUB t1 7 by1
+MUL room t1 10
+SUB t1 4 by2
+ADD room room t1
+MUL room room 2
+SUB over room shift
+IF over > 0 SET over 0
+ADD shift shift over
+ADD shift shift over
+# ball below paddle, tens first
+SUB t1 by1 py1
+MUL err t1 10
+SUB t1 by2 py2
+ADD err err t1
+MUL err err 2
+ADD err err shift
+# allow for the paddle's own movement
+SUB t1 py1 pwas1
+MUL slide t1 10
+SUB t1 py2 pwas2
+ADD slide slide t1
+MUL slide slide 2
+SUB err err slide
+CUT slot err -10 -3 2 10
+SAVE by1 was1
+SAVE by2 was2
+SAVE py1 pwas1
+SAVE py2 pwas2
+ACT slot UP UP WAIT DOWN DOWN
+REPEAT 2

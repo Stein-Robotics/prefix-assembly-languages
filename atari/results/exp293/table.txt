@@ -1,0 +1,301 @@
+2000 cases: {'plain': 1686, 'jump': 104, 'gone': 125, 'blink': 85}; rev can be scored for 1516 plain, 74 appear; with a colour twin 611
+true speeds, plain cases, directions: 0:1564 1:338 2:325 3:320 4:317 5:31 6:56 7:49 8:50 9:45 10:40 11:37 12:41 13:34 14:41 15:40 16:44
+
+== one: display {'strength': 0.3, 'rule': 'mix', 'channel': 2}; watched on 300 practised cases during practice
+   step 500: {'on': 60.7, 'within2': 17.6, 'gone': 20.0, 'exact04': 53.1, 'exact14': 0.0, 'sign': 0.0, 'zero': 100.0, 'truth_exact14': 0.0, 'moving said moving': 94.6, 'still said still': 1.5}
+   step 1000: {'on': 62.9, 'within2': 19.1, 'gone': 60.0, 'exact04': 51.2, 'exact14': 0.0, 'sign': 0.0, 'zero': 96.5, 'truth_exact14': 0.0, 'moving said moving': 96.8, 'still said still': 0.0}
+   step 1500: {'on': 58.8, 'within2': 16.5, 'gone': 40.0, 'exact04': 51.4, 'exact14': 1.0, 'sign': 1.8, 'zero': 96.0, 'truth_exact14': 1.0, 'moving said moving': 98.9, 'still said still': 0.0}
+   step 2000: {'on': 59.2, 'within2': 14.6, 'gone': 76.0, 'exact04': 50.9, 'exact14': 0.0, 'sign': 0.0, 'zero': 96.0, 'truth_exact14': 0.0, 'moving said moving': 95.7, 'still said still': 1.5}
+   step 2500: {'on': 73.4, 'within2': 32.6, 'gone': 56.0, 'exact04': 51.6, 'exact14': 0.0, 'sign': 0.0, 'zero': 97.3, 'truth_exact14': 0.0, 'moving said moving': 97.8, 'still said still': 0.0}
+   step 3000: {'on': 79.8, 'within2': 40.8, 'gone': 56.0, 'exact04': 51.9, 'exact14': 0.0, 'sign': 0.0, 'zero': 97.8, 'truth_exact14': 0.0, 'moving said moving': 97.3, 'still said still': 0.0}
+   practice, steps 1 to 500: loss token 0.67 inside 0.167 speed 5.14 | right % token 83 gone 57 speed number 43 not zero 0 moving 72
+   practice, steps 501 to 1000: loss token 0.59 inside 0.140 speed 4.97 | right % token 84 gone 54 speed number 45 not zero 0 moving 72
+   practice, steps 1001 to 1500: loss token 0.58 inside 0.129 speed 4.97 | right % token 84 gone 57 speed number 44 not zero 0 moving 72
+   practice, steps 1501 to 2000: loss token 0.55 inside 0.125 speed 4.96 | right % token 85 gone 60 speed number 44 not zero 0 moving 73
+   practice, steps 2001 to 2500: loss token 0.54 inside 0.114 speed 4.81 | right % token 85 gone 60 speed number 45 not zero 0 moving 73
+   practice, steps 2501 to 3000: loss token 0.52 inside 0.094 speed 4.68 | right % token 86 gone 60 speed number 45 not zero 0 moving 74
+
+== dim: display {'strength': 0.3, 'rule': 'mix', 'channel': 2}; watched on 300 practised cases during practice
+   step 500: {'on': 52.8, 'within2': 11.2, 'gone': 44.0, 'exact04': 53.1, 'exact14': 0.0, 'sign': 0.0, 'zero': 100.0, 'truth_exact14': 0.0, 'moving said moving': 81.2, 'still said still': 40.0}
+   step 1000: {'on': 59.6, 'within2': 19.5, 'gone': 52.0, 'exact04': 51.2, 'exact14': 0.5, 'sign': 2.5, 'zero': 96.0, 'truth_exact14': 0.5, 'moving said moving': 90.9, 'still said still': 23.1}
+   step 1500: {'on': 59.6, 'within2': 16.1, 'gone': 60.0, 'exact04': 46.7, 'exact14': 1.5, 'sign': 13.0, 'zero': 86.7, 'truth_exact14': 2.0, 'moving said moving': 84.9, 'still said still': 23.1}
+   step 2000: {'on': 59.2, 'within2': 18.7, 'gone': 60.0, 'exact04': 48.6, 'exact14': 2.5, 'sign': 8.7, 'zero': 89.4, 'truth_exact14': 2.5, 'moving said moving': 85.5, 'still said still': 29.2}
+   step 2500: {'on': 66.7, 'within2': 24.7, 'gone': 64.0, 'exact04': 49.3, 'exact14': 3.0, 'sign': 12.7, 'zero': 90.3, 'truth_exact14': 3.5, 'moving said moving': 86.6, 'still said still': 41.5}
+   step 3000: {'on': 71.5, 'within2': 32.6, 'gone': 64.0, 'exact04': 50.9, 'exact14': 2.5, 'sign': 7.2, 'zero': 93.8, 'truth_exact14': 2.0, 'moving said moving': 86.0, 'still said still': 50.8}
+   practice, steps 1 to 500: loss token 0.88 inside 0.174 speed 5.06 | right % token 78 gone 39 speed number 43 not zero 0 moving 73
+   practice, steps 501 to 1000: loss token 0.79 inside 0.147 speed 4.82 | right % token 79 gone 40 speed number 44 not zero 1 moving 74
+   practice, steps 1001 to 1500: loss token 0.78 inside 0.139 speed 4.74 | right % token 79 gone 43 speed number 43 not zero 1 moving 76
+   practice, steps 1501 to 2000: loss token 0.76 inside 0.140 speed 4.67 | right % token 79 gone 43 speed number 43 not zero 2 moving 79
+   practice, steps 2001 to 2500: loss token 0.74 inside 0.126 speed 4.48 | right % token 79 gone 43 speed number 44 not zero 2 moving 79
+   practice, steps 2501 to 3000: loss token 0.70 inside 0.106 speed 4.27 | right % token 81 gone 42 speed number 45 not zero 2 moving 81
+
+== channel: display {'strength': 0.3, 'rule': 'mix', 'channel': 2}; watched on 300 practised cases during practice
+   step 500: {'on': 52.1, 'within2': 12.0, 'gone': 24.0, 'exact04': 52.1, 'exact14': 1.0, 'sign': 4.7, 'zero': 97.3, 'truth_exact14': 0.5, 'moving said moving': 79.6, 'still said still': 69.2}
+   step 1000: {'on': 57.3, 'within2': 18.7, 'gone': 44.0, 'exact04': 50.9, 'exact14': 2.5, 'sign': 11.2, 'zero': 93.8, 'truth_exact14': 2.5, 'moving said moving': 90.3, 'still said still': 55.4}
+   step 1500: {'on': 58.1, 'within2': 15.4, 'gone': 36.0, 'exact04': 45.8, 'exact14': 3.5, 'sign': 20.3, 'zero': 83.2, 'truth_exact14': 4.0, 'moving said moving': 88.7, 'still said still': 66.2}
+   step 2000: {'on': 50.2, 'within2': 10.1, 'gone': 64.0, 'exact04': 48.6, 'exact14': 2.0, 'sign': 11.2, 'zero': 89.8, 'truth_exact14': 2.5, 'moving said moving': 80.1, 'still said still': 75.4}
+   step 2500: {'on': 62.2, 'within2': 24.3, 'gone': 56.0, 'exact04': 45.3, 'exact14': 3.5, 'sign': 22.5, 'zero': 82.3, 'truth_exact14': 4.0, 'moving said moving': 88.7, 'still said still': 69.2}
+   step 3000: {'on': 67.0, 'within2': 31.5, 'gone': 52.0, 'exact04': 50.9, 'exact14': 3.5, 'sign': 14.5, 'zero': 92.9, 'truth_exact14': 4.0, 'moving said moving': 87.6, 'still said still': 69.2}
+   practice, steps 1 to 500: loss token 1.09 inside 0.180 speed 4.97 | right % token 72 gone 38 speed number 42 not zero 1 moving 78
+   practice, steps 501 to 1000: loss token 0.91 inside 0.148 speed 4.66 | right % token 75 gone 39 speed number 43 not zero 2 moving 84
+   practice, steps 1001 to 1500: loss token 0.88 inside 0.147 speed 4.61 | right % token 75 gone 42 speed number 42 not zero 2 moving 85
+   practice, steps 1501 to 2000: loss token 0.83 inside 0.139 speed 4.53 | right % token 76 gone 43 speed number 42 not zero 3 moving 88
+   practice, steps 2001 to 2500: loss token 0.82 inside 0.128 speed 4.34 | right % token 77 gone 46 speed number 44 not zero 3 moving 88
+   practice, steps 2501 to 3000: loss token 0.78 inside 0.107 speed 4.15 | right % token 78 gone 44 speed number 45 not zero 3 moving 89
+
+== slow: display {'strength': 0.3, 'rule': 'mix', 'channel': 2}; watched on 300 practised cases during practice
+   step 500: {'on': 59.9, 'within2': 19.5, 'gone': 36.0, 'exact04': 52.6, 'exact14': 0.0, 'sign': 0.4, 'zero': 99.1, 'truth_exact14': 0.0, 'moving said moving': 84.9, 'still said still': 49.2}
+   step 1000: {'on': 58.4, 'within2': 16.1, 'gone': 60.0, 'exact04': 48.8, 'exact14': 2.0, 'sign': 6.2, 'zero': 90.3, 'truth_exact14': 1.5, 'moving said moving': 91.9, 'still said still': 43.1}
+   step 1500: {'on': 56.9, 'within2': 20.2, 'gone': 56.0, 'exact04': 50.0, 'exact14': 3.0, 'sign': 12.3, 'zero': 91.6, 'truth_exact14': 2.5, 'moving said moving': 90.9, 'still said still': 55.4}
+   step 2000: {'on': 66.3, 'within2': 22.8, 'gone': 48.0, 'exact04': 50.9, 'exact14': 1.5, 'sign': 9.4, 'zero': 94.7, 'truth_exact14': 2.0, 'moving said moving': 86.6, 'still said still': 67.7}
+   step 2500: {'on': 67.4, 'within2': 28.8, 'gone': 48.0, 'exact04': 52.1, 'exact14': 3.0, 'sign': 10.5, 'zero': 95.6, 'truth_exact14': 3.5, 'moving said moving': 90.9, 'still said still': 61.5}
+   step 3000: {'on': 70.0, 'within2': 36.0, 'gone': 56.0, 'exact04': 51.6, 'exact14': 2.0, 'sign': 5.8, 'zero': 95.6, 'truth_exact14': 2.0, 'moving said moving': 91.4, 'still said still': 61.5}
+   practice, steps 1 to 500: loss token 1.20 inside 0.161 speed 4.82 | right % token 70 gone 35 speed number 43 not zero 0 moving 75
+   practice, steps 501 to 1000: loss token 0.94 inside 0.127 speed 4.55 | right % token 75 gone 36 speed number 44 not zero 1 moving 81
+   practice, steps 1001 to 1500: loss token 0.88 inside 0.122 speed 4.49 | right % token 75 gone 41 speed number 44 not zero 1 moving 83
+   practice, steps 1501 to 2000: loss token 0.83 inside 0.117 speed 4.45 | right % token 77 gone 44 speed number 43 not zero 2 moving 86
+   practice, steps 2001 to 2500: loss token 0.81 inside 0.111 speed 4.32 | right % token 78 gone 45 speed number 44 not zero 1 moving 86
+   practice, steps 2501 to 3000: loss token 0.79 inside 0.100 speed 4.24 | right % token 78 gone 44 speed number 44 not zero 1 moving 88
+
+== 1. Speed, plain cases, practised (per cent of directions). `two places` needs the frame before to be scoreable, so it has fewer cases; the heads on those same cases are in 1b ==
+base  two places    | n 1510 | exact 0-4 47.0 | exact 1-4 26.4 | within1 0-4 66.3 | sign 75.8 | sign 1-4 72.9 | zero 62.1 | exact 5-8 20.7 | within1 5-8 51.2 | exact 9+ 37.9 | within1 9+ 48.6 | none 7.9
+one     said        | n 1682 | exact 0-4 53.0 | exact 1-4 0.0 | within1 0-4 63.5 | sign 0.0 | sign 1-4 0.0 | zero 96.4 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 3.2
+one     said, on it | n 1324 | exact 0-4 54.0 | exact 1-4 0.0 | within1 0-4 65.4 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one     at truth    | n 1682 | exact 0-4 55.0 | exact 1-4 0.0 | within1 0-4 65.8 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one   two places    | n 1510 | exact 0-4 33.2 | exact 1-4 13.5 | within1 0-4 51.2 | sign 73.2 | sign 1-4 67.0 | zero 47.5 | exact 5-8 14.6 | within1 5-8 26.8 | exact 9+ 17.1 | within1 9+ 19.3 | none 5.6
+dim     said        | n 1682 | exact 0-4 52.9 | exact 1-4 2.3 | within1 0-4 64.0 | sign 7.4 | sign 1-4 5.9 | zero 94.4 | exact 5-8 0.0 | within1 5-8 2.0 | exact 9+ 0.6 | within1 9+ 0.6 | none 3.7
+dim     said, on it | n 1206 | exact 0-4 55.4 | exact 1-4 1.9 | within1 0-4 67.2 | sign 6.8 | sign 1-4 5.2 | zero 98.3 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+dim     at truth    | n 1682 | exact 0-4 55.2 | exact 1-4 2.5 | within1 0-4 66.5 | sign 7.4 | sign 1-4 6.6 | zero 98.3 | exact 5-8 0.0 | within1 5-8 2.0 | exact 9+ 0.6 | within1 9+ 0.6 | none 0.0
+channel said        | n 1682 | exact 0-4 51.7 | exact 1-4 3.8 | within1 0-4 62.9 | sign 14.5 | sign 1-4 10.8 | zero 91.0 | exact 5-8 0.0 | within1 5-8 3.1 | exact 9+ 0.6 | within1 9+ 0.6 | none 3.2
+channel said, on it | n 1190 | exact 0-4 54.1 | exact 1-4 4.1 | within1 0-4 66.6 | sign 16.3 | sign 1-4 11.9 | zero 96.2 | exact 5-8 0.0 | within1 5-8 4.0 | exact 9+ 1.0 | within1 9+ 1.0 | none 0.0
+channel at truth    | n 1682 | exact 0-4 54.7 | exact 1-4 4.2 | within1 0-4 66.2 | sign 15.6 | sign 1-4 11.4 | zero 96.0 | exact 5-8 0.0 | within1 5-8 3.1 | exact 9+ 0.6 | within1 9+ 0.6 | none 0.0
+slow    said        | n 1682 | exact 0-4 51.6 | exact 1-4 1.9 | within1 0-4 62.2 | sign 7.2 | sign 1-4 5.5 | zero 92.3 | exact 5-8 0.0 | within1 5-8 1.0 | exact 9+ 1.2 | within1 9+ 1.2 | none 4.0
+slow    said, on it | n 1178 | exact 0-4 53.5 | exact 1-4 1.5 | within1 0-4 65.4 | sign 8.0 | sign 1-4 6.1 | zero 96.9 | exact 5-8 0.0 | within1 5-8 1.3 | exact 9+ 2.2 | within1 9+ 2.2 | none 0.0
+slow    at truth    | n 1682 | exact 0-4 54.3 | exact 1-4 1.9 | within1 0-4 65.6 | sign 7.5 | sign 1-4 5.9 | zero 97.3 | exact 5-8 0.0 | within1 5-8 1.0 | exact 9+ 1.2 | within1 9+ 1.2 | none 0.0
+
+== 1. Speed, plain cases, unseen (per cent of directions). `two places` needs the frame before to be scoreable, so it has fewer cases; the heads on those same cases are in 1b ==
+base  two places    | n 1522 | exact 0-4 42.6 | exact 1-4 22.3 | within1 0-4 60.0 | sign 63.8 | sign 1-4 61.8 | zero 57.9 | exact 5-8 20.0 | within1 5-8 49.3 | exact 9+ 34.6 | within1 9+ 41.2 | none 22.1
+one     said        | n 1690 | exact 0-4 50.0 | exact 1-4 0.0 | within1 0-4 61.7 | sign 0.0 | sign 1-4 0.0 | zero 92.1 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 8.2
+one     said, on it | n 1262 | exact 0-4 53.5 | exact 1-4 0.0 | within1 0-4 66.0 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one     at truth    | n 1690 | exact 0-4 54.3 | exact 1-4 0.0 | within1 0-4 67.0 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one   two places    | n 1522 | exact 0-4 34.1 | exact 1-4 19.3 | within1 0-4 52.3 | sign 68.0 | sign 1-4 63.5 | zero 45.3 | exact 5-8 10.7 | within1 5-8 22.7 | exact 9+ 22.1 | within1 9+ 22.1 | none 10.8
+dim     said        | n 1690 | exact 0-4 49.0 | exact 1-4 2.1 | within1 0-4 60.7 | sign 6.3 | sign 1-4 5.4 | zero 88.5 | exact 5-8 0.0 | within1 5-8 1.1 | exact 9+ 1.9 | within1 9+ 1.9 | none 10.5
+dim     said, on it | n 1202 | exact 0-4 55.8 | exact 1-4 3.0 | within1 0-4 68.1 | sign 8.2 | sign 1-4 7.3 | zero 97.3 | exact 5-8 0.0 | within1 5-8 1.7 | exact 9+ 2.4 | within1 9+ 2.4 | none 0.0
+dim     at truth    | n 1690 | exact 0-4 53.9 | exact 1-4 2.3 | within1 0-4 67.1 | sign 6.6 | sign 1-4 5.7 | zero 97.4 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 1.9 | within1 9+ 2.5 | none 0.0
+channel said        | n 1690 | exact 0-4 48.1 | exact 1-4 3.3 | within1 0-4 60.2 | sign 12.6 | sign 1-4 10.1 | zero 85.8 | exact 5-8 0.0 | within1 5-8 3.4 | exact 9+ 1.3 | within1 9+ 1.3 | none 10.2
+channel said, on it | n 1130 | exact 0-4 56.3 | exact 1-4 4.9 | within1 0-4 69.6 | sign 15.9 | sign 1-4 12.8 | zero 97.4 | exact 5-8 0.0 | within1 5-8 4.6 | exact 9+ 2.1 | within1 9+ 2.1 | none 0.0
+channel at truth    | n 1690 | exact 0-4 54.2 | exact 1-4 3.6 | within1 0-4 68.2 | sign 13.2 | sign 1-4 10.1 | zero 96.8 | exact 5-8 0.0 | within1 5-8 3.4 | exact 9+ 1.9 | within1 9+ 1.9 | none 0.0
+slow    said        | n 1690 | exact 0-4 46.9 | exact 1-4 1.5 | within1 0-4 57.4 | sign 4.0 | sign 1-4 3.0 | zero 85.1 | exact 5-8 0.0 | within1 5-8 1.1 | exact 9+ 0.0 | within1 9+ 0.0 | none 14.0
+slow    said, on it | n 1084 | exact 0-4 54.1 | exact 1-4 2.3 | within1 0-4 66.4 | sign 5.5 | sign 1-4 4.2 | zero 98.0 | exact 5-8 0.0 | within1 5-8 1.7 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+slow    at truth    | n 1690 | exact 0-4 54.0 | exact 1-4 1.5 | within1 0-4 66.9 | sign 4.2 | sign 1-4 3.0 | zero 98.3 | exact 5-8 0.0 | within1 5-8 1.1 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+
+== 1b. The same on the cases `two places` can be scored on, both sets ==
+base  two places    | n 3032 | exact 0-4 44.8 | exact 1-4 24.3 | within1 0-4 63.1 | sign 69.7 | sign 1-4 67.2 | zero 60.0 | exact 5-8 20.4 | within1 5-8 50.3 | exact 9+ 36.2 | within1 9+ 44.9 | none 15.0
+one     said        | n 3032 | exact 0-4 54.3 | exact 1-4 0.0 | within1 0-4 64.5 | sign 0.0 | sign 1-4 0.0 | zero 94.5 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 5.7
+one     said, on it | n 2324 | exact 0-4 56.6 | exact 1-4 0.0 | within1 0-4 67.7 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one     at truth    | n 3032 | exact 0-4 57.4 | exact 1-4 0.0 | within1 0-4 68.2 | sign 0.0 | sign 1-4 0.0 | zero 100.0 | exact 5-8 0.0 | within1 5-8 0.0 | exact 9+ 0.0 | within1 9+ 0.0 | none 0.0
+one   two places    | n 3032 | exact 0-4 33.6 | exact 1-4 16.4 | within1 0-4 51.7 | sign 70.6 | sign 1-4 65.2 | zero 46.4 | exact 5-8 12.7 | within1 5-8 24.8 | exact 9+ 19.6 | within1 9+ 20.7 | none 8.2
+dim     said        | n 3032 | exact 0-4 53.4 | exact 1-4 2.3 | within1 0-4 64.0 | sign 7.0 | sign 1-4 6.0 | zero 91.4 | exact 5-8 0.0 | within1 5-8 1.9 | exact 9+ 1.1 | within1 9+ 1.1 | none 7.0
+dim     said, on it | n 2174 | exact 0-4 58.3 | exact 1-4 2.6 | within1 0-4 69.6 | sign 7.9 | sign 1-4 6.7 | zero 97.9 | exact 5-8 0.0 | within1 5-8 0.9 | exact 9+ 0.6 | within1 9+ 0.6 | none 0.0
+dim     at truth    | n 3032 | exact 0-4 57.3 | exact 1-4 2.5 | within1 0-4 68.6 | sign 7.3 | sign 1-4 6.6 | zero 97.9 | exact 5-8 0.0 | within1 5-8 1.3 | exact 9+ 1.1 | within1 9+ 1.4 | none 0.0
+channel said        | n 3032 | exact 0-4 52.5 | exact 1-4 3.6 | within1 0-4 63.4 | sign 13.4 | sign 1-4 10.6 | zero 88.7 | exact 5-8 0.0 | within1 5-8 3.2 | exact 9+ 1.1 | within1 9+ 1.1 | none 6.3
+channel said, on it | n 2088 | exact 0-4 57.6 | exact 1-4 4.4 | within1 0-4 69.7 | sign 15.9 | sign 1-4 12.1 | zero 97.0 | exact 5-8 0.0 | within1 5-8 4.3 | exact 9+ 1.8 | within1 9+ 1.8 | none 0.0
+channel at truth    | n 3032 | exact 0-4 57.2 | exact 1-4 4.1 | within1 0-4 68.9 | sign 14.4 | sign 1-4 10.8 | zero 96.6 | exact 5-8 0.0 | within1 5-8 3.2 | exact 9+ 1.4 | within1 9+ 1.4 | none 0.0
+slow    said        | n 3032 | exact 0-4 51.8 | exact 1-4 1.7 | within1 0-4 61.9 | sign 5.4 | sign 1-4 4.2 | zero 89.0 | exact 5-8 0.0 | within1 5-8 1.3 | exact 9+ 0.4 | within1 9+ 0.4 | none 8.6
+slow    said, on it | n 2044 | exact 0-4 56.2 | exact 1-4 2.0 | within1 0-4 67.7 | sign 6.8 | sign 1-4 5.3 | zero 97.7 | exact 5-8 0.0 | within1 5-8 1.7 | exact 9+ 0.6 | within1 9+ 0.6 | none 0.0
+slow    at truth    | n 3032 | exact 0-4 57.0 | exact 1-4 1.7 | within1 0-4 68.2 | sign 5.8 | sign 1-4 4.6 | zero 98.0 | exact 5-8 0.0 | within1 5-8 1.3 | exact 9+ 0.4 | within1 9+ 0.4 | none 0.0
+
+== 1c. moving or still (plain cases, both sets) ==
+one     said: moving said moving 94.5 | still said still 0.0 | at truth: moving said moving 100.0 | still said still 0.0
+dim     said: moving said moving 80.5 | still said still 53.6 | at truth: moving said moving 88.7 | still said still 55.9
+channel said: moving said moving 86.9 | still said still 61.1 | at truth: moving said moving 95.1 | still said still 68.1
+slow    said: moving said moving 84.9 | still said still 51.5 | at truth: moving said moving 93.9 | still said still 57.6
+
+== 2. Place and colour. Each arm on its own display; then what a display costs before any practice on it ==
+practised base    shown one     (look3000 through its reader) | n 887 | on it 83.4 | within 1 40.2 | within 2 70.2 | said gone 5.9 | gone when gone 63.0 | n gone 73 | n twins 256 | twin: on target 83.6 | twin: on the twin 0.8
+practised base    shown dim     (look3000 through its reader) | n 887 | on it 74.2 | within 1 27.4 | within 2 56.0 | said gone 7.1 | gone when gone 64.4 | n gone 73 | n twins 256 | twin: on target 75.4 | twin: on the twin 1.2
+practised base    shown channel (look3000 through its reader) | n 887 | on it 58.4 | within 1 24.4 | within 2 43.1 | said gone 19.3 | gone when gone 52.1 | n gone 73 | n twins 256 | twin: on target 45.7 | twin: on the twin 9.4
+practised one     shown one     (own display) | n 887 | on it 78.2 | within 1 14.7 | within 2 41.8 | said gone 3.5 | gone when gone 65.8 | n gone 73 | n twins 256 | twin: on target 75.8 | twin: on the twin 2.3
+practised one     shown dim     (never practised on it) | n 887 | on it 70.9 | within 1 10.4 | within 2 34.2 | said gone 4.8 | gone when gone 60.3 | n gone 73 | n twins 256 | twin: on target 66.4 | twin: on the twin 2.7
+practised one     shown channel (never practised on it) | n 887 | on it 58.7 | within 1 9.2 | within 2 27.8 | said gone 14.0 | gone when gone 58.9 | n gone 73 | n twins 256 | twin: on target 45.3 | twin: on the twin 9.4
+practised dim     shown dim     (own display) | n 887 | on it 71.4 | within 1 11.7 | within 2 32.8 | said gone 3.8 | gone when gone 64.4 | n gone 73 | n twins 256 | twin: on target 67.6 | twin: on the twin 4.3
+practised channel shown channel (own display) | n 887 | on it 70.2 | within 1 12.3 | within 2 33.9 | said gone 3.3 | gone when gone 52.1 | n gone 73 | n twins 256 | twin: on target 62.1 | twin: on the twin 10.5
+practised slow    shown channel (own display) | n 887 | on it 69.7 | within 1 12.7 | within 2 36.5 | said gone 4.1 | gone when gone 53.4 | n gone 73 | n twins 256 | twin: on target 60.2 | twin: on the twin 9.8
+unseen    base    shown one     (look3000 through its reader) | n 903 | on it 75.2 | within 1 37.5 | within 2 64.2 | said gone 16.5 | gone when gone 86.5 | n gone 52 | n twins 355 | twin: on target 70.4 | twin: on the twin 0.8
+unseen    base    shown dim     (look3000 through its reader) | n 903 | on it 68.8 | within 1 24.1 | within 2 50.8 | said gone 18.3 | gone when gone 88.5 | n gone 52 | n twins 355 | twin: on target 64.5 | twin: on the twin 2.5
+unseen    base    shown channel (look3000 through its reader) | n 903 | on it 41.4 | within 1 15.7 | within 2 30.0 | said gone 43.0 | gone when gone 86.5 | n gone 52 | n twins 355 | twin: on target 35.5 | twin: on the twin 6.2
+unseen    one     shown one     (own display) | n 903 | on it 75.0 | within 1 11.0 | within 2 35.4 | said gone 8.0 | gone when gone 84.6 | n gone 52 | n twins 355 | twin: on target 69.6 | twin: on the twin 3.4
+unseen    one     shown dim     (never practised on it) | n 903 | on it 68.0 | within 1 8.3 | within 2 29.5 | said gone 9.5 | gone when gone 80.8 | n gone 52 | n twins 355 | twin: on target 62.5 | twin: on the twin 3.4
+unseen    one     shown channel (never practised on it) | n 903 | on it 48.5 | within 1 6.0 | within 2 19.7 | said gone 24.0 | gone when gone 76.9 | n gone 52 | n twins 355 | twin: on target 40.6 | twin: on the twin 7.6
+unseen    dim     shown dim     (own display) | n 903 | on it 70.7 | within 1 8.6 | within 2 29.9 | said gone 11.1 | gone when gone 82.7 | n gone 52 | n twins 355 | twin: on target 67.6 | twin: on the twin 1.7
+unseen    channel shown channel (own display) | n 903 | on it 66.4 | within 1 8.6 | within 2 27.7 | said gone 10.7 | gone when gone 75.0 | n gone 52 | n twins 355 | twin: on target 58.0 | twin: on the twin 9.9
+unseen    slow    shown channel (own display) | n 903 | on it 63.8 | within 1 8.9 | within 2 27.9 | said gone 14.3 | gone when gone 71.2 | n gone 52 | n twins 355 | twin: on target 52.4 | twin: on the twin 9.9
+
+== 3. Speed said (exact, speeds 0 to 4 | exact, 1 to 4 | n directions), both sets, by kind of case ==
+base  two places
+      all                    44.8 | 24.3 | 3032
+      tiny                   41.9 | 21.5 | 578
+      small                  43.8 | 24.7 | 1182
+      medium                 51.2 | 25.2 | 868
+      large                  37.6 | 24.8 | 404
+      ground scrolls         46.4 | 20.6 | 308
+      ground still           44.6 | 24.7 | 2724
+      ground flat            46.4 | 27.2 | 946
+      cut by the edge        58.6 | 27.0 | 248
+      overlap                40.2 | 20.0 | 212
+      clutter                45.3 | 23.6 | 1852
+      stays in its token     47.4 | 24.2 | 2426
+      changes token          29.0 | 24.7 | 606
+      a ghost with its words None | None | 0
+      picture 160 high       44.3 | 20.7 | 742
+      210 high               46.3 | 21.8 | 776
+      a tiny thing moving 1 pixel: exact  15.3 sign  32.2 of 59
+one     said
+      all                    51.5 | 0.0 | 3372
+      tiny                   54.6 | 0.0 | 642
+      small                  48.6 | 0.0 | 1324
+      medium                 55.3 | 0.0 | 964
+      large                  46.7 | 0.0 | 442
+      ground scrolls         53.8 | 0.0 | 340
+      ground still           51.2 | 0.0 | 3032
+      ground flat            51.4 | 0.0 | 1040
+      cut by the edge        52.0 | 0.0 | 488
+      overlap                55.3 | 0.0 | 232
+      clutter                51.8 | 0.0 | 2046
+      stays in its token     55.1 | 0.0 | 2718
+      changes token          28.7 | 0.0 | 654
+      a ghost with its words 59.1 | 0.0 | 26
+      picture 160 high       51.6 | 0.0 | 834
+      210 high               53.3 | 0.0 | 864
+      a tiny thing moving 1 pixel: exact   0.0 sign   0.0 of 59
+one   two places
+      all                    33.6 | 16.4 | 3032
+      tiny                   32.7 | 14.7 | 578
+      small                  33.6 | 18.7 | 1182
+      medium                 35.4 | 15.3 | 868
+      large                  31.1 | 14.5 | 404
+      ground scrolls         30.8 | 10.3 | 308
+      ground still           33.9 | 17.1 | 2724
+      ground flat            33.9 | 17.1 | 946
+      cut by the edge        42.7 | 10.8 | 248
+      overlap                35.3 | 17.3 | 212
+      clutter                34.5 | 16.6 | 1852
+      stays in its token     37.3 | 18.5 | 2426
+      changes token          11.2 | 9.3 | 606
+      a ghost with its words None | None | 0
+      picture 160 high       32.5 | 15.3 | 742
+      210 high               33.8 | 16.8 | 776
+      a tiny thing moving 1 pixel: exact  22.0 sign  45.8 of 59
+dim     said
+      all                    50.9 | 2.2 | 3372
+      tiny                   53.9 | 2.7 | 642
+      small                  48.7 | 2.0 | 1324
+      medium                 53.4 | 2.6 | 964
+      large                  47.8 | 1.6 | 442
+      ground scrolls         53.1 | 3.1 | 340
+      ground still           50.7 | 2.1 | 3032
+      ground flat            50.2 | 1.9 | 1040
+      cut by the edge        50.8 | 2.2 | 488
+      overlap                50.8 | 0.0 | 232
+      clutter                51.3 | 2.8 | 2046
+      stays in its token     54.7 | 2.0 | 2718
+      changes token          27.2 | 2.9 | 654
+      a ghost with its words 72.7 | 0.0 | 26
+      picture 160 high       49.1 | 2.3 | 834
+      210 high               53.4 | 2.4 | 864
+      a tiny thing moving 1 pixel: exact   0.0 sign   3.4 of 59
+channel said
+      all                    49.9 | 3.5 | 3372
+      tiny                   52.6 | 4.5 | 642
+      small                  48.0 | 2.8 | 1324
+      medium                 52.7 | 4.0 | 964
+      large                  45.4 | 3.7 | 442
+      ground scrolls         53.8 | 6.3 | 340
+      ground still           49.5 | 3.2 | 3032
+      ground flat            49.4 | 4.4 | 1040
+      cut by the edge        48.7 | 2.7 | 488
+      overlap                53.3 | 4.7 | 232
+      clutter                50.5 | 4.6 | 2046
+      stays in its token     53.7 | 4.2 | 2718
+      changes token          26.1 | 1.1 | 654
+      a ghost with its words 72.7 | 0.0 | 26
+      picture 160 high       49.1 | 3.5 | 834
+      210 high               50.5 | 2.7 | 864
+      a tiny thing moving 1 pixel: exact   0.0 sign   6.8 of 59
+slow    said
+      all                    49.2 | 1.7 | 3372
+      tiny                   49.6 | 3.2 | 642
+      small                  48.2 | 1.5 | 1324
+      medium                 52.8 | 1.1 | 964
+      large                  43.4 | 1.6 | 442
+      ground scrolls         50.7 | 1.6 | 340
+      ground still           49.0 | 1.7 | 3032
+      ground flat            47.5 | 1.2 | 1040
+      cut by the edge        47.7 | 1.1 | 488
+      overlap                50.8 | 1.2 | 232
+      clutter                49.5 | 2.0 | 2046
+      stays in its token     52.8 | 1.8 | 2718
+      changes token          26.6 | 1.5 | 654
+      a ghost with its words 63.6 | 0.0 | 26
+      picture 160 high       48.9 | 1.9 | 834
+      210 high               50.3 | 1.5 | 864
+      a tiny thing moving 1 pixel: exact   0.0 sign   3.4 of 59
+
+== 4. By true speed (speed said; both sets): exact | sign | n ==
+base  two places   0: 60.0|.|1492  1: 18.5|49.1|281  2: 27.2|67.0|276  3: 21.1|77.4|266  4: 30.3|75.7|284  5: 22.7|81.8|22  6: 25.0|81.2|48  7: 11.6|74.4|43  8: 22.7|84.1|44  9: 7.7|66.7|39  10: 41.2|76.5|34  11: 31.0|79.3|29  12: 30.6|77.8|36  13: 51.5|75.8|33  14: 42.4|78.8|33  15: 35.3|67.6|34  16: 52.6|71.1|38
+one     said       0: 94.2|.|1564  1: 0.0|0.0|338  2: 0.0|0.0|325  3: 0.0|0.0|320  4: 0.0|0.0|317  5: 0.0|0.0|31  6: 0.0|0.0|56  7: 0.0|0.0|49  8: 0.0|0.0|50  9: 0.0|0.0|45  10: 0.0|0.0|40  11: 0.0|0.0|37  12: 0.0|0.0|41  13: 0.0|0.0|34  14: 0.0|0.0|41  15: 0.0|0.0|40  16: 0.0|0.0|44
+one   two places   0: 46.4|.|1492  1: 18.1|47.3|281  2: 18.8|64.9|276  3: 16.9|74.8|266  4: 12.0|74.3|284  5: 31.8|77.3|22  6: 10.4|83.3|48  7: 9.3|81.4|43  8: 9.1|90.9|44  9: 2.6|87.2|39  10: 11.8|79.4|34  11: 34.5|82.8|29  12: 19.4|83.3|36  13: 21.2|90.9|33  14: 18.2|78.8|33  15: 14.7|82.4|34  16: 36.8|89.5|38
+dim     said       0: 91.4|.|1564  1: 0.0|1.8|338  2: 0.6|5.5|325  3: 0.6|6.6|320  4: 7.9|9.1|317  5: 0.0|12.9|31  6: 0.0|19.6|56  7: 0.0|8.2|49  8: 0.0|8.0|50  9: 0.0|11.1|45  10: 5.0|15.0|40  11: 0.0|13.5|37  12: 2.4|4.9|41  13: 0.0|0.0|34  14: 2.4|9.8|41  15: 0.0|5.0|40  16: 0.0|6.8|44
+channel said       0: 88.4|.|1564  1: 0.0|4.1|338  2: 1.2|12.9|325  3: 4.1|11.9|320  4: 9.1|13.2|317  5: 0.0|29.0|31  6: 0.0|14.3|56  7: 0.0|24.5|49  8: 0.0|22.0|50  9: 0.0|20.0|45  10: 0.0|12.5|40  11: 0.0|18.9|37  12: 2.4|22.0|41  13: 0.0|23.5|34  14: 2.4|26.8|41  15: 2.5|17.5|40  16: 0.0|29.5|44
+slow    said       0: 88.7|.|1564  1: 0.0|1.5|338  2: 0.3|4.3|325  3: 1.2|3.4|320  4: 5.4|7.9|317  5: 0.0|12.9|31  6: 0.0|5.4|56  7: 0.0|6.1|49  8: 0.0|2.0|50  9: 0.0|8.9|45  10: 0.0|10.0|40  11: 0.0|13.5|37  12: 0.0|17.1|41  13: 2.9|5.9|34  14: 2.4|19.5|41  15: 0.0|7.5|40  16: 0.0|4.5|44
+
+== 5. Scored apart (both sets) ==
+one     jumps (104 cases): pointing on it 75.0 | said gone 6.7 | answer has the sign of the raw change   0.0 of the drift   0.0 (147) | says 0  93.2 | said moving  93.3
+one     blink, the target is in the older frame only (85): said gone  76.5; gone from both (125): said gone  73.6
+one     appear, frames in the other order, the target is in the newer frame only (74): on it  73.0 said gone   5.4 speed 0 both ways  94.6 said moving  94.6
+one     creeping (true speed 0 or 1): zero said 0  94.2 | 1 pixel: exact   0.0 said 0  94.4 sign   0.0 (338)
+one     control, the frames in the other order (every speed turns round): n 3032 | exact 0-4 54.0 | exact 1-4 0.0 | sign 0.0 | zero 94.0 | place on it 75.7 | within 2 38.0
+one     control, the newer frame twice (nothing moved): speed said 0  94.2 | said still   0.0 | place on it 76.6 | within 2 38.6
+dim     jumps (104 cases): pointing on it 64.4 | said gone 13.5 | answer has the sign of the raw change   1.4 of the drift   2.0 (147) | says 0  83.7 | said moving  62.5
+dim     blink, the target is in the older frame only (85): said gone  30.6; gone from both (125): said gone  72.0
+dim     appear, frames in the other order, the target is in the newer frame only (74): on it  66.2 said gone   5.4 speed 0 both ways  89.2 said moving  67.6
+dim     creeping (true speed 0 or 1): zero said 0  91.4 | 1 pixel: exact   0.0 said 0  89.1 sign   1.8 (338)
+dim     control, the frames in the other order (every speed turns round): n 3032 | exact 0-4 53.4 | exact 1-4 1.7 | sign 6.5 | zero 91.8 | place on it 71.5 | within 2 30.9
+dim     control, the newer frame twice (nothing moved): speed said 0  93.4 | said still  53.0 | place on it 74.8 | within 2 37.0
+channel jumps (104 cases): pointing on it 60.6 | said gone 12.5 | answer has the sign of the raw change   7.5 of the drift   8.2 (147) | says 0  73.5 | said moving  80.8
+channel blink, the target is in the older frame only (85): said gone  54.1; gone from both (125): said gone  61.6
+channel appear, frames in the other order, the target is in the newer frame only (74): on it  59.5 said gone   8.1 speed 0 both ways  67.6 said moving  83.8
+channel creeping (true speed 0 or 1): zero said 0  88.4 | 1 pixel: exact   0.0 said 0  83.7 sign   4.1 (338)
+channel control, the frames in the other order (every speed turns round): n 3032 | exact 0-4 52.8 | exact 1-4 3.5 | sign 11.8 | zero 89.3 | place on it 67.0 | within 2 31.0
+channel control, the newer frame twice (nothing moved): speed said 0  92.9 | said still  70.6 | place on it 71.3 | within 2 34.4
+slow    jumps (104 cases): pointing on it 60.6 | said gone 12.5 | answer has the sign of the raw change   3.4 of the drift   3.4 (147) | says 0  80.3 | said moving  80.8
+slow    blink, the target is in the older frame only (85): said gone  45.9; gone from both (125): said gone  60.8
+slow    appear, frames in the other order, the target is in the newer frame only (74): on it  63.5 said gone   8.1 speed 0 both ways  79.7 said moving  85.1
+slow    creeping (true speed 0 or 1): zero said 0  88.7 | 1 pixel: exact   0.0 said 0  85.2 sign   1.5 (338)
+slow    control, the frames in the other order (every speed turns round): n 3032 | exact 0-4 51.9 | exact 1-4 2.0 | sign 6.0 | zero 89.0 | place on it 66.7 | within 2 32.0
+slow    control, the newer frame twice (nothing moved): speed said 0  91.7 | said still  63.1 | place on it 69.8 | within 2 34.8
+
+== 6. The commonest wrong answers (speed said, plain cases, true speed up to 4, both sets): true -> said, count ==
+one     wrong 1390 of 2864: {'said 0': 1224, 'none': 166}
+        1->0: 163  2->0: 157  -1->0: 156  3->0: 154  -3->0: 152  4->0: 151  -4->0: 146  -2->0: 145  0->None: 90  -2->None: 14  -4->None: 13  1->None: 12
+dim     wrong 1405 of 2864: {'said 0': 1051, 'none': 196, 'wrong sign': 72, 'true 0, said a speed': 41, 'right sign, off by 1': 25, 'right sign, further off': 20}
+        1->0: 153  -1->0: 148  2->0: 136  3->0: 135  -3->0: 122  -2->0: 120  4->0: 119  -4->0: 118  0->None: 93  0->4: 19  -2->None: 17  -3->None: 15
+channel wrong 1435 of 2864: {'said 0': 1013, 'none': 199, 'true 0, said a speed': 71, 'wrong sign': 62, 'right sign, off by 1': 50, 'right sign, further off': 40}
+        1->0: 146  -1->0: 137  2->0: 130  -3->0: 122  -2->0: 121  3->0: 120  4->0: 119  -4->0: 118  0->None: 110  0->4: 25  1->None: 18  0->-3: 17
+slow    wrong 1455 of 2864: {'said 0': 1095, 'none': 254, 'true 0, said a speed': 40, 'wrong sign': 33, 'right sign, further off': 17, 'right sign, off by 1': 16}
+        1->0: 146  -3->0: 143  -1->0: 142  0->None: 137  -2->0: 137  3->0: 136  2->0: 135  -4->0: 129  4->0: 127  1->None: 24  -1->None: 17  2->None: 16
+
+== 7. one: is the speed in the tokens at all? A least-squares line from tokens to place and speed (a labelled check for diagnosis, no practice) ==
+   the target token             {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 25.98, 'place down': 32.57, 'speed across': 0.92, 'speed down': 0.97}, 'mean_error_speed': 2.59, 'speed_exact_0_to_4': 55.0, 'speed_exact_1_to_4': 0.0, 'speed_within_1_0_to_4': 60.9, 'speed_sign': 0.0, 'zero_said_zero': 100.0, 'speed_explained': 0.0}
+   that and the token it was in {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 20.69, 'place down': 26.49, 'speed across': 0.96, 'speed down': 1.01}, 'mean_error_speed': 2.62, 'speed_exact_0_to_4': 38.8, 'speed_exact_1_to_4': 5.3, 'speed_within_1_0_to_4': 59.4, 'speed_sign': 28.0, 'zero_said_zero': 66.3, 'speed_explained': 0.061}
+   the mean of the 64           {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 37.13, 'place down': 42.72, 'speed across': 0.97, 'speed down': 0.95}, 'mean_error_speed': 2.6, 'speed_exact_0_to_4': 54.9, 'speed_exact_1_to_4': 0.0, 'speed_within_1_0_to_4': 60.3, 'speed_sign': 0.2, 'zero_said_zero': 99.9, 'speed_explained': -0.0}
+
+== 7. dim: is the speed in the tokens at all? A least-squares line from tokens to place and speed (a labelled check for diagnosis, no practice) ==
+   the target token             {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 25.12, 'place down': 31.05, 'speed across': 0.94, 'speed down': 0.92}, 'mean_error_speed': 2.61, 'speed_exact_0_to_4': 53.8, 'speed_exact_1_to_4': 0.3, 'speed_within_1_0_to_4': 60.7, 'speed_sign': 2.0, 'zero_said_zero': 97.7, 'speed_explained': 0.008}
+   that and the token it was in {'weight': 10000.0, 'cases': [4000, 841], 'middle_error': {'place across': 10.09, 'place down': 15.4, 'speed across': 1.14, 'speed down': 1.07}, 'mean_error_speed': 2.54, 'speed_exact_0_to_4': 35.2, 'speed_exact_1_to_4': 6.4, 'speed_within_1_0_to_4': 56.0, 'speed_sign': 36.3, 'zero_said_zero': 58.8, 'speed_explained': 0.142}
+   the mean of the 64           {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 37.08, 'place down': 41.91, 'speed across': 0.94, 'speed down': 0.96}, 'mean_error_speed': 2.59, 'speed_exact_0_to_4': 55.0, 'speed_exact_1_to_4': 0.0, 'speed_within_1_0_to_4': 60.3, 'speed_sign': 0.0, 'zero_said_zero': 100.0, 'speed_explained': -0.001}
+
+== 7. channel: is the speed in the tokens at all? A least-squares line from tokens to place and speed (a labelled check for diagnosis, no practice) ==
+   the target token             {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 26.23, 'place down': 32.35, 'speed across': 0.95, 'speed down': 0.91}, 'mean_error_speed': 2.6, 'speed_exact_0_to_4': 54.7, 'speed_exact_1_to_4': 0.2, 'speed_within_1_0_to_4': 60.6, 'speed_sign': 1.0, 'zero_said_zero': 99.4, 'speed_explained': 0.006}
+   that and the token it was in {'weight': 10000.0, 'cases': [4000, 841], 'middle_error': {'place across': 10.53, 'place down': 16.43, 'speed across': 1.22, 'speed down': 1.11}, 'mean_error_speed': 2.5, 'speed_exact_0_to_4': 30.7, 'speed_exact_1_to_4': 10.3, 'speed_within_1_0_to_4': 54.8, 'speed_sign': 48.4, 'zero_said_zero': 47.4, 'speed_explained': 0.181}
+   the mean of the 64           {'weight': 100000.0, 'cases': [4000, 841], 'middle_error': {'place across': 37.3, 'place down': 42.39, 'speed across': 0.95, 'speed down': 0.93}, 'mean_error_speed': 2.59, 'speed_exact_0_to_4': 55.0, 'speed_exact_1_to_4': 0.0, 'speed_within_1_0_to_4': 60.9, 'speed_sign': 0.1, 'zero_said_zero': 100.0, 'speed_explained': 0.0}

@@ -1,0 +1,249 @@
+
+######## step0
+card {'pong': 97.08333333333333, 'freeway': 95.0, 'long_pages_whole': 67.0, 'long_within_2': 74.0, 'long_none': 29.6, 'alone_within_2': 72.1, 'alone_none': 32.5, 'frames_within_2': 95.6, 'done': True}
+-- old: exp308's 300 programs (marks 1, 3, 4, 6); 538 looks, 300 pages, tokens [572, 1157], pages without a wrong word 10.0
+   all                      twinned  402: on it 82.1, within 2 67.4, a twin 6.0 | there  454: false none 1.5 | empty  84: none 41.7 | next name wrong 72.9, new line wrong 8.9, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   95: on it 72.6, within 2 51.6, a twin 9.5 | there  106: false none 2.8 | empty  21: none 33.3 | next name wrong 74.8, new line wrong 11.8, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   70: on it 75.7, within 2 58.6, a twin 10.0 | there   82: false none 0.0 | empty  17: none 35.3 | next name wrong 70.7, new line wrong 9.1, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  123: on it 87.8, within 2 78.9, a twin 2.4 | there  135: false none 0.7 | empty  28: none 39.3 | next name wrong 71.2, new line wrong 7.4, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  114: on it 87.7, within 2 73.7, a twin 4.4 | there  131: false none 2.3 | empty  18: none 61.1 | next name wrong 74.5, new line wrong 8.1, model's own word is the thing's name 100.0
+   1 word                    twinned   77: on it 81.8, within 2 57.1, a twin 7.8 | there   83: false none 1.2 | empty  17: none 70.6 | next name wrong 59.0, new line wrong 13.0, model's own word is the thing's name 100.0
+   2 words                   twinned  144: on it 77.1, within 2 62.5, a twin 4.9 | there  163: false none 1.2 | empty  33: none 39.4 | next name wrong 64.3, new line wrong 5.1, model's own word is the thing's name 100.0
+   3 words                   twinned  130: on it 86.2, within 2 80.0, a twin 4.6 | there  150: false none 2.7 | empty  25: none 36.0 | next name wrong 84.0, new line wrong 10.3, model's own word is the thing's name 100.0
+   4 words                   twinned   51: on it 86.3, within 2 64.7, a twin 9.8 | there   58: false none 0.0 | empty   9: none 11.1 | next name wrong 89.6, new line wrong 10.4, model's own word is the thing's name 100.0
+   picture past token 900    twinned    2: on it 50.0, within 2 50.0, a twin 50.0 | there    2: false none 0.0 | empty   0: none None | next name wrong 100.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture before 900        twinned  400: on it 82.2, within 2 67.5, a twin 5.8 | there  452: false none 1.5 | empty  84: none 41.7 | next name wrong 72.8, new line wrong 9.0, model's own word is the thing's name 100.0
+   wrong places: {'none': 7, 'a twin': 24, 'nothing': 14, 'beside it': 20, 'another thing': 11} | a place on an empty field: {'nothing': 8, 'a twin': 33, 'another thing': 8}
+   wrong words: 506 of 205416 {'take: next line': 349, 'look: form': 48, 'next line': 44, 'answer': 25, 'take: taken': 13, 'value': 12, 'operand': 9, 'op': 2}
+-- new: new cases, three in ten empty (mark 2); 958 looks, 503 pages, tokens [529, 1220], pages without a wrong word 7.6
+   all                      twinned  616: on it 72.6, within 2 58.3, a twin 7.6 | there  700: false none 2.4 | empty 258: none 31.8 | next name wrong 72.9, new line wrong 8.1, model's own word is the thing's name 100.0
+   band 3 to 5               twinned  142: on it 60.6, within 2 42.3, a twin 20.4 | there  160: false none 1.2 | empty  61: none 27.9 | next name wrong 76.9, new line wrong 9.5, model's own word is the thing's name 100.0
+   band 6 to 9               twinned  127: on it 74.8, within 2 57.5, a twin 7.1 | there  141: false none 2.1 | empty  52: none 23.1 | next name wrong 77.2, new line wrong 7.3, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  180: on it 74.4, within 2 64.4, a twin 3.9 | there  214: false none 2.3 | empty  80: none 37.5 | next name wrong 71.8, new line wrong 9.9, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  167: on it 79.0, within 2 65.9, a twin 1.2 | there  185: false none 3.8 | empty  65: none 35.4 | next name wrong 67.2, new line wrong 5.6, model's own word is the thing's name 100.0
+   1 word                    twinned  104: on it 76.9, within 2 61.5, a twin 3.8 | there  116: false none 2.6 | empty  36: none 27.8 | next name wrong 59.2, new line wrong 7.9, model's own word is the thing's name 100.0
+   2 words                   twinned  230: on it 69.6, within 2 53.5, a twin 9.6 | there  258: false none 1.9 | empty  95: none 27.4 | next name wrong 73.7, new line wrong 5.1, model's own word is the thing's name 100.0
+   3 words                   twinned  214: on it 75.2, within 2 63.6, a twin 7.0 | there  247: false none 2.8 | empty 101: none 35.6 | next name wrong 74.1, new line wrong 9.5, model's own word is the thing's name 100.0
+   4 words                   twinned   68: on it 67.6, within 2 52.9, a twin 8.8 | there   79: false none 2.5 | empty  26: none 38.5 | next name wrong 85.7, new line wrong 14.3, model's own word is the thing's name 100.0
+   picture past token 900    twinned    7: on it 57.1, within 2 28.6, a twin 0.0 | there    7: false none 0.0 | empty   1: none 100.0 | next name wrong 37.5, new line wrong 12.5, model's own word is the thing's name 100.0
+   picture before 900        twinned  609: on it 72.7, within 2 58.6, a twin 7.7 | there  693: false none 2.5 | empty 257: none 31.5 | next name wrong 73.2, new line wrong 8.1, model's own word is the thing's name 100.0
+   line                      twinned  188: on it 71.8, within 2 53.2, a twin 7.4 | there  215: false none 2.3 | empty  69: none 31.9 | next name wrong 69.4, new line wrong 8.8, model's own word is the thing's name 100.0
+   held line                 twinned  186: on it 68.8, within 2 52.2, a twin 7.5 | there  209: false none 2.9 | empty  78: none 28.2 | next name wrong 71.4, new line wrong 7.0, model's own word is the thing's name 100.0
+   dark                      twinned  123: on it 74.8, within 2 65.9, a twin 8.1 | there  141: false none 2.8 | empty  49: none 28.6 | next name wrong 74.2, new line wrong 8.9, model's own word is the thing's name 100.0
+   neither                   twinned  119: on it 77.3, within 2 68.1, a twin 7.6 | there  135: false none 1.5 | empty  62: none 38.7 | next name wrong 78.7, new line wrong 8.1, model's own word is the thing's name 100.0
+   wrong places: {'nothing': 69, 'a twin': 47, 'another thing': 18, 'beside it': 32, 'none': 17} | a place on an empty field: {'a twin': 68, 'another thing': 38, 'nothing': 70}
+   wrong words: 874 of 346929 {'take: next line': 604, 'next line': 94, 'look: form': 78, 'answer': 39, 'value': 21, 'take: taken': 16, 'operand': 6, 'destination': 4}
+-- late: 900 tokens of extra text; 318 looks, 180 pages, tokens [1523, 2074], pages without a wrong word 3.9
+   all                      twinned  243: on it 80.2, within 2 62.6, a twin 5.8 | there  272: false none 1.5 | empty  46: none 32.6 | next name wrong 83.0, new line wrong 9.1, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   57: on it 71.9, within 2 52.6, a twin 8.8 | there   63: false none 3.2 | empty  12: none 25.0 | next name wrong 86.7, new line wrong 10.7, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   47: on it 76.6, within 2 61.7, a twin 12.8 | there   54: false none 0.0 | empty   7: none 28.6 | next name wrong 86.9, new line wrong 6.6, model's own word is the thing's name 100.0
+   band 10 to 24             twinned   67: on it 85.1, within 2 65.7, a twin 1.5 | there   74: false none 0.0 | empty  16: none 43.8 | next name wrong 80.0, new line wrong 11.1, model's own word is the thing's name 100.0
+   band 25 to 80             twinned   72: on it 84.7, within 2 68.1, a twin 2.8 | there   81: false none 2.5 | empty  11: none 27.3 | next name wrong 80.4, new line wrong 7.6, model's own word is the thing's name 100.0
+   1 word                    twinned   51: on it 76.5, within 2 56.9, a twin 5.9 | there   56: false none 0.0 | empty  10: none 40.0 | next name wrong 77.3, new line wrong 12.1, model's own word is the thing's name 100.0
+   2 words                   twinned   87: on it 74.7, within 2 56.3, a twin 5.7 | there   97: false none 2.1 | empty  12: none 41.7 | next name wrong 75.2, new line wrong 9.2, model's own word is the thing's name 100.0
+   3 words                   twinned   74: on it 89.2, within 2 77.0, a twin 1.4 | there   86: false none 2.3 | empty  16: none 31.2 | next name wrong 91.2, new line wrong 9.8, model's own word is the thing's name 100.0
+   4 words                   twinned   31: on it 80.6, within 2 54.8, a twin 16.1 | there   33: false none 0.0 | empty   8: none 12.5 | next name wrong 92.7, new line wrong 2.4, model's own word is the thing's name 100.0
+   picture past token 900    twinned  243: on it 80.2, within 2 62.6, a twin 5.8 | there  272: false none 1.5 | empty  46: none 32.6 | next name wrong 83.0, new line wrong 9.1, model's own word is the thing's name 100.0
+   extra text before         twinned   89: on it 85.4, within 2 69.7, a twin 4.5 | there   96: false none 1.0 | empty  17: none 35.3 | next name wrong 78.8, new line wrong 9.7, model's own word is the thing's name 100.0
+   extra text between        twinned   75: on it 76.0, within 2 53.3, a twin 8.0 | there   84: false none 2.4 | empty  14: none 28.6 | next name wrong 81.6, new line wrong 7.1, model's own word is the thing's name 100.0
+   extra text other          twinned   79: on it 78.5, within 2 63.3, a twin 5.1 | there   92: false none 1.1 | empty  15: none 33.3 | next name wrong 88.8, new line wrong 10.3, model's own word is the thing's name 100.0
+   pages without a wrong word by extra text: {'before': 5.0, 'between': 3.3, 'other': 3.3}
+   wrong places: {'none': 4, 'a twin': 14, 'nothing': 12, 'beside it': 18, 'another thing': 6} | a place on an empty field: {'nothing': 5, 'a twin': 23, 'another thing': 3}
+   wrong words: 490 of 123129 {'take: next line': 234, 'answer': 102, 'next line': 30, 'value': 30, 'look: form': 29, 'operand': 24, 'take: taken': 17, 'destination': 8}
+-- edge, the thing meant 0 to 1 pixel inside its band, reader alone: twinned  291: on it 67.0, within 2 47.1, a twin 11.0 | there  291: false none 10.0 | empty   0: none None
+-- decisions whole, pong to 1980       18.8 of 240 | tokens 1980 to 1987 | wrong words {'answer': 308, 'operand': 41, 'value again': 29, 'next line': 29}
+-- decisions whole, freeway to 1980    42.9 of 240 | tokens 1980 to 1987 | wrong words {'answer': 82, 'operand': 45, 'destination': 19, 'value': 18}
+-- decisions whole, pong none 0        97.5 of 240 | tokens 573 to 622 | wrong words {'value': 5, 'operand': 1}
+-- decisions whole, freeway none 0     95.4 of 240 | tokens 823 to 836 | wrong words {'value': 7, 'form': 3, 'operand': 2}
+-- decisions whole, pong before 800    90.8 of 240 | tokens 1373 to 1429 | wrong words {'answer': 11, 'operand': 10, 'value': 4}
+-- decisions whole, freeway before 800 81.7 of 240 | tokens 1623 to 1643 | wrong words {'operand': 14, 'destination': 11, 'target': 11, 'value': 4}
+-- decisions whole, pong between 800   89.2 of 240 | tokens 1373 to 1429 | wrong words {'answer': 13, 'operand': 12, 'value': 4}
+-- decisions whole, freeway between 800 77.5 of 240 | tokens 1623 to 1643 | wrong words {'value': 20, 'operand': 14, 'target': 10, 'destination': 8}
+-- decisions whole, pong other 800     53.8 of 240 | tokens 1378 to 1554 | wrong words {'value': 105, 'answer': 29, 'operand': 13, 'destination': 1}
+-- decisions whole, freeway other 800  33.3 of 240 | tokens 1623 to 1812 | wrong words {'value': 181, 'destination': 18, 'operand': 15, 'answer': 12}
+-- freeway car, alone: 5461 cars: on it 75.5, within 2 71.5 | no car: none 30.8 of 39
+-- freeway chicken, alone: 600 frames: on it 72.3, within 2 56.2
+-- pong paddle, alone: 600 there: within 2 93.0, false none 0.0 | away 0: none None
+-- freeway car, band car +0, alone: 1802 cars: on it 80.5, within 2 76.1 | no car: none 41.7 of 12
+-- freeway car, band car -1, alone: 1802 cars: on it 69.7, within 2 62.2 | no car: none 25.0 of 12
+-- freeway car, band car +1, alone: 1802 cars: on it 84.7, within 2 78.0 | no car: none 25.0 of 12
+-- freeway car, band mid +0, alone: 1802 cars: on it 84.3, within 2 78.2 | no car: none 33.3 of 12
+-- freeway car, band mid -1, alone: 1802 cars: on it 71.6, within 2 65.7 | no car: none 75.0 of 12
+-- freeway car, band mid +1, alone: 1802 cars: on it 82.5, within 2 73.6 | no car: none 16.7 of 12
+-- pong ball, alone: 510 there: within 2 91.0, false none 1.4 | away 90: none 100.0
+-- pong ball, rows 13 to 73, alone: 510 there: within 2 87.8, false none 4.1 | away 90: none 100.0
+-- Freeway inside programs, one frame a page: lanes 1340 cars: on it 76.2, within 2 72.4 | no car: none 9.1 of 11 | chicken 154 frames: on it 77.3, within 2 56.5 | next name wrong 62.9 | pages without a wrong word 16.6
+-- save lines {'lines': 1005, 'right': 97.91, 'older_value_there': 931, 'right_there': 98.07, 'older_value_written': 0.11, 'none': 62, 'none_right': 100.0}
+-- pong-save none 0: whole 50.5, slips 108, tokens to 1116
+-- pong-save before 400: whole 49.0, slips 130, tokens to 1521
+-- pong-save between 400: whole 48.0, slips 132, tokens to 1520
+-- pong-save other 400: whole 45.0, slips 144, tokens to 1661
+-- pong-save before 800: whole 28.5, slips 231, tokens to 1918
+-- pong-save between 800: whole 30.0, slips 238, tokens to 1917
+-- pong-save other 800: whole 18.0, slips 448, tokens to 2062
+
+######## step1500
+card {'pong': 81.25, 'freeway': 85.83333333333333, 'long_pages_whole': 90.0, 'long_within_2': 78.8, 'long_none': 63.0, 'alone_within_2': 77.3, 'alone_none': 64.4, 'frames_within_2': 95.6, 'done': True}
+-- old: exp308's 300 programs (marks 1, 3, 4, 6); 539 looks, 300 pages, tokens [572, 1157], pages without a wrong word 86.3
+   all                      twinned  403: on it 79.2, within 2 65.8, a twin 3.7 | there  455: false none 6.6 | empty  84: none 73.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   96: on it 81.2, within 2 61.5, a twin 4.2 | there  107: false none 3.7 | empty  21: none 57.1 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   70: on it 80.0, within 2 64.3, a twin 1.4 | there   82: false none 4.9 | empty  17: none 70.6 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  123: on it 75.6, within 2 71.5, a twin 5.7 | there  135: false none 7.4 | empty  28: none 85.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  114: on it 80.7, within 2 64.0, a twin 2.6 | there  131: false none 9.2 | empty  18: none 77.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned   76: on it 75.0, within 2 60.5, a twin 6.6 | there   82: false none 4.9 | empty  17: none 82.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   2 words                   twinned  146: on it 80.1, within 2 60.3, a twin 0.7 | there  165: false none 6.7 | empty  33: none 75.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   3 words                   twinned  130: on it 78.5, within 2 70.8, a twin 5.4 | there  150: false none 6.7 | empty  25: none 76.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   51: on it 84.3, within 2 76.5, a twin 3.9 | there   58: false none 8.6 | empty   9: none 44.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned    2: on it 100.0, within 2 100.0, a twin 0.0 | there    2: false none 0.0 | empty   0: none None | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture before 900        twinned  401: on it 79.1, within 2 65.6, a twin 3.7 | there  453: false none 6.6 | empty  84: none 73.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   wrong places: {'none': 30, 'beside it': 20, 'a twin': 15, 'nothing': 17, 'another thing': 7} | a place on an empty field: {'a twin': 16, 'another thing': 6}
+   wrong words: 48 of 205351 {'answer': 16, 'value': 13, 'operand': 8, 'value again': 6, 'next line': 2, 'op': 2, 'destination': 1}
+-- new: new cases, three in ten empty (mark 2); 959 looks, 503 pages, tokens [529, 1220], pages without a wrong word 90.7
+   all                      twinned  615: on it 71.5, within 2 55.4, a twin 3.1 | there  700: false none 8.3 | empty 259: none 64.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 3 to 5               twinned  142: on it 61.3, within 2 43.7, a twin 8.5 | there  160: false none 10.0 | empty  61: none 52.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 6 to 9               twinned  127: on it 68.5, within 2 48.8, a twin 3.1 | there  141: false none 7.8 | empty  52: none 69.2 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  180: on it 75.0, within 2 61.7, a twin 1.7 | there  214: false none 6.5 | empty  81: none 72.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  166: on it 78.9, within 2 63.9, a twin 0.0 | there  185: false none 9.2 | empty  65: none 61.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned  104: on it 64.4, within 2 53.8, a twin 2.9 | there  117: false none 10.3 | empty  36: none 66.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   2 words                   twinned  229: on it 69.9, within 2 50.2, a twin 0.9 | there  257: false none 10.9 | empty  96: none 61.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   3 words                   twinned  214: on it 75.7, within 2 63.1, a twin 5.6 | there  247: false none 5.7 | empty 101: none 64.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   68: on it 75.0, within 2 51.5, a twin 2.9 | there   79: false none 5.1 | empty  26: none 73.1 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned    7: on it 71.4, within 2 71.4, a twin 0.0 | there    7: false none 14.3 | empty   1: none 100.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture before 900        twinned  608: on it 71.5, within 2 55.3, a twin 3.1 | there  693: false none 8.2 | empty 258: none 64.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   line                      twinned  188: on it 75.0, within 2 52.7, a twin 3.7 | there  215: false none 8.8 | empty  69: none 71.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   held line                 twinned  185: on it 66.5, within 2 51.9, a twin 2.7 | there  209: false none 7.2 | empty  79: none 58.2 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   dark                      twinned  123: on it 70.7, within 2 60.2, a twin 3.3 | there  141: false none 9.9 | empty  49: none 67.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   neither                   twinned  119: on it 74.8, within 2 60.5, a twin 2.5 | there  135: false none 7.4 | empty  62: none 62.9 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   wrong places: {'another thing': 22, 'a twin': 19, 'beside it': 43, 'none': 58, 'nothing': 45} | a place on an empty field: {'a twin': 38, 'nothing': 31, 'another thing': 23}
+   wrong words: 49 of 346688 {'value': 22, 'operand': 10, 'answer': 10, 'op': 2, 'target': 1, 'form': 1, 'take: taken': 1, 'value again': 1}
+-- late: 900 tokens of extra text; 317 looks, 180 pages, tokens [1523, 2074], pages without a wrong word 62.8
+   all                      twinned  242: on it 78.1, within 2 66.1, a twin 4.5 | there  271: false none 7.7 | empty  46: none 69.6 | next name wrong 0.6, new line wrong 0.6, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   56: on it 76.8, within 2 57.1, a twin 5.4 | there   62: false none 6.5 | empty  12: none 41.7 | next name wrong 0.0, new line wrong 1.4, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   47: on it 78.7, within 2 72.3, a twin 2.1 | there   54: false none 5.6 | empty   7: none 71.4 | next name wrong 1.6, new line wrong 1.6, model's own word is the thing's name 100.0
+   band 10 to 24             twinned   67: on it 77.6, within 2 67.2, a twin 6.0 | there   74: false none 6.8 | empty  16: none 87.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned   72: on it 79.2, within 2 68.1, a twin 4.2 | there   81: false none 11.1 | empty  11: none 72.7 | next name wrong 1.1, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned   50: on it 72.0, within 2 62.0, a twin 6.0 | there   55: false none 3.6 | empty  10: none 80.0 | next name wrong 0.0, new line wrong 1.5, model's own word is the thing's name 100.0
+   2 words                   twinned   87: on it 80.5, within 2 64.4, a twin 1.1 | there   97: false none 6.2 | empty  12: none 66.7 | next name wrong 0.0, new line wrong 0.9, model's own word is the thing's name 100.0
+   3 words                   twinned   74: on it 78.4, within 2 68.9, a twin 6.8 | there   86: false none 9.3 | empty  16: none 75.0 | next name wrong 2.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   31: on it 80.6, within 2 71.0, a twin 6.5 | there   33: false none 15.2 | empty   8: none 50.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned  242: on it 78.1, within 2 66.1, a twin 4.5 | there  271: false none 7.7 | empty  46: none 69.6 | next name wrong 0.6, new line wrong 0.6, model's own word is the thing's name 100.0
+   extra text before         twinned   89: on it 80.9, within 2 65.2, a twin 0.0 | there   96: false none 7.3 | empty  17: none 70.6 | next name wrong 0.9, new line wrong 0.9, model's own word is the thing's name 100.0
+   extra text between        twinned   75: on it 78.7, within 2 66.7, a twin 4.0 | there   84: false none 9.5 | empty  14: none 71.4 | next name wrong 1.0, new line wrong 1.0, model's own word is the thing's name 100.0
+   extra text other          twinned   78: on it 74.4, within 2 66.7, a twin 10.3 | there   91: false none 6.6 | empty  15: none 66.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   pages without a wrong word by extra text: {'before': 66.7, 'between': 60.0, 'other': 61.7}
+   wrong places: {'none': 21, 'nothing': 10, 'beside it': 15, 'a twin': 11, 'another thing': 3} | a place on an empty field: {'a twin': 12, 'another thing': 1, 'nothing': 1}
+   wrong words: 93 of 123301 {'answer': 42, 'value': 25, 'operand': 8, 'value again': 5, 'destination': 4, 'look: form': 2, 'take: next line': 2, 'next line': 2}
+-- edge, the thing meant 0 to 1 pixel inside its band, reader alone: twinned  291: on it 61.2, within 2 43.0, a twin 6.9 | there  291: false none 22.3 | empty   0: none None
+-- decisions whole, pong to 1980       47.5 of 240 | tokens 1980 to 1987 | wrong words {'answer': 188, 'operand': 13, 'op': 3, 'value': 3}
+-- decisions whole, freeway to 1980    82.9 of 240 | tokens 1980 to 1987 | wrong words {'value': 12, 'destination': 12, 'target': 11, 'operand': 7}
+-- decisions whole, pong none 0        81.2 of 240 | tokens 573 to 622 | wrong words {'answer': 38, 'value': 13, 'operand': 6, 'destination': 3}
+-- decisions whole, freeway none 0     85.8 of 240 | tokens 823 to 836 | wrong words {'value': 27, 'operand': 10, 'op': 1}
+-- decisions whole, pong before 800    87.9 of 240 | tokens 1373 to 1429 | wrong words {'answer': 16, 'operand': 8, 'value': 4, 'next line': 1}
+-- decisions whole, freeway before 800 82.9 of 240 | tokens 1623 to 1643 | wrong words {'value': 28, 'destination': 8, 'value again': 3, 'target': 3}
+-- decisions whole, pong between 800   85.4 of 240 | tokens 1373 to 1429 | wrong words {'answer': 18, 'operand': 10, 'value': 9}
+-- decisions whole, freeway between 800 76.2 of 240 | tokens 1623 to 1643 | wrong words {'value': 44, 'destination': 8, 'target': 5, 'value again': 3}
+-- decisions whole, pong other 800     62.1 of 240 | tokens 1378 to 1554 | wrong words {'answer': 61, 'value': 43, 'operand': 12}
+-- decisions whole, freeway other 800  64.2 of 240 | tokens 1623 to 1812 | wrong words {'value': 83, 'destination': 12, 'value again': 6, 'target': 5}
+-- freeway car, alone: 5461 cars: on it 88.2, within 2 83.6 | no car: none 61.5 of 39
+-- freeway chicken, alone: 600 frames: on it 71.2, within 2 57.0
+-- pong paddle, alone: 600 there: within 2 84.5, false none 5.3 | away 0: none None
+-- freeway car, band car +0, alone: 1802 cars: on it 93.6, within 2 89.5 | no car: none 83.3 of 12
+-- freeway car, band car -1, alone: 1802 cars: on it 81.1, within 2 75.2 | no car: none 75.0 of 12
+-- freeway car, band car +1, alone: 1802 cars: on it 90.7, within 2 84.8 | no car: none 75.0 of 12
+-- freeway car, band mid +0, alone: 1802 cars: on it 82.7, within 2 79.2 | no car: none 33.3 of 12
+-- freeway car, band mid -1, alone: 1802 cars: on it 74.9, within 2 69.9 | no car: none 83.3 of 12
+-- freeway car, band mid +1, alone: 1802 cars: on it 91.5, within 2 76.1 | no car: none 41.7 of 12
+-- pong ball, alone: 510 there: within 2 89.2, false none 2.0 | away 90: none 100.0
+-- pong ball, rows 13 to 73, alone: 510 there: within 2 82.2, false none 9.0 | away 90: none 100.0
+-- Freeway inside programs, one frame a page: lanes 1341 cars: on it 88.5, within 2 83.1 | no car: none 63.6 of 11 | chicken 154 frames: on it 76.0, within 2 52.6 | next name wrong 0.1 | pages without a wrong word 86.8
+-- save lines {'lines': 1005, 'right': 99.4, 'older_value_there': 924, 'right_there': 99.35, 'older_value_written': 0.0, 'none': 85, 'none_right': 100.0}
+-- pong-save none 0: whole 92.0, slips 17, tokens to 1110
+-- pong-save before 400: whole 93.5, slips 13, tokens to 1517
+-- pong-save between 400: whole 91.0, slips 19, tokens to 1517
+-- pong-save other 400: whole 84.0, slips 36, tokens to 1661
+-- pong-save before 800: whole 77.0, slips 62, tokens to 1918
+-- pong-save between 800: whole 75.0, slips 76, tokens to 1916
+-- pong-save other 800: whole 63.5, slips 122, tokens to 2068
+
+######## step3000
+card {'pong': 95.83333333333333, 'freeway': 96.66666666666667, 'long_pages_whole': 97.0, 'long_within_2': 84.2, 'long_none': 66.7, 'alone_within_2': 80.2, 'alone_none': 66.2, 'frames_within_2': 97.8, 'done': True}
+-- old: exp308's 300 programs (marks 1, 3, 4, 6); 539 looks, 300 pages, tokens [572, 1157], pages without a wrong word 93.7
+   all                      twinned  402: on it 81.1, within 2 69.9, a twin 3.0 | there  454: false none 6.6 | empty  85: none 72.9 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   95: on it 75.8, within 2 62.1, a twin 5.3 | there  106: false none 8.5 | empty  21: none 61.9 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   70: on it 81.4, within 2 68.6, a twin 1.4 | there   82: false none 3.7 | empty  17: none 64.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  123: on it 78.9, within 2 71.5, a twin 0.8 | there  135: false none 8.1 | empty  28: none 85.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  114: on it 87.7, within 2 75.4, a twin 4.4 | there  131: false none 5.3 | empty  19: none 73.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned   77: on it 76.6, within 2 59.7, a twin 5.2 | there   83: false none 7.2 | empty  17: none 82.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   2 words                   twinned  144: on it 79.9, within 2 66.7, a twin 2.8 | there  163: false none 3.7 | empty  34: none 76.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   3 words                   twinned  130: on it 81.5, within 2 72.3, a twin 2.3 | there  150: false none 8.7 | empty  25: none 72.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   51: on it 90.2, within 2 88.2, a twin 2.0 | there   58: false none 8.6 | empty   9: none 44.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned    3: on it 66.7, within 2 66.7, a twin 33.3 | there    3: false none 0.0 | empty   0: none None | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture before 900        twinned  399: on it 81.2, within 2 69.9, a twin 2.8 | there  451: false none 6.7 | empty  85: none 72.9 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   wrong places: {'none': 30, 'a twin': 12, 'nothing': 9, 'beside it': 25, 'another thing': 5} | a place on an empty field: {'a twin': 15, 'nothing': 2, 'another thing': 6}
+   wrong words: 21 of 205439 {'value': 8, 'answer': 6, 'operand': 5, 'destination': 1, 'value again': 1}
+-- new: new cases, three in ten empty (mark 2); 959 looks, 503 pages, tokens [529, 1220], pages without a wrong word 95.8
+   all                      twinned  615: on it 77.4, within 2 60.8, a twin 2.9 | there  700: false none 7.6 | empty 259: none 68.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 3 to 5               twinned  142: on it 73.9, within 2 50.7, a twin 8.5 | there  160: false none 6.2 | empty  61: none 65.6 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 6 to 9               twinned  127: on it 75.6, within 2 55.1, a twin 3.1 | there  141: false none 8.5 | empty  52: none 67.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 10 to 24             twinned  180: on it 77.2, within 2 63.9, a twin 0.6 | there  214: false none 8.4 | empty  81: none 72.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned  166: on it 81.9, within 2 70.5, a twin 0.6 | there  185: false none 7.0 | empty  65: none 67.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned  104: on it 75.0, within 2 58.7, a twin 1.9 | there  117: false none 10.3 | empty  36: none 66.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   2 words                   twinned  229: on it 75.1, within 2 56.3, a twin 2.2 | there  257: false none 8.9 | empty  96: none 61.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   3 words                   twinned  214: on it 80.4, within 2 65.4, a twin 3.7 | there  247: false none 6.1 | empty 101: none 75.2 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   68: on it 79.4, within 2 64.7, a twin 4.4 | there   79: false none 3.8 | empty  26: none 73.1 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned    5: on it 80.0, within 2 80.0, a twin 0.0 | there    5: false none 20.0 | empty   1: none 100.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture before 900        twinned  610: on it 77.4, within 2 60.7, a twin 3.0 | there  695: false none 7.5 | empty 258: none 68.6 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   line                      twinned  188: on it 75.5, within 2 54.3, a twin 4.8 | there  215: false none 9.3 | empty  69: none 72.5 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   held line                 twinned  185: on it 75.1, within 2 58.9, a twin 3.2 | there  209: false none 6.2 | empty  79: none 58.2 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   dark                      twinned  123: on it 77.2, within 2 64.2, a twin 1.6 | there  141: false none 10.6 | empty  49: none 79.6 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   neither                   twinned  119: on it 84.0, within 2 70.6, a twin 0.8 | there  135: false none 3.7 | empty  62: none 69.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   wrong places: {'beside it': 32, 'nothing': 27, 'none': 53, 'another thing': 19, 'a twin': 18} | a place on an empty field: {'a twin': 36, 'another thing': 21, 'nothing': 24}
+   wrong words: 24 of 346425 {'value': 17, 'answer': 4, 'operand': 3}
+-- late: 900 tokens of extra text; 317 looks, 180 pages, tokens [1544, 2074], pages without a wrong word 77.8
+   all                      twinned  241: on it 79.3, within 2 66.8, a twin 4.1 | there  270: false none 5.9 | empty  47: none 72.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 3 to 5               twinned   55: on it 67.3, within 2 54.5, a twin 9.1 | there   61: false none 8.2 | empty  12: none 58.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 6 to 9               twinned   47: on it 80.9, within 2 70.2, a twin 0.0 | there   54: false none 7.4 | empty   7: none 71.4 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 10 to 24             twinned   67: on it 82.1, within 2 71.6, a twin 0.0 | there   74: false none 4.1 | empty  16: none 93.8 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   band 25 to 80             twinned   72: on it 84.7, within 2 69.4, a twin 6.9 | there   81: false none 4.9 | empty  12: none 58.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   1 word                    twinned   51: on it 68.6, within 2 56.9, a twin 7.8 | there   56: false none 3.6 | empty  10: none 70.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   2 words                   twinned   85: on it 80.0, within 2 64.7, a twin 2.4 | there   95: false none 3.2 | empty  13: none 84.6 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   3 words                   twinned   74: on it 81.1, within 2 74.3, a twin 4.1 | there   86: false none 10.5 | empty  16: none 75.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   4 words                   twinned   31: on it 90.3, within 2 71.0, a twin 3.2 | there   33: false none 6.1 | empty   8: none 50.0 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   picture past token 900    twinned  241: on it 79.3, within 2 66.8, a twin 4.1 | there  270: false none 5.9 | empty  47: none 72.3 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   extra text before         twinned   89: on it 82.0, within 2 65.2, a twin 2.2 | there   96: false none 3.1 | empty  17: none 64.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   extra text between        twinned   75: on it 74.7, within 2 66.7, a twin 6.7 | there   84: false none 9.5 | empty  15: none 86.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   extra text other          twinned   77: on it 80.5, within 2 68.8, a twin 3.9 | there   90: false none 5.6 | empty  15: none 66.7 | next name wrong 0.0, new line wrong 0.0, model's own word is the thing's name 100.0
+   pages without a wrong word by extra text: {'before': 83.3, 'between': 80.0, 'other': 70.0}
+   wrong places: {'none': 16, 'a twin': 10, 'nothing': 8, 'beside it': 16, 'another thing': 3} | a place on an empty field: {'nothing': 2, 'a twin': 10, 'another thing': 1}
+   wrong words: 43 of 123298 {'answer': 20, 'value': 15, 'operand': 4, 'value again': 2, 'take: taken': 1, 'target': 1}
+-- edge, the thing meant 0 to 1 pixel inside its band, reader alone: twinned  291: on it 62.2, within 2 46.0, a twin 6.5 | there  291: false none 20.3 | empty   0: none None
+-- decisions whole, pong to 1980       70.8 of 240 | tokens 1980 to 1987 | wrong words {'answer': 86, 'operand': 15, 'value': 4, 'destination': 2}
+-- decisions whole, freeway to 1980    90.8 of 240 | tokens 1980 to 1987 | wrong words {'operand': 12, 'value': 11, 'value again': 4, 'destination': 3}
+-- decisions whole, pong none 0        96.2 of 240 | tokens 573 to 622 | wrong words {'value': 6, 'destination': 2, 'operand': 1}
+-- decisions whole, freeway none 0     97.1 of 240 | tokens 823 to 836 | wrong words {'value': 4, 'op': 2, 'operand': 1}
+-- decisions whole, pong before 800    97.5 of 240 | tokens 1373 to 1429 | wrong words {'operand': 5, 'answer': 1}
+-- decisions whole, freeway before 800 97.1 of 240 | tokens 1623 to 1643 | wrong words {'value': 3, 'operand': 2, 'destination': 2, 'value again': 1}
+-- decisions whole, pong between 800   95.4 of 240 | tokens 1373 to 1429 | wrong words {'operand': 6, 'value': 5}
+-- decisions whole, freeway between 800 95.4 of 240 | tokens 1623 to 1643 | wrong words {'value': 9, 'value again': 2, 'form': 1}
+-- decisions whole, pong other 800     79.6 of 240 | tokens 1378 to 1554 | wrong words {'answer': 27, 'value': 22, 'operand': 7}
+-- decisions whole, freeway other 800  79.6 of 240 | tokens 1623 to 1812 | wrong words {'value': 42, 'destination': 7, 'value again': 3, 'operand': 2}
+-- freeway car, alone: 5461 cars: on it 96.2, within 2 92.2 | no car: none 51.3 of 39
+-- freeway chicken, alone: 600 frames: on it 81.2, within 2 69.3
+-- pong paddle, alone: 600 there: within 2 91.0, false none 0.2 | away 0: none None
+-- freeway car, band car +0, alone: 1802 cars: on it 97.4, within 2 95.2 | no car: none 91.7 of 12
+-- freeway car, band car -1, alone: 1802 cars: on it 92.1, within 2 87.4 | no car: none 83.3 of 12
+-- freeway car, band car +1, alone: 1802 cars: on it 94.8, within 2 90.0 | no car: none 66.7 of 12
+-- freeway car, band mid +0, alone: 1802 cars: on it 93.3, within 2 91.3 | no car: none 75.0 of 12
+-- freeway car, band mid -1, alone: 1802 cars: on it 91.8, within 2 84.9 | no car: none 83.3 of 12
+-- freeway car, band mid +1, alone: 1802 cars: on it 90.4, within 2 82.0 | no car: none 66.7 of 12
+-- pong ball, alone: 510 there: within 2 92.2, false none 2.7 | away 90: none 100.0
+-- pong ball, rows 13 to 73, alone: 510 there: within 2 88.0, false none 7.1 | away 90: none 100.0
+-- Freeway inside programs, one frame a page: lanes 1340 cars: on it 96.2, within 2 92.5 | no car: none 45.5 of 11 | chicken 153 frames: on it 83.7, within 2 66.0 | next name wrong 0.0 | pages without a wrong word 95.4
+-- save lines {'lines': 1005, 'right': 99.5, 'older_value_there': 927, 'right_there': 99.46, 'older_value_written': 0.0, 'none': 76, 'none_right': 100.0}
+-- pong-save none 0: whole 99.0, slips 2, tokens to 1116
+-- pong-save before 400: whole 94.0, slips 12, tokens to 1517
+-- pong-save between 400: whole 94.0, slips 12, tokens to 1517
+-- pong-save other 400: whole 92.0, slips 17, tokens to 1661
+-- pong-save before 800: whole 86.0, slips 30, tokens to 1918
+-- pong-save between 800: whole 87.5, slips 28, tokens to 1916
+-- pong-save other 800: whole 77.0, slips 63, tokens to 2032

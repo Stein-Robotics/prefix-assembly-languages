@@ -1,0 +1,203 @@
+{
+ "stage": 16,
+ "step": 0,
+ "scores": {
+  "book": {
+   "all facts": 99.37,
+   "add": 98.79,
+   "times": 99.89
+  },
+  "a": {
+   "next line in practice at step 2,000": 95.7,
+   "next line, Pong": 98.31,
+   "next line, Freeway": 97.48,
+   "jump taken, Pong": 43.75,
+   "jump taken, Freeway": 42.63
+  },
+  "c": {
+   "test in practice, last line": 100.0,
+   "last line at step": 950
+  },
+  "g": {
+   "jumps, lowest of four": 98.15,
+   "operation word, Pong": 99.35,
+   "operation word, Freeway": 98.16
+  },
+  "h": {
+   "Pong": 75.1,
+   "Freeway": 41.7
+  },
+  "i": {
+   "Pong": 88.7,
+   "Freeway": 80.9
+  },
+  "j": {
+   "Pong": 87.8,
+   "Freeway": 73.6
+  },
+  "wsee": {
+   "on the thing": 71.2,
+   "within 2 pixels": 37.0,
+   "on the thing, unseen pairs": 84.5,
+   "within 2 pixels, unseen pairs": 35.8
+  },
+  "wread": {
+   "on the thing": 79.5,
+   "within 2 pixels": 53.8,
+   "on the thing, unseen pairs": 84.5,
+   "within 2 pixels, unseen pairs": 55.5
+  },
+  "joint1": {
+   "Pong": 61.2,
+   "Freeway": 48.3,
+   "readings in long programs": 20.0,
+   "reader alone (scorecard)": 58.8,
+   "recorded Pong frames": 50.0,
+   "Pong, other draw": 61.2,
+   "Freeway, other draw": 48.3,
+   "readings in long programs, other draw": 16.6,
+   "reader": 62.7,
+   "reader, new words": 68.5
+  },
+  "clean": {
+   "Pong": 93.3,
+   "Freeway": 77.5,
+   "readings in long programs": 27.4,
+   "reader alone (scorecard)": 72.1,
+   "recorded Pong frames": 63.3,
+   "Pong, other draw": 93.3,
+   "Freeway, other draw": 77.5,
+   "readings in long programs, other draw": 28.1,
+   "reader": 75.7,
+   "reader, new words": 77.5
+  },
+  "beside": {
+   "Pong": 77.1,
+   "Freeway": 60.0,
+   "readings in long programs": 58.2,
+   "reader alone (scorecard)": 64.4,
+   "recorded Pong frames": 90.0,
+   "Pong, other draw": 77.1,
+   "Freeway, other draw": 60.0,
+   "readings in long programs, other draw": 57.5,
+   "long pages, one picture": 51.1
+  },
+  "look": {
+   "Pong": 92.5,
+   "Freeway": 82.9,
+   "readings in long programs": 70.5,
+   "reader alone (scorecard)": 76.5,
+   "recorded Pong frames": 93.3,
+   "Pong, other draw": 92.5,
+   "Freeway, other draw": 82.9,
+   "readings in long programs, other draw": 72.6
+  },
+  "look3000": {
+   "Pong": 95.4,
+   "Freeway": 91.2,
+   "readings in long programs": 76.0,
+   "reader alone (scorecard)": 79.0,
+   "recorded Pong frames": 93.3,
+   "Pong, other draw": 95.4,
+   "Freeway, other draw": 91.2,
+   "readings in long programs, other draw": 76.7
+  },
+  "save": {
+   "Pong": 95.4,
+   "Freeway": 95.8,
+   "readings in long programs": 73.3,
+   "reader alone (scorecard)": 80.2,
+   "recorded Pong frames": 93.3,
+   "Pong, other draw": 95.4,
+   "Freeway, other draw": 95.8,
+   "readings in long programs, other draw": 74.0,
+   "save lines": 99.8
+  },
+  "save3000": {
+   "Pong": 95.8,
+   "Freeway": 98.3,
+   "readings in long programs": 76.7,
+   "reader alone (scorecard)": 81.0,
+   "recorded Pong frames": 94.4,
+   "Pong, other draw": 95.8,
+   "Freeway, other draw": 98.3,
+   "readings in long programs, other draw": 76.7,
+   "save lines": 99.7
+  }
+ },
+ "holds": {
+  "book-practice": 2,
+  "a-practice": 6,
+  "c-practice": 3,
+  "g-practice": 5,
+  "h-practice": 7,
+  "h-names": 1,
+  "i-practice": 7,
+  "i-names": 1,
+  "j-practice": 7,
+  "j-names": 1,
+  "wsee-practice": 3,
+  "wread-practice": 5,
+  "joint1-practice": 10,
+  "joint1-card0": 1,
+  "joint1-card1": 1,
+  "clean-practice": 12,
+  "clean-card0": 1,
+  "clean-card1": 1,
+  "beside-practice": 10,
+  "beside-card0": 1,
+  "beside-card1": 1,
+  "look-practice": 13,
+  "look-card0": 1,
+  "look-card1": 1,
+  "look3000-practice": 13,
+  "look3000-card0": 1,
+  "look3000-card1": 1,
+  "save-practice": 14,
+  "save-card0": 1,
+  "save-card1": 1,
+  "save-lines": 1,
+  "save3000-practice": 16,
+  "save3000-card0": 1,
+  "save3000-card1": 1,
+  "save3000-lines": 1
+ },
+ "commands": {
+  "book-practice": "scripts/exp295_book.py bd3 3000",
+  "a-practice": "scripts/exp301_lines_a.py as3 3000 seed=3 book=exp295/bd3",
+  "c-practice": "scripts/exp264_run.py cs3 2000 say heavy from=as3 seed=3 book=exp295/bd3 until=963",
+  "g-practice": "scripts/exp264_run.py gs3 2000 table say heavy busy from=cs3 seed=3 book=exp295/bd3",
+  "h-practice": "scripts/exp264_run.py hs3 3000 table say heavy busy one even from=gs3 seed=3 book=exp295/bd3",
+  "h-names": "scripts/exp264_names.py hs3 96 8 names-hs3",
+  "i-practice": "scripts/exp264_run.py is3 3000 table say heavy busy one even far from=hs3 seed=3 book=exp295/bd3",
+  "i-names": "scripts/exp264_names.py is3 96 8 names-is3",
+  "j-practice": "scripts/exp264_run.py js3 3000 table say heavy busy one even far mix from=is3 seed=3 book=exp295/bd3",
+  "j-names": "scripts/exp264_names.py js3 96 8 names-js3",
+  "wsee-practice": "scripts/exp277_read.py wsees3 5000 13 24 3,6 cut near arm=enc stage=see",
+  "wread-practice": "scripts/exp277_read.py wreads3 4500 14 24 3,6 cut near arm=enc stage=read from=wsees3",
+  "joint1-practice": "scripts/exp282_joint.py joint1s3 wreads3 3000 3 lines=js3",
+  "joint1-card0": "scripts/scorecard.py exp282/joint1s3 fast name=joint1s3 draw=0",
+  "joint1-card1": "scripts/scorecard.py exp282/joint1s3 fast name=joint1s3d1 draw=1",
+  "clean-practice": "scripts/exp284_joint.py cleans3 3000 4 .3 start=exp282/joint1s3",
+  "clean-card0": "scripts/scorecard.py exp284/cleans3 fast name=cleans3 draw=0",
+  "clean-card1": "scripts/scorecard.py exp284/cleans3 fast name=cleans3d1 draw=1",
+  "beside-practice": "scripts/exp286_use.py besides3 beside 1500 3 start=exp284/cleans3",
+  "beside-card0": "scripts/scorecard.py exp286/besides3 fast name=besides3 draw=0",
+  "beside-card1": "scripts/scorecard.py exp286/besides3 fast name=besides3d1 draw=1",
+  "look-practice": "scripts/exp288_look.py looks3 1500 3 ../exp286/besides3 beside=results/exp286/besides3.json",
+  "look-card0": "scripts/scorecard.py exp288/looks3 fast name=looks3 draw=0",
+  "look-card1": "scripts/scorecard.py exp288/looks3 fast name=looks3d1 draw=1",
+  "look3000-practice": "scripts/exp288_look.py look3000s3 1500 4 looks3 beside=results/exp286/besides3.json",
+  "look3000-card0": "scripts/scorecard.py exp288/look3000s3 fast name=look3000s3 draw=0",
+  "look3000-card1": "scripts/scorecard.py exp288/look3000s3 fast name=look3000s3d1 draw=1",
+  "save-practice": "scripts/exp290_save.py train saves3 1500 3 ../exp288/look3000s3 beside=results/exp286/besides3.json",
+  "save-card0": "scripts/scorecard.py exp290/saves3 fast name=saves3 draw=0",
+  "save-card1": "scripts/scorecard.py exp290/saves3 fast name=saves3d1 draw=1",
+  "save-lines": "scripts/exp290_save.py score saves3",
+  "save3000-practice": "scripts/exp290_save.py train save3000s3 1500 4 saves3 beside=results/exp286/besides3.json",
+  "save3000-card0": "scripts/scorecard.py exp290/save3000s3 fast name=save3000s3 draw=0",
+  "save3000-card1": "scripts/scorecard.py exp290/save3000s3 fast name=save3000s3d1 draw=1",
+  "save3000-lines": "scripts/exp290_save.py score save3000s3"
+ },
+ "seconds": 43661.19666600227
+}

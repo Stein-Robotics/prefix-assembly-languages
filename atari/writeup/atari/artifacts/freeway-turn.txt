@@ -1,0 +1,181 @@
+[page 1 of 3, "hen"]
+ fire4
+ summer9
+ hill4
+ friend3
+ start
+ while fire4 yes should no make above4 = yes should summer9 W W add9 W =5 green5
+ also fire4 horse4
+ their green511 add51 =6 iron6
+ call iron6 yes people no world above6 = yes people summer933 add93 = l city l
+ expl fire4 fish4
+ comp city l R R add l R =3 iron3
+ through iron3 yes time no other above3 = yes time city l Q Q add l Q =2 city2
+ help fish411 add41 =5 fish5
+ your fish5 yes other no make above5 = yes other look yellow small rows4552 cols2026
+[Python: the model wrote the name "ship" after "look"; the words and numbers there now were put in its place. Here stand the picture's 64 tokens and "Place:"]
+230483
+ these take34 tree4
+ exam take48 lamp8
+ each hill4 yes were no form above4 = yes were tree4 yes about no have above4 = yes about tree4 U U add4 U = Y black Y
+ pers black Y yes form no rese above Y = no rese hill4 flip4 = W milk W
+ even tree4 milk W add4 W =0 black0
+ differe black0 k k times0 k =0 black0
+ result friend3 flip3 = X milk X
+ work lamp8 milk X add8 X =5 milk5
+ cons black0 milk5 add05 =5 black5
+ effect black5 Z Z add5 Z =4 iron4
+ been iron4 yes over no could above4 = yes over black5 T T add5 T = Y iron Y
+ prov iron Y yes inter no have above Y = no have hill4 child4
+ techn friend333 add33 =6 snow6
+ exper snow6 R R add6 R = X iron X
+ where iron X yes disc no comm above X = no comm child4 flip4 = W milk W
+ than tree4 milk W add4 W =0 black0
+ trans black0 k k times0 k =0 black0
+ first snow6 flip6 = U milk U
+ more lamp8 milk U add8 U =2 milk2
+ which black0 milk2 add02 =2 black2
+ they black2 Z Z add2 Z =1 black1
+ will black1 yes need no data above1 = yes need save tree4 fire4
+ pres save lamp8 summer8
+ like save hill4 hill4
+ when save friend3 friend3
+ such save child4 child4
+ them save snow6 snow6
+ end
+
+[page 2 of 3, "see"]
+ fire4
+ summer8
+ hill4
+ friend3
+ child4
+ snow6
+ blue8
+ east0
+ start
+ were fire4 Z Z add4 Z =3 lake3
+ could lake3 k k times3 k = q lake q
+ cont lake q summer8 add q8 = r lake r
+ those lake r X X add r X = q lake q
+ inst lake q yes will no end above q = yes will hill4 night4
+ more friend3 X X add3 X =0 salt0
+ because salt011 add01 =1 lake1
+ been lake1 yes even no disc above1 = yes even look small rows4046 cols0079
+[Python: the model wrote the name "iron" after "look"; the words and numbers there now were put in its place. Here stand the picture's 64 tokens and "Place:"]
+203422
+ comm take12 wall2
+ would take20 house0
+ time take34 glass4
+ import take42 black2
+ world wall211 add21 =3 lake3
+ work lake3 yes than no from above3 = yes than wall2 Y Y add2 Y =0 stone0
+ well stone0 k k times0 k =0 stone0
+ inter house0 X X add0 X = X book X
+ rese stone0 book X add0 X = X stone X
+ techn stone X22 times X2 = U morning U
+ used fire4 flip4 = W door W
+ that glass4 door W add4 W =0 stone0
+ includ stone0 k k times0 k =0 stone0
+ what summer8 flip8 = S door S
+ this black2 door S add2 S = U book U
+ many stone0 book U add0 U = U stone U
+ health stone U33 times U3 = N sand N
+ need blue8 flip8 = S door S
+ comp house0 door S add0 S = S cloud S
+ with cloud S22 times S2 = N cloud N
+ between summer8 Z Z add8 Z =7 tree7
+ part fire4 road4
+ produ tree711 add71 =8 lake8
+ years lake8 yes water no when above8 = yes water summer833 add83 = k wind k
+ pers fire4 bread4
+ should wind k R R add k R =1 lake1
+ them lake1 yes cons no first above1 = yes cons wind k Q Q add k Q =0 wind0
+ these bread411 add41 =5 bread5
+ first fire4 X X add4 X =1 lake1
+ there lake1 yes people no commun above1 = yes people00 king0
+ self00 milk0
+ data22 horse2
+ like00 red0
+ stud look small rows4750 cols0020
+[Python: the model wrote the name "south" after "look"; the words and numbers there now were put in its place. Here stand the picture's 64 tokens and "Place:"]
+101490
+ each take11 wall1
+ exper take20 rain0
+ into wall111 add11 =2 lake2
+ prov lake2 yes other no then above2 = yes other wall1 Y Y add1 Y = Z stone Z
+ make stone Z k k times Z k = Q stone Q
+ result rain0 X X add0 X = X book X
+ know stone Q book X add Q X = P stone P
+ diff stone P22 times P2 = L queen L
+ spec east0 flip0 =0 door0
+ over rain0 door0 add00 =0 white0
+ they white022 times02 =0 white0
+ expl queen L size L = p door p
+ such door p V V add p V = o door o
+ most door o yes trans no where above o = yes trans save morning U morning U
+ effect save sand N sand N
+ only save cloud N cloud N
+ requ save house0 blue0
+ develop save queen L queen L
+ year save white0 white0
+ exam save rain0 east0
+ end
+
+[page 3 of 3, "decide"]
+ hill4
+ morning U
+ white0
+ cloud N
+ sand N
+ queen L
+ start
+ part00 bread0
+ water11 salt1
+ every11 rain1
+ also cloud N red N
+ know red N Q Q add N Q = K king K
+ should king K yes trans no commun above K = no commun red N l l add N l = V king V
+ only king V yes people no system above V = no system red N o o add N o =3 red3
+ people red3 W W add3 W = Z king Z
+ when king Z yes other no will above Z = no will red355 add35 =8 king8
+ make king8 yes data no while above8 = yes data hill4 X X add4 X =1 king1
+ exper king1 yes just no what above1 = yes just red3 yes techn no rese above3 = yes techn sand N flip N = n moon n
+ because moon n R R add n R =8 north8
+ pres north8 S S add8 S =0 king0
+ comm king0 yes first no like above0 = no like north811 add81 =9 king9
+ inst king9 yes their no then above9 = yes their red3 north8 times38 = p house p
+ exam house p quarter p =6 house6
+ comp morning U house6 add U6 =0 horse0
+ includ horse0 size0 =0 horse0
+ import horse0 R R add0 R = R king R
+ than king R yes need no such above R = no such00 salt0
+ need moon n S S add n S =9 king9
+ more king9 yes self no over above9 = yes self88 moon8
+ over moon811 add81 =9 king9
+ even king9 yes produ no pers above9 = yes produ red3 moon8 times38 = p house p
+ differe house p quarter p =6 house6
+ cons morning U house6 add U6 =0 horse0
+ have horse0 size0 =0 horse0
+ many horse0 R R add0 R = R king R
+ expl king R yes would no between above R = no between00 salt0
+ would morning U red3 add U3 = X star X
+ been star X size X =3 star3
+ form sand N99 add N9 = S king S
+ they king S yes that no supp above S = no supp x x star x
+ that star x R R add x R = w king w
+ those king w yes well no develop above w = yes well white0 red0
+ through red0 Q Q add0 Q = Q king Q
+ most king Q yes with no which above Q = no which red0 l l add0 l = l king l
+ call king l yes work no were above l = yes work red0 W W add0 W = W king W
+ learn king W yes health no your above W = no your red055 add05 =5 king5
+ prov king5 yes into no cont above5 = yes into queen L red0 add L0 = L star L
+ them star L size L = p star p
+ used queen L horse L
+ these horse L size L = p horse p
+ requ bread0 S S add0 S = S king S
+ stud king S yes result no could above S = no could bread0 S S add0 S = S king S
+ some king S yes spec no year above S = no year star p S S add p S = n king n
+ this king n yes effect no time above n = yes effect horse p S S add p S = n king n
+ high king n yes disc no world above n = yes disc00 night0
+ help salt0 yes from no inter above0 = no inter rain1 yes end no diff above1 = yes end

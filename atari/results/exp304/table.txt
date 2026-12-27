@@ -1,0 +1,44 @@
+| Program | Rows written | Rows, longest path | Tokens, longest page (digits, three listed a look) | (one listed) | (words, three listed) | Pages | Looks | Saved cells | Errors, warnings | Zone and phase: rows, tokens on the longest path |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| pong-gap-printed | 37 | 35 | 627 | 607 | 584 | 1 | 2 | 2 | 0, 4 | 55, 817 |
+| pong-gap | 57 | 51 | 819 | 799 | 759 | 1 | 2 | 2 | 0, 4 | 80, 1091 |
+| freeway-gap-printed | 40 | 32 | 666 | 636 | 591 | 1 | 3 | 1 | 0, 3 | 74, 1085 |
+| freeway-gap | 70 | 57 | 1008 | 978 | 889 | 1 | 3 | 2 | 0, 7 | 128, 1778 |
+| freeway-digit | 176 | 166 | 1169 | 1139 | 1143 | 2 | 3 | 8 | 0, 8 | - |
+pong-gap-printed operations on the longest path: {'add': 8, 'gap': 6, 'take': 3, 'max': 3, 'min': 3, 'times': 3, 'look': 2, 'jnone': 2, 'save': 2, 'jpos': 2, 'press': 1}
+pong-gap operations on the longest path: {'add': 10, 'gap': 9, 'take': 6, 'jpos': 5, 'jnone': 4, 'max': 3, 'min': 3, 'times': 3, 'look': 2, 'size': 2, 'save': 2, 'jnot': 1, 'press': 1}
+freeway-gap-printed operations on the longest path: {'move': 7, 'take': 4, 'jnone': 4, 'gap': 4, 'set': 4, 'look': 3, 'jpos': 3, 'near': 1, 'save': 1, 'press': 1}
+freeway-gap operations on the longest path: {'gap': 13, 'jpos': 11, 'move': 8, 'take': 5, 'jnone': 4, 'set': 4, 'look': 3, 'save': 2, 'near': 1, 'max': 1, 'min': 1, 'times': 1, 'size': 1, 'add': 1, 'press': 1}
+freeway-digit operations on the longest path: {'add': 62, 'set': 28, 'jpos': 18, 'times': 12, 'jnot': 11, 'digit': 10, 'save': 8, 'flip': 7, 'size': 5, 'look8': 3, 'quarter': 2}
+results/exp304/pong-gap-printed.json: 0 errors, 4 warnings {'lines': 37, 'cells': 14, 'longest_page': 627, 'furthest_reads': [(515, 'pwas', 26), (438, 'py', 29), (312, 'by', 28), (248, 'was', 7)]}
+  line 7: warning: takes `was` from `by`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `was` is saved holding a reading on line 28 and opens the next page with it
+  line 24: warning: takes `py` from `by`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 26: warning: takes `py` from `pwas`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `pwas` is saved holding a reading on line 29 and opens the next page with it
+  line 37: warning: 37 lines; practised with 45 to 90
+results/exp304/pong-gap.json: 0 errors, 4 warnings {'lines': 57, 'cells': 16, 'longest_page': 819, 'furthest_reads': [(707, 'pwas', 42), (630, 'py', 45), (406, 'was', 20), (355, 'by', 44)]}
+  line 13: warning: takes `was` from `by`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `was` is saved holding a reading on line 44 and opens the next page with it
+  line 20: warning: takes `was` from `by`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `was` is saved holding a reading on line 44 and opens the next page with it
+  line 40: warning: takes `py` from `by`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 42: warning: takes `py` from `pwas`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `pwas` is saved holding a reading on line 45 and opens the next page with it
+results/exp304/freeway-gap-printed.json: 0 errors, 3 warnings {'lines': 40, 'cells': 18, 'longest_page': 666, 'furthest_reads': [(315, 'ny', 33), (217, 'hy', 10), (176, 'c', 34), (168, 'd', 34)]}
+  line 7: warning: takes `hy` from `ny`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `hy` is saved holding a reading on line 12 and opens the next page with it
+  line 8: warning: takes `hy` from `tw`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `hy` is saved holding a reading on line 12 and opens the next page with it
+  line 40: warning: 40 lines; practised with 45 to 90
+results/exp304/freeway-gap.json: 0 errors, 7 warnings {'lines': 70, 'cells': 22, 'longest_page': 1008, 'furthest_reads': [(661, 'cw', 48), (597, 'ny', 59), (514, 'd', 65), (494, 'c', 63)]}
+  line 7: warning: takes `hy` from `ny`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `hy` is saved holding a reading on line 16 and opens the next page with it
+  line 8: warning: takes `hy` from `tw`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `hy` is saved holding a reading on line 16 and opens the next page with it
+  line 12: warning: takes `ny` from `lo`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 14: warning: takes `hi` from `ny`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 44: warning: takes `cy` from `top`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 46: warning: takes `bot` from `cy`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last)
+  line 48: warning: takes `cw` from `cx`, and both may hold readings: the difference carries both errors in full (exp261: compute first, round last); `cw` is saved holding a reading on line 49 and opens the next page with it
+results/exp304/freeway-digit-see.json: 0 errors, 5 warnings {'lines': 91, 'cells': 27, 'longest_page': 1169, 'furthest_reads': [(1096, 'was2', 85), (928, 'hu', 81), (898, 'ht', 78), (585, 'was1', 42)]}
+  line 25: warning: 99 is not one of the numbers; the model sees 103
+  line 68: warning: 99 is not one of the numbers; the model sees 103
+  line 81: warning: reads `hu` up to 928 tokens after it was written; practised up to 900
+  line 85: warning: reads `was2` up to 1096 tokens after it was written; practised up to 900
+  line 92: warning: 91 lines; practised with 45 to 90
+results/exp304/freeway-digit-decide.json: 0 errors, 3 warnings {'lines': 85, 'cells': 16, 'longest_page': 945, 'furthest_reads': [(869, 'stay', 84), (850, 'up', 82), (802, 'dy2', 72), (752, 'dx2', 67)]}
+  line 48: warning: 99 is not one of the numbers; the model sees 103
+  line 71: warning: 99 is not one of the numbers; the model sees 103
+  line 74: warning: 99 is not one of the numbers; the model sees 103

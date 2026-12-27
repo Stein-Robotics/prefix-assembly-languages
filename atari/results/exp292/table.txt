@@ -1,0 +1,206 @@
+== mark: the reference got its own parts: False; watched on 300 practised cases during practice
+   step 500: {'n': 263, 'target_on': 54.4, 'reference_on': 44.9, 'marks within 1 up to 10': 9.0, 'marks sign': 81.4, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 37.8}
+   step 1000: {'n': 263, 'target_on': 55.9, 'reference_on': 58.9, 'marks within 1 up to 10': 13.5, 'marks sign': 86.4, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 43.2}
+   step 1500: {'n': 263, 'target_on': 70.7, 'reference_on': 70.7, 'marks within 1 up to 10': 16.7, 'marks sign': 86.2, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 56.8}
+   practice, steps 1 to 250: right % target token 60 reference token 57 target gone 29 reference gone 11 gap number 0 | gap loss 0.00
+   practice, steps 251 to 500: right % target token 78 reference token 75 target gone 45 reference gone 23 gap number 0 | gap loss 0.00
+   practice, steps 501 to 750: right % target token 79 reference token 77 target gone 49 reference gone 23 gap number 0 | gap loss 0.00
+   practice, steps 751 to 1000: right % target token 81 reference token 79 target gone 55 reference gone 23 gap number 0 | gap loss 0.00
+   practice, steps 1001 to 1250: right % target token 81 reference token 79 target gone 47 reference gone 29 gap number 0 | gap loss 0.00
+   practice, steps 1251 to 1500: right % target token 81 reference token 82 target gone 57 reference gone 29 gap number 0 | gap loss 0.00
+== mark5000: the reference got its own parts: False; watched on 300 practised cases during practice
+   step 500: {'n': 263, 'target_on': 52.5, 'reference_on': 63.5, 'marks within 1 up to 10': 10.8, 'marks sign': 81.6, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 35.1}
+   step 1000: {'n': 263, 'target_on': 48.7, 'reference_on': 60.1, 'marks within 1 up to 10': 7.7, 'marks sign': 79.9, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 51.4}
+   step 1500: {'n': 263, 'target_on': 46.0, 'reference_on': 55.5, 'marks within 1 up to 10': 13.1, 'marks sign': 81.2, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 64.9}
+   step 2000: {'n': 263, 'target_on': 48.3, 'reference_on': 67.3, 'marks within 1 up to 10': 11.7, 'marks sign': 84.2, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 56.8}
+   step 2500: {'n': 263, 'target_on': 37.3, 'reference_on': 59.7, 'marks within 1 up to 10': 7.2, 'marks sign': 86.8, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 45.9}
+   step 3000: {'n': 263, 'target_on': 61.6, 'reference_on': 35.4, 'marks within 1 up to 10': 8.1, 'marks sign': 82.3, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 56.8}
+   step 3500: {'n': 263, 'target_on': 66.2, 'reference_on': 70.7, 'marks within 1 up to 10': 17.1, 'marks sign': 84.7, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 70.3}
+   step 4000: {'n': 263, 'target_on': 63.1, 'reference_on': 71.1, 'marks within 1 up to 10': 18.5, 'marks sign': 87.9, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 59.5}
+   step 4500: {'n': 263, 'target_on': 70.3, 'reference_on': 76.0, 'marks within 1 up to 10': 20.3, 'marks sign': 90.1, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 56.8}
+   step 5000: {'n': 263, 'target_on': 68.8, 'reference_on': 79.5, 'marks within 1 up to 10': 23.9, 'marks sign': 87.7, 'named within 1 up to 10': 0.0, 'named sign': 0.0, 'marks none when missing': 64.9}
+   practice, steps 1 to 250: right % target token 59 reference token 57 target gone 29 reference gone 10 gap number 0 | gap loss 0.00
+   practice, steps 251 to 500: right % target token 77 reference token 74 target gone 46 reference gone 21 gap number 0 | gap loss 0.00
+   practice, steps 501 to 750: right % target token 79 reference token 77 target gone 51 reference gone 24 gap number 0 | gap loss 0.00
+   practice, steps 751 to 1000: right % target token 81 reference token 79 target gone 53 reference gone 24 gap number 0 | gap loss 0.00
+   practice, steps 1001 to 1250: right % target token 81 reference token 79 target gone 48 reference gone 29 gap number 0 | gap loss 0.00
+   practice, steps 1251 to 1500: right % target token 81 reference token 80 target gone 55 reference gone 28 gap number 0 | gap loss 0.00
+   practice, steps 1501 to 1750: right % target token 82 reference token 81 target gone 51 reference gone 32 gap number 0 | gap loss 0.00
+   practice, steps 1751 to 2000: right % target token 82 reference token 82 target gone 57 reference gone 28 gap number 0 | gap loss 0.00
+   practice, steps 2001 to 2250: right % target token 83 reference token 82 target gone 57 reference gone 31 gap number 0 | gap loss 0.00
+   practice, steps 2251 to 2500: right % target token 82 reference token 83 target gone 53 reference gone 43 gap number 0 | gap loss 0.00
+   practice, steps 2501 to 2750: right % target token 83 reference token 83 target gone 51 reference gone 34 gap number 0 | gap loss 0.00
+   practice, steps 2751 to 3000: right % target token 83 reference token 82 target gone 56 reference gone 37 gap number 0 | gap loss 0.00
+   practice, steps 3001 to 3250: right % target token 84 reference token 83 target gone 58 reference gone 40 gap number 0 | gap loss 0.00
+   practice, steps 3251 to 3500: right % target token 83 reference token 84 target gone 58 reference gone 41 gap number 0 | gap loss 0.00
+   practice, steps 3501 to 3750: right % target token 83 reference token 84 target gone 59 reference gone 39 gap number 0 | gap loss 0.00
+   practice, steps 3751 to 4000: right % target token 84 reference token 84 target gone 58 reference gone 45 gap number 0 | gap loss 0.00
+   practice, steps 4001 to 4250: right % target token 85 reference token 84 target gone 59 reference gone 44 gap number 0 | gap loss 0.00
+   practice, steps 4251 to 4500: right % target token 84 reference token 85 target gone 62 reference gone 42 gap number 0 | gap loss 0.00
+   practice, steps 4501 to 4750: right % target token 85 reference token 86 target gone 58 reference gone 45 gap number 0 | gap loss 0.00
+   practice, steps 4751 to 5000: right % target token 85 reference token 85 target gone 57 reference gone 40 gap number 0 | gap loss 0.00
+== local: the reference got its own parts: False; watched on 300 practised cases during practice
+   step 500: {'n': 263, 'target_on': 46.8, 'reference_on': 54.8, 'marks within 1 up to 10': 13.5, 'marks sign': 82.7, 'named within 1 up to 10': 10.8, 'named sign': 49.5, 'marks none when missing': 37.8}
+   step 1000: {'n': 263, 'target_on': 49.4, 'reference_on': 59.7, 'marks within 1 up to 10': 14.9, 'marks sign': 84.9, 'named within 1 up to 10': 8.6, 'named sign': 47.7, 'marks none when missing': 37.8}
+   step 1500: {'n': 263, 'target_on': 68.4, 'reference_on': 74.1, 'marks within 1 up to 10': 17.6, 'marks sign': 87.7, 'named within 1 up to 10': 8.1, 'named sign': 58.7, 'marks none when missing': 54.1}
+   practice, steps 1 to 250: right % target token 55 reference token 58 target gone 26 reference gone 11 gap number 2 | gap loss 7.49
+   practice, steps 251 to 500: right % target token 75 reference token 75 target gone 44 reference gone 26 gap number 4 | gap loss 7.18
+   practice, steps 501 to 750: right % target token 76 reference token 78 target gone 45 reference gone 29 gap number 4 | gap loss 6.98
+   practice, steps 751 to 1000: right % target token 79 reference token 80 target gone 46 reference gone 32 gap number 5 | gap loss 6.84
+   practice, steps 1001 to 1250: right % target token 80 reference token 81 target gone 48 reference gone 36 gap number 5 | gap loss 6.60
+   practice, steps 1251 to 1500: right % target token 79 reference token 82 target gone 51 reference gone 38 gap number 6 | gap loss 6.37
+== work: the reference got its own parts: False; watched on 300 practised cases during practice
+   step 500: {'n': 263, 'target_on': 27.0, 'reference_on': 48.7, 'marks within 1 up to 10': 12.6, 'marks sign': 80.3, 'named within 1 up to 10': 2.7, 'named sign': 14.3, 'marks none when missing': 35.1}
+   step 1000: {'n': 263, 'target_on': 55.5, 'reference_on': 57.4, 'marks within 1 up to 10': 11.3, 'marks sign': 84.7, 'named within 1 up to 10': 1.4, 'named sign': 14.7, 'marks none when missing': 48.6}
+   step 1500: {'n': 263, 'target_on': 66.9, 'reference_on': 71.1, 'marks within 1 up to 10': 19.4, 'marks sign': 84.2, 'named within 1 up to 10': 1.8, 'named sign': 16.8, 'marks none when missing': 56.8}
+   practice, steps 1 to 250: right % target token 59 reference token 57 target gone 27 reference gone 11 gap number 1 | gap loss 8.56
+   practice, steps 251 to 500: right % target token 77 reference token 74 target gone 46 reference gone 23 gap number 1 | gap loss 8.44
+   practice, steps 501 to 750: right % target token 79 reference token 77 target gone 50 reference gone 25 gap number 1 | gap loss 8.29
+   practice, steps 751 to 1000: right % target token 81 reference token 80 target gone 53 reference gone 24 gap number 2 | gap loss 8.17
+   practice, steps 1001 to 1250: right % target token 82 reference token 80 target gone 48 reference gone 30 gap number 1 | gap loss 7.90
+   practice, steps 1251 to 1500: right % target token 82 reference token 80 target gone 59 reference gone 29 gap number 1 | gap loss 7.53
+== workin: the reference got its own parts: False; watched on 300 practised cases during practice
+   step 500: {'n': 263, 'target_on': 54.8, 'reference_on': 55.1, 'marks within 1 up to 10': 16.7, 'marks sign': 83.2, 'named within 1 up to 10': 8.1, 'named sign': 46.7, 'marks none when missing': 27.0}
+   step 1000: {'n': 263, 'target_on': 57.0, 'reference_on': 62.4, 'marks within 1 up to 10': 14.9, 'marks sign': 82.5, 'named within 1 up to 10': 8.6, 'named sign': 48.4, 'marks none when missing': 37.8}
+   step 1500: {'n': 263, 'target_on': 68.1, 'reference_on': 71.5, 'marks within 1 up to 10': 19.8, 'marks sign': 85.7, 'named within 1 up to 10': 5.4, 'named sign': 59.8, 'marks none when missing': 51.4}
+   practice, steps 1 to 250: right % target token 55 reference token 58 target gone 28 reference gone 12 gap number 2 | gap loss 7.49
+   practice, steps 251 to 500: right % target token 75 reference token 75 target gone 49 reference gone 25 gap number 4 | gap loss 7.19
+   practice, steps 501 to 750: right % target token 76 reference token 78 target gone 48 reference gone 30 gap number 5 | gap loss 6.93
+   practice, steps 751 to 1000: right % target token 78 reference token 80 target gone 48 reference gone 28 gap number 5 | gap loss 6.88
+   practice, steps 1001 to 1250: right % target token 79 reference token 81 target gone 45 reference gone 35 gap number 5 | gap loss 6.65
+   practice, steps 1251 to 1500: right % target token 79 reference token 82 target gone 54 reference gone 36 gap number 5 | gap loss 6.41
+
+== 1. The gap, both things there, practised ==
+base    marks    863 cases | none  10.3 | within 1  39.5 (across  43.7 down  35.1; 701) within 2  56.8 middle error 1.50 | sign  82.6 | over 10: same  55.6 next  72.9 (1022) | a token off: 11 of 701 up to 10, 38 of 1022 over 10 | over 179: 3 of 3
+mark    marks    863 cases | none   6.1 | within 1  18.3 (across  19.2 down  17.3; 701) within 2  33.4 middle error 2.92 | sign  87.0 | over 10: same  46.4 next  71.7 (1022) | a token off: 4 of 701 up to 10, 10 of 1022 over 10 | over 179: 2 of 3
+mark5000 marks    863 cases | none   6.3 | within 1  20.7 (across  22.0 down  19.3; 701) within 2  37.2 middle error 2.62 | sign  87.2 | over 10: same  48.7 next  74.0 (1022) | a token off: 6 of 701 up to 10, 8 of 1022 over 10 | over 179: 2 of 3
+local   marks    863 cases | none   6.6 | within 1  15.4 (across  14.5 down  16.4; 701) within 2  32.0 middle error 3.17 | sign  85.7 | over 10: same  44.9 next  68.2 (1022) | a token off: 4 of 701 up to 10, 13 of 1022 over 10 | over 179: 2 of 3
+local   named    863 cases | none  19.2 | within 1   7.8 (across   8.4 down   7.3; 701) within 2  13.7 middle error 16.50 | sign  57.0 | over 10: same   6.5 next  16.2 (1022) | a token off: 29 of 701 up to 10, 73 of 1022 over 10 | over 179: 0 of 3
+work    marks    863 cases | none   7.3 | within 1  16.1 (across  17.8 down  14.3; 701) within 2  30.5 middle error 3.22 | sign  84.8 | over 10: same  45.3 next  70.5 (1022) | a token off: 5 of 701 up to 10, 16 of 1022 over 10 | over 179: 1 of 3
+work    named    863 cases | none  69.8 | within 1   2.1 (across   1.4 down   2.9; 701) within 2   2.7 middle error 20.00 | sign  14.3 | over 10: same   1.0 next   2.9 (1022) | a token off: 15 of 701 up to 10, 27 of 1022 over 10 | over 179: 0 of 3
+workin  marks    863 cases | none   6.7 | within 1  17.3 (across  17.8 down  16.7; 701) within 2  33.0 middle error 2.96 | sign  86.1 | over 10: same  45.0 next  70.1 (1022) | a token off: 7 of 701 up to 10, 14 of 1022 over 10 | over 179: 2 of 3
+workin  named    863 cases | none  18.0 | within 1   6.0 (across   6.1 down   5.8; 701) within 2  11.7 middle error 20.00 | sign  56.6 | over 10: same   6.6 next  18.2 (1022) | a token off: 27 of 701 up to 10, 68 of 1022 over 10 | over 179: 0 of 3
+-- pointing, practised
+base    target: on it  80.1 within 1  40.4 within 2  66.9 said gone   5.4 a token off 20 of 906 | reference: on it  84.3 within 1  41.1 within 2  68.6 said gone   5.1 a token off 16 of 948
+mark    target: on it  71.0 within 1  10.7 within 2  30.6 said gone   3.6 a token off 2 of 906 | reference: on it  71.7 within 1   9.5 within 2  30.2 said gone   2.7 a token off 3 of 948
+mark5000 target: on it  72.4 within 1  10.8 within 2  32.6 said gone   4.3 a token off 1 of 906 | reference: on it  77.6 within 1  15.6 within 2  41.8 said gone   2.7 a token off 2 of 948
+local   target: on it  67.1 within 1   9.2 within 2  27.4 said gone   4.5 a token off 4 of 906 | reference: on it  74.2 within 1   8.4 within 2  28.9 said gone   2.0 a token off 3 of 948
+work    target: on it  70.9 within 1  12.3 within 2  32.7 said gone   4.7 a token off 2 of 906 | reference: on it  71.0 within 1  10.7 within 2  29.3 said gone   2.6 a token off 2 of 948
+workin  target: on it  68.8 within 1   7.9 within 2  29.2 said gone   5.2 a token off 3 of 906 | reference: on it  72.9 within 1  11.3 within 2  33.4 said gone   1.8 a token off 2 of 948
+-- `none` when a thing is missing, practised (share answered none)
+base    marks  target missing  57.6 of 85 | reference missing  76.7 of 43 | both missing  66.7 of 9 | target said gone when it is  57.4, reference  71.2
+mark    marks  target missing  56.5 of 85 | reference missing  58.1 of 43 | both missing  77.8 of 9 | target said gone when it is  56.4, reference  59.6
+mark5000 marks  target missing  62.4 of 85 | reference missing  62.8 of 43 | both missing  77.8 of 9 | target said gone when it is  63.8, reference  61.5
+local   marks  target missing  54.1 of 85 | reference missing  48.8 of 43 | both missing  66.7 of 9 | target said gone when it is  55.3, reference  48.1
+local   named  target missing  62.4 of 85 | reference missing  67.4 of 43 | both missing  77.8 of 9
+work    marks  target missing  57.6 of 85 | reference missing  51.2 of 43 | both missing  66.7 of 9 | target said gone when it is  58.5, reference  50.0
+work    named  target missing  96.5 of 85 | reference missing  95.3 of 43 | both missing 100.0 of 9
+workin  marks  target missing  51.8 of 85 | reference missing  51.2 of 43 | both missing  66.7 of 9 | target said gone when it is  52.1, reference  50.0
+workin  named  target missing  61.2 of 85 | reference missing  74.4 of 43 | both missing  77.8 of 9
+
+== 1. The gap, both things there, unseen ==
+base    marks    842 cases | none  20.7 | within 1  35.4 (across  40.4 down  30.5; 683) within 2  53.0 middle error 1.35 | sign  74.4 | over 10: same  55.3 next  69.3 (995) | a token off: 12 of 683 up to 10, 15 of 995 over 10 | over 179: 5 of 6
+mark    marks    842 cases | none  10.1 | within 1  16.4 (across  15.8 down  17.0; 683) within 2  34.3 middle error 2.72 | sign  81.9 | over 10: same  40.6 next  66.5 (995) | a token off: 5 of 683 up to 10, 22 of 995 over 10 | over 179: 4 of 6
+mark5000 marks    842 cases | none   8.4 | within 1  21.5 (across  24.6 down  18.5; 683) within 2  37.2 middle error 2.61 | sign  85.2 | over 10: same  48.8 next  72.4 (995) | a token off: 3 of 683 up to 10, 8 of 995 over 10 | over 179: 6 of 6
+local   marks    842 cases | none  10.0 | within 1  15.1 (across  14.3 down  15.8; 683) within 2  30.3 middle error 3.05 | sign  82.4 | over 10: same  40.0 next  64.9 (995) | a token off: 7 of 683 up to 10, 13 of 995 over 10 | over 179: 5 of 6
+local   named    842 cases | none  22.8 | within 1   8.3 (across   9.6 down   7.0; 683) within 2  11.4 middle error 17.00 | sign  54.4 | over 10: same   6.4 next  18.2 (995) | a token off: 29 of 683 up to 10, 59 of 995 over 10 | over 179: 0 of 6
+work    marks    842 cases | none  12.8 | within 1  19.0 (across  19.9 down  18.2; 683) within 2  32.8 middle error 2.86 | sign  79.2 | over 10: same  43.4 next  64.7 (995) | a token off: 6 of 683 up to 10, 12 of 995 over 10 | over 179: 4 of 6
+work    named    842 cases | none  77.4 | within 1   0.9 (across   0.3 down   1.5; 683) within 2   1.9 middle error 21.50 | sign  12.0 | over 10: same   0.7 next   2.4 (995) | a token off: 10 of 683 up to 10, 16 of 995 over 10 | over 179: 0 of 6
+workin  marks    842 cases | none  12.2 | within 1  16.8 (across  17.5 down  16.1; 683) within 2  31.0 middle error 3.11 | sign  79.1 | over 10: same  39.9 next  61.5 (995) | a token off: 3 of 683 up to 10, 13 of 995 over 10 | over 179: 4 of 6
+workin  named    842 cases | none  25.8 | within 1   7.8 (across   8.2 down   7.3; 683) within 2  11.1 middle error 20.50 | sign  51.7 | over 10: same   4.7 next  15.2 (995) | a token off: 33 of 683 up to 10, 50 of 995 over 10 | over 179: 0 of 6
+-- pointing, unseen
+base    target: on it  78.8 within 1  39.5 within 2  67.2 said gone  10.3 a token off 14 of 893 | reference: on it  80.5 within 1  40.4 within 2  65.6 said gone  11.1 a token off 6 of 931
+mark    target: on it  71.2 within 1  11.1 within 2  32.7 said gone   5.7 a token off 2 of 893 | reference: on it  67.3 within 1   8.9 within 2  27.9 said gone   4.6 a token off 2 of 931
+mark5000 target: on it  73.5 within 1   9.5 within 2  35.4 said gone   4.8 a token off 1 of 893 | reference: on it  76.2 within 1  14.7 within 2  41.4 said gone   3.7 a token off 1 of 931
+local   target: on it  67.5 within 1   7.8 within 2  26.5 said gone   5.8 a token off 2 of 893 | reference: on it  69.4 within 1  10.7 within 2  32.2 said gone   4.8 a token off 0 of 931
+work    target: on it  71.8 within 1  10.6 within 2  33.6 said gone   6.0 a token off 1 of 893 | reference: on it  66.7 within 1   8.3 within 2  29.5 said gone   7.7 a token off 2 of 931
+workin  target: on it  67.3 within 1   7.3 within 2  28.0 said gone   7.4 a token off 0 of 893 | reference: on it  69.7 within 1  10.1 within 2  30.6 said gone   5.2 a token off 2 of 931
+-- `none` when a thing is missing, unseen (share answered none)
+base    marks  target missing  76.4 of 89 | reference missing  70.6 of 51 | both missing 100.0 of 18 | target said gone when it is  74.8, reference  72.5
+mark    marks  target missing  66.3 of 89 | reference missing  49.0 of 51 | both missing  83.3 of 18 | target said gone when it is  65.4, reference  50.7
+mark5000 marks  target missing  70.8 of 89 | reference missing  66.7 of 51 | both missing  94.4 of 18 | target said gone when it is  72.0, reference  66.7
+local   marks  target missing  59.6 of 89 | reference missing  56.9 of 51 | both missing  83.3 of 18 | target said gone when it is  59.8, reference  53.6
+local   named  target missing  71.9 of 89 | reference missing  80.4 of 51 | both missing  94.4 of 18
+work    marks  target missing  62.9 of 89 | reference missing  51.0 of 51 | both missing  83.3 of 18 | target said gone when it is  61.7, reference  53.6
+work    named  target missing  95.5 of 89 | reference missing  90.2 of 51 | both missing  94.4 of 18
+workin  marks  target missing  64.0 of 89 | reference missing  56.9 of 51 | both missing  77.8 of 18 | target said gone when it is  60.7, reference  55.1
+workin  named  target missing  73.0 of 89 | reference missing  74.5 of 51 | both missing  88.9 of 18
+
+== 1. The gap, both things there, shots ==
+base    marks   1000 cases | none  11.4 | within 1  47.5 (across  50.6 down  43.9; 305) within 2  65.6 middle error 1.00 | sign  84.6 | over 10: same  67.9 next  80.0 (1684) | a token off: 5 of 305 up to 10, 31 of 1684 over 10 | over 179: 4 of 11
+
+== 2. Right (within 1 pixel up to 10, else the same or the neighbouring number), practised and unseen together, by kind of case ==
+base    marks  gap up to 10  31.1 (236) | 10 to 30  54.2 (475) | 30 to 60  61.0 (404) | over 60  68.5 (590) | target tiny  56.7 (350) | small  58.4 (726) | medium  59.9 (423) | large  51.2 (206) | same token  35.0 (210) | other token  60.7 (1495) | cut by the edge  61.4 (493) | clutter  55.7 (1086) | overlap  36.5 (159)
+mark    marks  gap up to 10  14.6 (236) | 10 to 30  40.4 (475) | 30 to 60  55.9 (404) | over 60  62.5 (590) | target tiny  49.9 (350) | small  46.3 (726) | medium  50.2 (423) | large  47.6 (206) | same token  14.3 (210) | other token  52.9 (1495) | cut by the edge  57.0 (493) | clutter  48.1 (1086) | overlap  31.8 (159)
+mark5000 marks  gap up to 10  21.0 (236) | 10 to 30  44.2 (475) | 30 to 60  60.0 (404) | over 60  65.5 (590) | target tiny  53.0 (350) | small  51.9 (726) | medium  51.8 (423) | large  52.2 (206) | same token  21.7 (210) | other token  56.4 (1495) | cut by the edge  58.8 (493) | clutter  52.0 (1086) | overlap  35.5 (159)
+local   marks  gap up to 10  12.5 (236) | 10 to 30  37.8 (475) | 30 to 60  51.9 (404) | over 60  61.4 (590) | target tiny  45.7 (350) | small  45.7 (726) | medium  46.7 (423) | large  44.2 (206) | same token  13.6 (210) | other token  50.3 (1495) | cut by the edge  55.2 (493) | clutter  46.1 (1086) | overlap  27.7 (159)
+local   named  gap up to 10  16.7 (236) | 10 to 30   9.8 (475) | 30 to 60   8.4 (404) | over 60  18.6 (590) | target tiny  14.6 (350) | small  13.2 (726) | medium  14.4 (423) | large  10.7 (206) | same token  21.0 (210) | other token  12.4 (1495) | cut by the edge  17.0 (493) | clutter  13.2 (1086) | overlap  13.8 (159)
+work    marks  gap up to 10  17.8 (236) | 10 to 30  40.1 (475) | 30 to 60  54.2 (404) | over 60  60.1 (590) | target tiny  47.0 (350) | small  46.2 (726) | medium  49.6 (423) | large  46.6 (206) | same token  17.9 (210) | other token  51.4 (1495) | cut by the edge  54.2 (493) | clutter  47.0 (1086) | overlap  30.5 (159)
+work    named  gap up to 10   1.5 (236) | 10 to 30   1.8 (475) | 30 to 60   2.2 (404) | over 60   2.8 (590) | target tiny   2.3 (350) | small   2.1 (726) | medium   1.5 (423) | large   3.6 (206) | same token   1.9 (210) | other token   2.2 (1495) | cut by the edge   1.6 (493) | clutter   2.2 (1086) | overlap   1.3 (159)
+workin  marks  gap up to 10  16.3 (236) | 10 to 30  39.1 (475) | 30 to 60  52.8 (404) | over 60  59.0 (590) | target tiny  46.6 (350) | small  45.2 (726) | medium  48.7 (423) | large  42.7 (206) | same token  17.9 (210) | other token  50.0 (1495) | cut by the edge  54.8 (493) | clutter  45.6 (1086) | overlap  31.4 (159)
+workin  named  gap up to 10  15.5 (236) | 10 to 30   8.5 (475) | 30 to 60  10.3 (404) | over 60  16.7 (590) | target tiny  14.1 (350) | small  12.3 (726) | medium  13.0 (423) | large  11.4 (206) | same token  17.9 (210) | other token  12.0 (1495) | cut by the edge  15.5 (493) | clutter  12.1 (1086) | overlap  12.9 (159)
+
+== 3. The same case changed in one thing (first 400 practised cases; only where the change could be made) ==
+base    marks  nudge target    all              moves  535 | the answer moves the right way  62.2 by exactly as much (within half a pixel)  24.9 answer moved / thing moved 0.29 | within 1 after, gaps up to 10:  40.8
+base    marks  nudge target    inside one token moves  441 | the answer moves the right way  62.1 by exactly as much (within half a pixel)  24.9 answer moved / thing moved 0.20 | within 1 after, gaps up to 10:  40.5
+base    marks  nudge reference all              moves  548 | the answer moves the right way  66.8 by exactly as much (within half a pixel)  27.6 answer moved / thing moved 0.91 | within 1 after, gaps up to 10:  41.8
+base    marks  nudge reference inside one token moves  463 | the answer moves the right way  65.9 by exactly as much (within half a pixel)  27.2 answer moved / thing moved 0.78 | within 1 after, gaps up to 10:  42.5
+base    marks  swap: 324 cases | the sign turns  86.5 right sign after  81.1 (577) | within 1 after, up to 10:  41.9 | answer is minus the answer before, within 1:  84.6
+base    marks  no target: 352 cases that had both | none  63.4 | the thing taken away is said gone  62.8, the other still found within 2 pixels  69.9
+base    marks  no reference: 352 cases that had both | none  68.5 | the thing taken away is said gone  67.0, the other still found within 2 pixels  73.3
+mark    marks  nudge target    all              moves  535 | the answer moves the right way  64.5 by exactly as much (within half a pixel)  13.6 answer moved / thing moved 1.21 | within 1 after, gaps up to 10:  21.6
+mark    marks  nudge target    inside one token moves  441 | the answer moves the right way  63.5 by exactly as much (within half a pixel)  14.7 answer moved / thing moved 1.20 | within 1 after, gaps up to 10:  21.4
+mark    marks  nudge reference all              moves  548 | the answer moves the right way  65.9 by exactly as much (within half a pixel)  15.3 answer moved / thing moved 0.28 | within 1 after, gaps up to 10:  15.5
+mark    marks  nudge reference inside one token moves  463 | the answer moves the right way  67.0 by exactly as much (within half a pixel)  17.1 answer moved / thing moved 0.32 | within 1 after, gaps up to 10:  16.8
+mark    marks  swap: 324 cases | the sign turns  78.3 right sign after  81.8 (577) | within 1 after, up to 10:  18.5 | answer is minus the answer before, within 1:  21.3
+mark    marks  no target: 352 cases that had both | none  65.3 | the thing taken away is said gone  63.1, the other still found within 2 pixels  30.4
+mark    marks  no reference: 352 cases that had both | none  56.0 | the thing taken away is said gone  53.1, the other still found within 2 pixels  35.8
+mark5000 marks  nudge target    all              moves  535 | the answer moves the right way  67.3 by exactly as much (within half a pixel)  15.0 answer moved / thing moved 0.88 | within 1 after, gaps up to 10:  22.5
+mark5000 marks  nudge target    inside one token moves  441 | the answer moves the right way  66.9 by exactly as much (within half a pixel)  16.3 answer moved / thing moved 0.57 | within 1 after, gaps up to 10:  22.0
+mark5000 marks  nudge reference all              moves  548 | the answer moves the right way  71.0 by exactly as much (within half a pixel)  17.3 answer moved / thing moved 0.71 | within 1 after, gaps up to 10:  22.7
+mark5000 marks  nudge reference inside one token moves  463 | the answer moves the right way  72.4 by exactly as much (within half a pixel)  18.1 answer moved / thing moved 0.54 | within 1 after, gaps up to 10:  25.1
+mark5000 marks  swap: 324 cases | the sign turns  86.7 right sign after  89.3 (577) | within 1 after, up to 10:  21.2 | answer is minus the answer before, within 1:  22.4
+mark5000 marks  no target: 352 cases that had both | none  69.6 | the thing taken away is said gone  68.8, the other still found within 2 pixels  47.4
+mark5000 marks  no reference: 352 cases that had both | none  69.0 | the thing taken away is said gone  66.2, the other still found within 2 pixels  37.2
+local   marks  nudge target    all              moves  535 | the answer moves the right way  65.4 by exactly as much (within half a pixel)  14.4 answer moved / thing moved 1.13 | within 1 after, gaps up to 10:  16.4
+local   marks  nudge target    inside one token moves  441 | the answer moves the right way  65.8 by exactly as much (within half a pixel)  15.9 answer moved / thing moved 0.94 | within 1 after, gaps up to 10:  15.6
+local   marks  nudge reference all              moves  548 | the answer moves the right way  65.9 by exactly as much (within half a pixel)  13.9 answer moved / thing moved 1.49 | within 1 after, gaps up to 10:  16.5
+local   marks  nudge reference inside one token moves  463 | the answer moves the right way  67.0 by exactly as much (within half a pixel)  14.7 answer moved / thing moved 1.24 | within 1 after, gaps up to 10:  17.4
+local   marks  swap: 324 cases | the sign turns  84.4 right sign after  85.8 (577) | within 1 after, up to 10:  15.8 | answer is minus the answer before, within 1:  19.9
+local   marks  no target: 352 cases that had both | none  61.4 | the thing taken away is said gone  59.9, the other still found within 2 pixels  34.9
+local   marks  no reference: 352 cases that had both | none  61.9 | the thing taken away is said gone  58.5, the other still found within 2 pixels  29.3
+local   named  nudge target    all              moves  535 | the answer moves the right way  22.2 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 1.55 | within 1 after, gaps up to 10:   6.1
+local   named  nudge target    inside one token moves  441 | the answer moves the right way  20.2 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 0.97 | within 1 after, gaps up to 10:   6.4
+local   named  nudge reference all              moves  548 | the answer moves the right way  11.7 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 1.33 | within 1 after, gaps up to 10:   5.2
+local   named  nudge reference inside one token moves  463 | the answer moves the right way  12.3 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 1.58 | within 1 after, gaps up to 10:   6.0
+local   named  swap: 324 cases | the sign turns  34.7 right sign after  59.1 (577) | within 1 after, up to 10:   6.9 | answer is minus the answer before, within 1:   3.9
+local   named  no target: 352 cases that had both | none  68.2 | the thing taken away is said gone  59.9, the other still found within 2 pixels  34.9
+local   named  no reference: 352 cases that had both | none  78.7 | the thing taken away is said gone  58.5, the other still found within 2 pixels  29.3
+work    marks  nudge target    all              moves  535 | the answer moves the right way  64.3 by exactly as much (within half a pixel)  13.8 answer moved / thing moved 1.24 | within 1 after, gaps up to 10:  17.4
+work    marks  nudge target    inside one token moves  441 | the answer moves the right way  63.9 by exactly as much (within half a pixel)  15.6 answer moved / thing moved 1.31 | within 1 after, gaps up to 10:  15.6
+work    marks  nudge reference all              moves  548 | the answer moves the right way  64.8 by exactly as much (within half a pixel)  13.1 answer moved / thing moved 0.40 | within 1 after, gaps up to 10:  16.5
+work    marks  nudge reference inside one token moves  463 | the answer moves the right way  65.4 by exactly as much (within half a pixel)  13.8 answer moved / thing moved 0.11 | within 1 after, gaps up to 10:  18.0
+work    marks  swap: 324 cases | the sign turns  80.1 right sign after  83.0 (577) | within 1 after, up to 10:  15.0 | answer is minus the answer before, within 1:  17.6
+work    marks  no target: 352 cases that had both | none  64.5 | the thing taken away is said gone  63.9, the other still found within 2 pixels  32.4
+work    marks  no reference: 352 cases that had both | none  51.7 | the thing taken away is said gone  47.2, the other still found within 2 pixels  35.5
+work    named  nudge target    all              moves  535 | the answer moves the right way   1.9 by exactly as much (within half a pixel)   0.2 answer moved / thing moved -0.42 | within 1 after, gaps up to 10:   1.9
+work    named  nudge target    inside one token moves  441 | the answer moves the right way   1.8 by exactly as much (within half a pixel)   0.2 answer moved / thing moved -0.12 | within 1 after, gaps up to 10:   1.7
+work    named  nudge reference all              moves  548 | the answer moves the right way   1.6 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 0.10 | within 1 after, gaps up to 10:   1.5
+work    named  nudge reference inside one token moves  463 | the answer moves the right way   1.7 by exactly as much (within half a pixel)   0.0 answer moved / thing moved 0.72 | within 1 after, gaps up to 10:   1.2
+work    named  swap: 324 cases | the sign turns   5.7 right sign after  14.7 (577) | within 1 after, up to 10:   1.5 | answer is minus the answer before, within 1:   0.8
+work    named  no target: 352 cases that had both | none  95.5 | the thing taken away is said gone  63.9, the other still found within 2 pixels  32.4
+work    named  no reference: 352 cases that had both | none  86.9 | the thing taken away is said gone  47.2, the other still found within 2 pixels  35.5
+workin  marks  nudge target    all              moves  535 | the answer moves the right way  62.1 by exactly as much (within half a pixel)  12.9 answer moved / thing moved 0.80 | within 1 after, gaps up to 10:  17.4
+workin  marks  nudge target    inside one token moves  441 | the answer moves the right way  63.0 by exactly as much (within half a pixel)  13.6 answer moved / thing moved 0.92 | within 1 after, gaps up to 10:  17.9
+workin  marks  nudge reference all              moves  548 | the answer moves the right way  64.6 by exactly as much (within half a pixel)  12.8 answer moved / thing moved 1.15 | within 1 after, gaps up to 10:  12.9
+workin  marks  nudge reference inside one token moves  463 | the answer moves the right way  65.9 by exactly as much (within half a pixel)  14.0 answer moved / thing moved 1.03 | within 1 after, gaps up to 10:  13.8
+workin  marks  swap: 324 cases | the sign turns  80.8 right sign after  83.0 (577) | within 1 after, up to 10:  15.0 | answer is minus the answer before, within 1:  20.7
+workin  marks  no target: 352 cases that had both | none  60.5 | the thing taken away is said gone  59.7, the other still found within 2 pixels  37.8
+workin  marks  no reference: 352 cases that had both | none  64.8 | the thing taken away is said gone  59.9, the other still found within 2 pixels  32.4
+workin  named  nudge target    all              moves  535 | the answer moves the right way  15.7 by exactly as much (within half a pixel)   0.4 answer moved / thing moved 0.23 | within 1 after, gaps up to 10:   6.6
+workin  named  nudge target    inside one token moves  441 | the answer moves the right way  14.7 by exactly as much (within half a pixel)   0.2 answer moved / thing moved 0.43 | within 1 after, gaps up to 10:   6.9
+workin  named  nudge reference all              moves  548 | the answer moves the right way   8.8 by exactly as much (within half a pixel)   0.2 answer moved / thing moved -0.24 | within 1 after, gaps up to 10:   7.2
+workin  named  nudge reference inside one token moves  463 | the answer moves the right way   9.1 by exactly as much (within half a pixel)   0.2 answer moved / thing moved -0.11 | within 1 after, gaps up to 10:   6.6
+workin  named  swap: 324 cases | the sign turns  36.4 right sign after  56.5 (577) | within 1 after, up to 10:   5.8 | answer is minus the answer before, within 1:   4.8
+workin  named  no target: 352 cases that had both | none  67.3 | the thing taken away is said gone  59.7, the other still found within 2 pixels  37.8
+workin  named  no reference: 352 cases that had both | none  79.0 | the thing taken away is said gone  59.9, the other still found within 2 pixels  32.4

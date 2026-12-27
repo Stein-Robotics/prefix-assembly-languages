@@ -1,0 +1,141 @@
+all nine {2: (720, 83.1, 9.4), 3: (720, 79.9, 11.8), 4: (720, 73.2, 16.8), 5: (720, 68.1, 19.6), 6: (720, 65.6, 21.0), 8: (720, 79.7, 7.9)}
+five passed {2: (400, 78.0, 11.0), 3: (400, 73.8, 15.0), 4: (400, 66.0, 22.0), 5: (400, 61.0, 23.2), 6: (400, 63.8, 21.0), 8: (400, 74.8, 10.0)}
+Freeway, Pong {2: (160, 92.5, 6.2), 3: (160, 91.9, 4.4), 4: (160, 85.0, 7.5), 5: (160, 80.6, 12.5), 6: (160, 68.8, 18.8), 8: (160, 83.1, 5.6)}
+not thin, nine {2: (586, 90.1, 6.5), 3: (586, 85.3, 10.4), 4: (586, 79.2, 14.3), 5: (586, 76.8, 14.8), 6: (586, 74.2, 15.4), 8: (586, 88.9, 3.6)}
+thin, nine {2: (134, 52.2, 22.4), 3: (134, 56.0, 17.9), 4: (134, 47.0, 27.6), 5: (134, 29.9, 40.3), 6: (134, 27.6, 45.5), 8: (134, 39.6, 26.9)}
+4 first pass on the same things 72.2 same verdict 96.8
+8 first pass on the same things 79.9 same verdict 99.3
+1 step, first pass 86.2
+PAIRED: things alone in all of 1,4,8 (draw leaves)
+five 400 {'1': ('80', '10'), '4': ('66', '22'), '8': ('75', '10'), '8 off': ('67', '17')}
+   1 right 4 wrong 74 reverse 17
+fp 160 {'1': ('98', '1'), '4': ('84', '8'), '8': ('84', '6'), '8 off': ('84', '7')}
+   1 right 4 wrong 24 reverse 1
+freeway 80 {'1': ('98', '1'), '4': ('79', '8'), '8': ('80', '2'), '8 off': ('82', '4')}
+   1 right 4 wrong 16 reverse 1
+pong 80 {'1': ('99', '0'), '4': ('89', '9'), '8': ('88', '9'), '8 off': ('86', '10')}
+   1 right 4 wrong 8 reverse 0
+asterix 80 {'1': ('88', '4'), '4': ('75', '16'), '8': ('84', '4'), '8 off': ('70', '12')}
+   1 right 4 wrong 10 reverse 0
+seaquest 80 {'1': ('84', '9'), '4': ('66', '25'), '8': ('82', '8'), '8 off': ('69', '21')}
+   1 right 4 wrong 17 reverse 3
+space_invaders 80 {'1': ('74', '18'), '4': ('48', '35'), '8': ('64', '12'), '8 off': ('58', '21')}
+   1 right 4 wrong 21 reverse 0
+asteroids 80 {'1': ('96', '4'), '4': ('82', '11'), '8': ('90', '6'), '8 off': ('80', '14')}
+   1 right 4 wrong 12 reverse 1
+ms_pacman 80 {'1': ('91', '8'), '4': ('78', '15'), '8': ('91', '5'), '8 off': ('75', '12')}
+   1 right 4 wrong 14 reverse 3
+riverraid 80 {'1': ('58', '12'), '4': ('54', '25'), '8': ('58', '15'), '8 off': ('50', '20')}
+   1 right 4 wrong 12 reverse 9
+skiing 80 {'1': ('90', '10'), '4': ('80', '14'), '8': ('82', '6'), '8 off': ('80', '10')}
+   1 right 4 wrong 12 reverse 4
+by start, five, 4 steps, one fit, 9+, leaves
+33000 73 63
+33001 72 65
+33002 87 70
+33003 69 75
+33004 81 75
+33005 81 67
+by size, all nine, one fit, 9+, leaves
+tiny {'1': (199, '70', '13'), '4': (194, '56', '23'), '8': (180, '53', '21'), '8 off': (182, '57', '21')}
+small {'1': (532, '95', '2'), '4': (381, '78', '15'), '8': (342, '89', '2'), '8 off': (366, '81', '10')}
+medium {'1': (159, '89', '10'), '4': (138, '80', '14'), '8': (136, '92', '1'), '8 off': (145, '72', '15')}
+large {'1': (110, '83', '14'), '4': (76, '87', '8'), '8': (22, '64', '27'), '8 off': (52, '81', '17')}
+kinds, one fit, forms 1/4/8, union of draws, 15+ looks
+asterix grey small even   18 {'1': '100', '4': '33', '8': '67'} {'on': 12, 'none': 3, 'other': 3}
+asterix grey small tall   127 {'1': '97', '4': '67', '8': '96'} {'on': 110, 'other': 2, 'none': 9, 'nothing': 2, 'fit out': 4}
+asterix pink tiny wide thin  28 {'1': '25', '4': '12', '8': '0'} {'nothing': 6, 'none': 10, 'other': 8, 'on': 4}
+asterix red small even   135 {'1': '100', '4': '88', '8': '100'} {'on': 130, 'fit out': 3, 'none': 2}
+asterix red small tall   137 {'1': '99', '4': '78', '8': '96'} {'on': 125, 'none': 3, 'fit out': 5, 'nothing': 3, 'other': 1}
+asterix yellow medium even   69 {'1': '100', '4': '83', '8': '100'} {'on': 65, 'none': 3, 'other': 1}
+asterix yellow small even   101 {'1': '98', '4': '87', '8': '100'} {'on': 96, 'none': 4, 'nothing': 1}
+asteroids blue small tall   30 {'1': '100', '4': '60', '8': '100'} {'on': 26, 'fit out': 2, 'none': 2}
+asteroids blue tiny tall thin  18 {'1': '67', '4': '50', '8': '17'} {'on': 8, 'nothing': 3, 'none': 7}
+asteroids orange small tall   37 {'1': '93', '4': '87', '8': '86'} {'on': 33, 'none': 4}
+asteroids purple small tall   18 {'1': '100', '4': '83', '8': '100'} {'on': 17, 'none': 1}
+asteroids red small even   89 {'1': '95', '4': '87', '8': '100'} {'on': 82, 'none': 6, 'fit out': 1}
+asteroids red small tall   28 {'1': '100', '4': '70', '8': '100'} {'on': 25, 'fit out': 1, 'none': 2}
+asteroids white small tall   42 {'1': '100', '4': '65', '8': '100'} {'on': 36, 'none': 4, 'fit out': 2}
+asteroids yellow small tall   29 {'1': '100', '4': '83', '8': '100'} {'on': 27, 'fit out': 1, 'none': 1}
+freeway blue small even   38 {'1': '100', '4': '83', '8': '100'} {'on': 36, 'none': 1, 'other': 1}
+freeway blue small tall   39 {'1': '88', '4': '31', '8': '70'} {'on': 25, 'other': 4, 'nothing': 4, 'fit out': 5, 'none': 1}
+freeway orange small even   32 {'1': '100', '4': '90', '8': '100'} {'on': 31, 'none': 1}
+freeway orange small tall   27 {'1': '100', '4': '100', '8': '89'} {'on': 26, 'other': 1}
+freeway orange tiny tall thin  18 {'1': '100', '4': '33', '8': '17'} {'on': 9, 'nothing': 9}
+freeway red small even   100 {'1': '100', '4': '96', '8': '100'} {'on': 98, 'none': 2}
+freeway red small tall   43 {'1': '72', '4': '89', '8': '56'} {'on': 31, 'nothing': 8, 'other': 4}
+freeway red tiny tall thin  21 {'1': '100', '4': '100', '8': '100'} {'on': 21}
+freeway yellow small even   66 {'1': '100', '4': '58', '8': '86'} {'on': 55, 'fit out': 4, 'nothing': 2, 'other': 2, 'none': 3}
+freeway yellow small even  OUT 28 {'1': '100', '4': '83', '8': '100'} {'on': 26, 'none': 1, 'nothing': 1}
+freeway yellow small tall   25 {'1': '100', '4': '75', '8': '67'} {'on': 21, 'fit out': 1, 'other': 2, 'none': 1}
+freeway yellow small tall  OUT 19 {'1': '78', '4': '83', '8': '75'} {'nothing': 2, 'other': 1, 'fit out': 1, 'on': 15}
+freeway yellow tiny tall thin  24 {'1': '100', '4': '75', '8': '33'} {'on': 18, 'nothing': 2, 'none': 2, 'other': 1, 'fit out': 1}
+freeway yellow tiny tall thin OUT 24 {'1': '50', '4': '30', '8': '25'} {'fit out': 6, 'nothing': 3, 'on': 9, 'none': 6}
+ms_pacman blue small even   23 {'1': '100', '4': '67', '8': '80'} {'on': 19, 'none': 1, 'other': 2, 'fit out': 1}
+ms_pacman cyan small even   36 {'1': '100', '4': '100', '8': '100'} {'on': 36}
+ms_pacman cyan small tall   21 {'1': '100', '4': '71', '8': '100'} {'on': 19, 'none': 2}
+ms_pacman orange small even   91 {'1': '86', '4': '71', '8': '82'} {'nothing': 3, 'on': 73, 'other': 8, 'none': 6, 'fit out': 1}
+ms_pacman orange small tall   21 {'1': '100', '4': '100', '8': '100'} {'on': 21}
+ms_pacman pink small even   33 {'1': '100', '4': '100', '8': '100'} {'on': 33}
+ms_pacman red large even   46 {'1': '29', '4': '24', '8': '50'} {'none': 31, 'on': 15}
+ms_pacman red large tall   96 {'1': '33', '4': '29', '8': '17'} {'none': 63, 'on': 28, 'other': 4, 'nothing': 1}
+ms_pacman red medium tall   24 {'1': '88', '4': '75', '8': '100'} {'on': 21, 'nothing': 1, 'none': 2}
+ms_pacman red medium wide   21 {'1': '100', '4': '86', '8': '100'} {'on': 20, 'none': 1}
+ms_pacman red small even   48 {'1': '100', '4': '78', '8': '91'} {'on': 43, 'fit out': 1, 'other': 1, 'nothing': 2, 'none': 1}
+ms_pacman red small tall   30 {'1': '100', '4': '60', '8': '67'} {'on': 23, 'none': 2, 'nothing': 3, 'other': 2}
+ms_pacman red tiny wide thin  43 {'1': '19', '4': '0', '8': '0'} {'on': 7, 'none': 29, 'nothing': 4, 'other': 3}
+ms_pacman yellow small even   50 {'1': '100', '4': '100', '8': '100'} {'on': 50}
+pong green small tall   99 {'1': '100', '4': '100', '8': '100'} {'on': 99}
+pong green tiny even   60 {'1': '100', '4': '95', '8': '75'} {'on': 54, 'none': 4, 'other': 2}
+pong orange medium tall   39 {'1': '100', '4': '100', '8': '100'} {'on': 39}
+pong orange small tall   99 {'1': '100', '4': '97', '8': '100'} {'on': 98, 'none': 1}
+pong white tiny tall thin  114 {'1': '89', '4': '76', '8': '82'} {'nothing': 7, 'on': 94, 'none': 13}
+riverraid blue small even   21 {'1': '100', '4': '71', '8': '100'} {'on': 19, 'none': 2}
+riverraid orange medium wide   24 {'1': '100', '4': '88', '8': '100'} {'on': 23, 'none': 1}
+riverraid orange small wide   18 {'1': '0', '4': '100', '8': '100'} {'nothing': 6, 'on': 12}
+riverraid red small tall   18 {'1': '83', '4': '83', '8': '83'} {'on': 15, 'none': 2, 'other': 1}
+riverraid white medium tall   49 {'1': '68', '4': '64', '8': '100'} {'none': 15, 'on': 34}
+riverraid white small tall   21 {'1': '100', '4': '100', '8': '100'} {'on': 21}
+riverraid white small wide   27 {'1': '100', '4': '78', '8': '100'} {'on': 25, 'none': 2}
+riverraid white tiny tall thin  18 {'1': '33', '4': '17', '8': '0'} {'other': 6, 'none': 6, 'nothing': 3, 'on': 3}
+riverraid white tiny wide thin  18 {'1': '0', '4': '0', '8': '0'} {'nothing': 14, 'none': 4}
+riverraid yellow medium tall   18 {'1': '83', '4': '67', '8': '100'} {'on': 15, 'none': 3}
+riverraid yellow small tall   54 {'1': '93', '4': '89', '8': '88'} {'on': 49, 'none': 3, 'nothing': 2}
+riverraid yellow small wide  OUT 21 {'1': '43', '4': '14', '8': '14'} {'nothing': 10, 'on': 5, 'other': 5, 'none': 1}
+riverraid yellow tiny even thin OUT 18 {'1': '0', '4': '0', '8': '0'} {'none': 13, 'nothing': 3, 'other': 2}
+riverraid yellow tiny tall thin  58 {'1': '58', '4': '32', '8': '20'} {'nothing': 11, 'on': 24, 'none': 23}
+seaquest blue medium wide   18 {'1': '83', '4': '67', '8': '83'} {'on': 14, 'none': 3, 'other': 1}
+seaquest blue small even   54 {'1': '100', '4': '62', '8': '100'} {'on': 45, 'other': 4, 'nothing': 1, 'none': 3, 'fit out': 1}
+seaquest blue small tall   50 {'1': '95', '4': '100', '8': '100'} {'on': 49, 'other': 1}
+seaquest blue tiny tall thin  20 {'1': '57', '4': '29', '8': '50'} {'on': 9, 'none': 6, 'other': 4, 'nothing': 1}
+seaquest green medium even   39 {'1': '100', '4': '94', '8': '100'} {'on': 38, 'none': 1}
+seaquest green small even   57 {'1': '100', '4': '84', '8': '100'} {'on': 53, 'none': 3, 'nothing': 1}
+seaquest green tiny even   22 {'1': '89', '4': '89', '8': '100'} {'on': 20, 'nothing': 2}
+seaquest green tiny tall thin  23 {'1': '70', '4': '70', '8': '67'} {'none': 5, 'on': 16, 'nothing': 2}
+seaquest grey small even   18 {'1': '100', '4': '88', '8': '100'} {'on': 17, 'none': 1}
+seaquest orange medium wide   24 {'1': '100', '4': '100', '8': '100'} {'on': 24}
+seaquest white medium wide   18 {'1': '100', '4': '100', '8': '67'} {'on': 16, 'none': 2}
+seaquest white small even   18 {'1': '100', '4': '0', '8': '100'} {'on': 12, 'none': 6}
+seaquest yellow medium even   32 {'1': '100', '4': '100', '8': '100'} {'on': 32}
+seaquest yellow medium wide   21 {'1': '100', '4': '86', '8': '100'} {'on': 20, 'none': 1}
+seaquest yellow small even   41 {'1': '100', '4': '100', '8': '100'} {'on': 41}
+seaquest yellow small wide   21 {'1': '100', '4': '100', '8': '100'} {'on': 21}
+skiing blue small even   30 {'1': '100', '4': '60', '8': '60'} {'on': 22, 'nothing': 5, 'other': 3}
+skiing blue small tall   21 {'1': '100', '4': '86', '8': '100'} {'on': 20, 'none': 1}
+skiing green large tall   228 {'1': '92', '4': '96', '8': '100'} {'on': 215, 'none': 4, 'fit out': 7, 'nothing': 2}
+skiing green large tall  OUT 50 {'1': '96', '4': '96', '8': '0'} {'on': 48, 'none': 1, 'fit out': 1}
+skiing red medium tall   18 {'1': '50', '4': '100', '8': '100'} {'none': 3, 'on': 15}
+skiing yellow large tall  OUT 21 {'1': '86', '4': '100', '8': '100'} {'on': 20, 'none': 1}
+skiing yellow medium even  OUT 18 {'1': '100', '4': '100', '8': '100'} {'on': 18}
+skiing yellow tiny tall  OUT 24 {'1': '100', '4': '88', '8': '100'} {'on': 23, 'nothing': 1}
+space_invaders green medium tall   33 {'1': '100', '4': '100', '8': '100'} {'on': 33}
+space_invaders green small even   82 {'1': '78', '4': '59', '8': '100'} {'none': 18, 'on': 62, 'other': 2}
+space_invaders green tiny tall thin  18 {'1': '17', '4': '0', '8': '50'} {'nothing': 6, 'none': 4, 'on': 4, 'other': 4}
+space_invaders grey tiny tall thin  51 {'1': '24', '4': '6', '8': '18'} {'on': 8, 'none': 21, 'nothing': 11, 'other': 11}
+space_invaders orange medium tall   33 {'1': '100', '4': '27', '8': '100'} {'on': 25, 'none': 8}
+space_invaders orange small tall   20 {'1': '75', '4': '17', '8': '100'} {'on': 13, 'none': 7}
+space_invaders orange tiny tall thin  66 {'1': '6', '4': '0', '8': '0'} {'none': 44, 'on': 2, 'other': 20}
+space_invaders pink small even   51 {'1': '100', '4': '94', '8': '100'} {'on': 50, 'none': 1}
+space_invaders yellow medium tall   24 {'1': '75', '4': '38', '8': '38'} {'on': 12, 'other': 6, 'none': 5, 'nothing': 1}
+space_invaders yellow small even   162 {'1': '89', '4': '42', '8': '100'} {'on': 113, 'fit out': 19, 'nothing': 8, 'none': 22}
+space_invaders yellow small tall   44 {'1': '73', '4': '27', '8': '43'} {'none': 6, 'nothing': 6, 'on': 21, 'other': 11}

@@ -1,0 +1,89 @@
+ fish6
+ city7
+ winter6
+ ship7
+ start
+ supp look green tall rows0079 cols6973
+[Python: the model wrote the name "tree" after "look"; the words and numbers there now were put in its place. Here stand the picture's 64 tokens and "Place:"]
+712672
+ will take36 milk6
+ that take47 hill7
+ import look north
+[Python: Here stand the picture's 64 tokens and "Place:"]
+531683
+ comp take15 red5
+ just take23 blue3
+ part take36 horse6
+ first take48 bread8
+ includ22 sand2
+ they horse6 milk6 add66 = l friend l
+ make friend l fish6 add l6 = n friend n
+ have friend n winter6 add n6 = p friend p
+ about friend p11 add p1 = p friend p
+ these friend p yes techn no people above p = yes techn fish6 flip6 = U lake U
+ other horse6 lake U add6 U =0 wall0
+ need wall0 k k times0 k =0 road0
+ with city7 flip7 = T lake T
+ cont bread8 lake T add8 T =1 wall1
+ could road0 wall1 add01 =1 road1
+ like road1 Y Y add1 Y = Z lake Z
+ year lake Z yes commun no expl above Z = no expl road133 add13 =4 lake4
+ rese lake4 yes water no between above4 = yes water red5 flip5 = V lake V
+ then lake V77 add V7 =2 wall2
+ even wall2 k k times2 k = o queen o
+ used blue3 flip3 = X lake X
+ only queen o lake X add o X = n queen n
+ form queen n22 times n2 = r queen r
+ system queen r M M add r M = m lake m
+ which lake m yes were no more above m = yes were o o queen o
+ more queen o11 add o1 = o lake o
+ would lake o yes pers no years above o = yes pers queen o road1 times o1 = o iron o
+ comm horse6 Z Z add6 Z =5 wall5
+ because wall5 k k times5 k = t door t
+ stud bread8 X X add8 X =5 wall5
+ where door t wall5 add t5 = t door t
+ self door t22 times t2 = x door x
+ exam door x iron o add x o = y rain y
+ high rain y yes trans no most above y = yes trans00 rain0
+ most rain0 flip0 =0 lake0
+ this iron o lake0 add o0 = o iron o
+ inst rain0 flip0 =0 lake0
+ diff iron o lake0 add o0 = o iron o
+ time horse6 flip6 = U lake U
+ through lake U77 add U7 =1 wall1
+ when wall1 k k times1 k = k summer k
+ spec bread8 flip8 = S lake S
+ exper lake S44 add S4 = W wall W
+ while summer k wall W add k W =6 summer6
+ each summer622 times62 = l summer l
+ there iron o flip o = M lake M
+ learn summer l lake M add l M = S rain S
+ world rain S yes health no result above S = no result iron o rain S add o S = l iron l
+ should iron l rain S add l S =4 iron4
+ inter milk6 flip6 = U lake U
+ over horse6 lake U add6 U =0 wall0
+ pres wall0 k k times0 k =0 moon0
+ develop hill7 flip7 = T lake T
+ your bread8 lake T add8 T =1 wall1
+ produ moon0 wall1 add01 =1 moon1
+ such moon122 times12 =2 moon2
+ differe moon2 iron4 add24 =6 moon6
+ their winter6 flip6 = U lake U
+ disc milk6 lake U add6 U =0 wall0
+ into wall0 k k times0 k =0 house0
+ work ship7 flip7 = T lake T
+ effect hill7 lake T add7 T =0 wall0
+ prov house0 wall0 add00 =0 house0
+ what house022 times02 =0 house0
+ from house0 flip0 =0 lake0
+ data moon6 lake0 add60 =6 moon6
+ requ11 sand1
+ been moon633 add63 =9 lake9
+ than lake9 yes them no people above9 = yes them22 sand2
+ well moon6 Y Y add6 Y =4 lake4
+ also lake4 yes call no people above4 = yes call33 sand3
+ people save horse6 fish6
+ some save bread8 city8
+ cons save milk6 winter6
+ help save hill7 ship7
+ end

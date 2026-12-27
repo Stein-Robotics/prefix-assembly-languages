@@ -1,0 +1,239 @@
+{
+ "rows": {
+  "rows": 92,
+  "same_as_played": true,
+  "things": [
+   "ball",
+   "pad"
+  ],
+  "names": 24
+ },
+ "freeway": {
+  "start": 32101,
+  "decisions": 2024,
+  "decisions_unlike_the_log": [],
+  "events": 28,
+  "events_same": true,
+  "score": 28,
+  "kept_score": 28,
+  "frames": 8093,
+  "kept_frames": 8093,
+  "over": true,
+  "saves": [
+   232,
+   414,
+   584,
+   798,
+   1010,
+   1178,
+   1304,
+   1438,
+   1593,
+   1774,
+   1923
+  ]
+ },
+ "pong": {
+  "start": 34000,
+  "decisions": 18122,
+  "decisions_unlike_the_log": [],
+  "events": 40,
+  "events_same": true,
+  "score": -2,
+  "kept_score": -2,
+  "frames": 36244,
+  "kept_frames": 36244,
+  "over": true,
+  "saves": [
+   289,
+   576,
+   864,
+   1148,
+   1435,
+   1723,
+   2011,
+   2300,
+   2590,
+   2877,
+   3165,
+   3452,
+   3737,
+   4022,
+   4309,
+   4595,
+   4882,
+   5168,
+   5454,
+   5740,
+   6026,
+   6314,
+   6603,
+   6890,
+   7174,
+   7460,
+   7747,
+   8034,
+   8322,
+   8608,
+   8896,
+   9181,
+   9471,
+   9757,
+   10051,
+   10348,
+   10648,
+   10952,
+   11255,
+   11556,
+   11859,
+   12163,
+   12468,
+   12772,
+   13076,
+   13381,
+   13686,
+   13989,
+   14298,
+   14609,
+   14929,
+   15249,
+   15554,
+   15876,
+   16193,
+   16505,
+   16813,
+   17113,
+   17440,
+   17766,
+   18101,
+   18455,
+   18819,
+   19178,
+   19541,
+   19901,
+   20269,
+   20645,
+   21020
+  ]
+ },
+ "freeway-play": {
+  "file": "writeup/atari/artifacts/freeway-play.gif",
+  "frames": [
+   808,
+   2306
+  ],
+  "shown": 750,
+  "seconds": 25.0,
+  "megabytes": 2.12,
+  "stored": 750,
+  "stored_seconds": 25.0,
+  "shown_exactly": 750,
+  "size": [
+   480,
+   630
+  ],
+  "colours": 15,
+  "score_before": [
+   2,
+   0
+  ],
+  "score_after": [
+   7,
+   0
+  ],
+  "events": [
+   [
+    1076,
+    1
+   ],
+   [
+    1343,
+    1
+   ],
+   [
+    1559,
+    1
+   ],
+   [
+    1769,
+    1
+   ],
+   [
+    1986,
+    1
+   ]
+  ]
+ },
+ "pong-play": {
+  "file": "writeup/atari/artifacts/pong-play.gif",
+  "frames": [
+   1488,
+   2166
+  ],
+  "shown": 340,
+  "seconds": 11.33,
+  "megabytes": 0.18,
+  "stored": 329,
+  "stored_seconds": 11.33,
+  "shown_exactly": 340,
+  "size": [
+   480,
+   630
+  ],
+  "colours": 5,
+  "score_before": [
+   1,
+   0
+  ],
+  "score_after": [
+   2,
+   0
+  ],
+  "events": [
+   [
+    2108,
+    1
+   ]
+  ]
+ },
+ "pong-lock": {
+  "file": "writeup/atari/artifacts/pong-lock.gif",
+  "frames": [
+   34400,
+   34878
+  ],
+  "shown": 240,
+  "seconds": 8.0,
+  "megabytes": 0.07,
+  "stored": 212,
+  "stored_seconds": 8.0,
+  "shown_exactly": 240,
+  "size": [
+   480,
+   630
+  ],
+  "colours": 5,
+  "score_before": [
+   18,
+   9
+  ],
+  "score_after": [
+   19,
+   11
+  ],
+  "events": [
+   [
+    34443,
+    1
+   ],
+   [
+    34703,
+    -1
+   ],
+   [
+    34843,
+    -1
+   ]
+  ]
+ }
+}

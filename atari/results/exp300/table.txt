@@ -1,0 +1,613 @@
+FILE e300list-list-look3000.json: run e300list, args ['e300list', 'list'], made 25 00:48:02, rows 1100
+
+######## look3000, list
+FILE e300list-list-look3000.json: run e300list, args ['e300list', 'list'], made 25 00:48:02, rows 1100
+
+== list: the free answer (scenes)
+   1 fit                               300: on a fit 92.3%, on another thing 3.0%, on nothing 3.0%, none 1.7%
+   2 fit                               200: on a fit 81.0%, on nothing 14.0%, none 4.5%, on another thing 0.5%
+   2 fit, two in one image token       200: on a fit 76.0%, on nothing 22.0%, none 1.5%, on another thing 0.5%
+   3 fit                               200: on a fit 73.0%, on nothing 19.5%, none 7.5%
+   3 fit, two in one image token       200: on a fit 68.5%, on nothing 24.5%, none 4.0%, on another thing 3.0%
+== list: the first digit of a fitting thing is put on the page, the model writes the other five. Where the answer lands (% of forced answers)
+   no favourite (the free answer is on no fit), its column to itself         268: on it 40.3, within 2 pixels 23.5, on the favourite 0.0, on another fit 0.7, on another thing 1.1, on nothing 57.8
+   no favourite (the free answer is on no fit), shares an image token with another fit  223: on it 8.5, within 2 pixels 1.3, on the favourite 0.0, on another fit 9.0, on another thing 1.8, on nothing 80.7
+   no favourite (the free answer is on no fit), shares its column with another fit   32: on it 21.9, within 2 pixels 9.4, on the favourite 0.0, on another fit 12.5, on another thing 0.0, on nothing 65.6
+   not the favourite, its column to itself                                   467: on it 12.4, within 2 pixels 5.4, on the favourite 1.1, on another fit 0.2, on another thing 2.6, on nothing 83.7
+   not the favourite, shares an image token with another fit                 317: on it 2.5, within 2 pixels 1.3, on the favourite 83.6, on another fit 1.9, on another thing 0.0, on nothing 12.0
+   not the favourite, shares its column with another fit                      96: on it 8.3, within 2 pixels 4.2, on the favourite 64.6, on another fit 5.2, on another thing 0.0, on nothing 21.9
+   one fit                                                                   300: on it 95.0, within 2 pixels 89.7, on the favourite 0.0, on another fit 0.0, on another thing 0.0, on nothing 5.0
+   the favourite, its column to itself                                       280: on it 97.5, within 2 pixels 77.9, on the favourite 0.0, on another fit 0.4, on another thing 0.0, on nothing 2.1
+   the favourite, shares an image token with another fit                     263: on it 98.5, within 2 pixels 29.3, on the favourite 0.0, on another fit 0.4, on another thing 0.0, on nothing 1.1
+   the favourite, shares its column with another fit                          54: on it 100.0, within 2 pixels 57.4, on the favourite 0.0, on another fit 0.0, on another thing 0.0, on nothing 0.0
+FILE e300stages-twins-look3000.json: run e300stages, args ['e300stages', 'stages'], made 24 21:08:29, rows 900
+
+######## look3000
+thresholds on single-fit scenes (stage, way: cut, fitting thing above an N thing %, numbers): {'tok mark': (0.258, 95.0, (257, 1272)), 'tok raw': (0.273, 97.8, (257, 1272)), 'tok bare': (0.089, 72.0, (257, 1272)), 'mid mark': (0.176, 90.3, (257, 1424)), 'mid raw': (0.199, 96.6, (257, 1424)), 'mid bare': (0.089, 77.3, (257, 1424)), 'end mark': (0.22, 93.0, (257, 1424)), 'end raw': (0.239, 97.1, (257, 1424)), 'end bare': (0.085, 77.3, (257, 1424))}
+
+== made-up scenes, one thing fits
+-- 1 cell: asks 257, things that fit 1.0, cells 1.0
+   things, patches after the slot layers      mark: fitting marked 79.8%, others 7.6%, all marked 79.8%, at most one 100.0% | raw: fitting marked 93.0%, others 8.0%, all marked 93.0%, at most one 100.0% | bare: fitting marked 75.1%, others 32.1%, all marked 75.1%, at most one 100.0%
+   things, patches at the encoder's end       mark: fitting marked 83.3%, others 4.7%, all marked 83.3%, at most one 100.0% | raw: fitting marked 89.9%, others 4.6%, all marked 89.9%, at most one 100.0% | bare: fitting marked 73.2%, others 31.6%, all marked 73.2%, at most one 100.0%
+   cells, image tokens                        mark: fitting marked 85.6%, others 4.6%, digits 7.8% of 206, all marked 85.6%, at most one 100.0% | raw: fitting marked 90.7%, others 3.9%, digits 6.3% of 206, all marked 90.7%, at most one 100.0% | bare: fitting marked 66.9%, others 33.1%, digits 23.3% of 206, all marked 66.9%, at most one 100.0%
+   language model: share on fitting cells 77.6%, on the top one 77.6% (over 80% in 70.4% of asks), on other things 7.3%, none 13.5%, effective number of fitting cells 1.0, sum before sharing 0.85, strict path on fitting things 68.7% | wrote: a thing that fits 82.9%, another thing 6.6%, none 5.1%, nothing 5.4%
+
+== made-up scenes, the target and its twins fit (field() scenes, band ignored), by cells that hold a fitting thing
+-- 2 to 3 cells: asks 46, things that fit 2.7, cells 2.6
+   things, patches after the slot layers      mark: fitting marked 66.4%, others 7.6%, all marked 45.7%, at most one 39.1% | raw: fitting marked 77.0%, others 4.9%, all marked 58.7%, at most one 26.1% | bare: fitting marked 57.4%, others 30.4%, all marked 30.4%, at most one 43.5%
+   things, patches at the encoder's end       mark: fitting marked 56.6%, others 3.1%, all marked 32.6%, at most one 52.2% | raw: fitting marked 62.3%, others 2.2%, all marked 34.8%, at most one 45.7% | bare: fitting marked 36.1%, others 32.1%, all marked 13.0%, at most one 73.9%
+   cells, image tokens                        mark: fitting marked 51.7%, others 1.0%, digits 2.0% of 49, all marked 21.7%, at most one 58.7% | raw: fitting marked 50.8%, others 1.0%, digits 2.0% of 49, all marked 23.9%, at most one 60.9% | bare: fitting marked 39.2%, others 28.4%, digits 12.2% of 49, all marked 13.0%, at most one 76.1%
+   language model: share on fitting cells 66.1%, on the top one 60.4% (over 80% in 32.6% of asks), on other things 5.3%, none 26.0%, effective number of fitting cells 1.31, sum before sharing 0.7, strict path on fitting things 47.0% | wrote: a thing that fits 78.3%, another thing 6.5%, none 10.9%, nothing 4.3%
+-- 4 to 7 cells: asks 170, things that fit 6.0, cells 5.6
+   things, patches after the slot layers      mark: fitting marked 56.2%, others 4.3%, all marked 17.1%, at most one 15.9% | raw: fitting marked 56.6%, others 4.1%, all marked 21.2%, at most one 16.5% | bare: fitting marked 41.3%, others 28.6%, all marked 8.8%, at most one 34.7%
+   things, patches at the encoder's end       mark: fitting marked 30.7%, others 1.5%, all marked 4.1%, at most one 45.3% | raw: fitting marked 30.1%, others 1.3%, all marked 2.4%, at most one 43.5% | bare: fitting marked 34.7%, others 27.0%, all marked 5.9%, at most one 38.2%
+   cells, image tokens                        mark: fitting marked 18.3%, others 1.0%, digits 2.8% of 143, all marked 0.0%, at most one 72.9% | raw: fitting marked 15.1%, others 0.4%, digits 1.4% of 143, all marked 0.0%, at most one 79.4% | bare: fitting marked 22.0%, others 25.2%, digits 12.6% of 143, all marked 0.0%, at most one 62.9%
+   language model: share on fitting cells 63.1%, on the top one 46.5% (over 80% in 14.7% of asks), on other things 6.5%, none 27.9%, effective number of fitting cells 2.03, sum before sharing 0.63, strict path on fitting things 35.9% | wrote: a thing that fits 54.1%, another thing 4.1%, none 13.5%, nothing 28.2%
+-- 8 or more cells: asks 384, things that fit 12.7, cells 11.4
+   things, patches after the slot layers      mark: fitting marked 36.2%, others 3.1%, all marked 2.1%, at most one 9.6% | raw: fitting marked 35.5%, others 2.5%, all marked 1.6%, at most one 10.7% | bare: fitting marked 24.2%, others 24.6%, all marked 0.8%, at most one 37.2%
+   things, patches at the encoder's end       mark: fitting marked 15.3%, others 0.7%, all marked 0.0%, at most one 46.1% | raw: fitting marked 14.4%, others 0.6%, all marked 0.0%, at most one 49.7% | bare: fitting marked 21.1%, others 23.3%, all marked 0.3%, at most one 35.9%
+   cells, image tokens                        mark: fitting marked 5.9%, others 0.4%, digits 0.6% of 342, all marked 0.0%, at most one 87.8% | raw: fitting marked 4.8%, others 0.3%, digits 0.3% of 342, all marked 0.0%, at most one 92.2% | bare: fitting marked 9.2%, others 21.9%, digits 10.5% of 342, all marked 0.0%, at most one 69.0%
+   language model: share on fitting cells 62.6%, on the top one 40.0% (over 80% in 14.3% of asks), on other things 5.3%, none 30.2%, effective number of fitting cells 3.03, sum before sharing 0.67, strict path on fitting things 33.8% | wrote: a thing that fits 47.1%, another thing 2.3%, none 21.9%, nothing 28.6%
+
+== the size of the mark, made-up scenes, by cells that hold a fitting thing
+-- 1 cell: mid: mean 0.312, largest 0.312, second None, sum 0.31, others 0.011, fitting above another 90.4% | end: mean 0.447, largest 0.447, second None, sum 0.45, others 0.011, fitting above another 93.1% | tok: mean 0.54, largest 0.54, second None, sum 0.54, others 0.019, fitting above another 95.3% | tokens: the k best cells hold 83.7% of the k fitting cells, the best cell is one in 83.7% | answers on nothing 14: across on one fitting thing and down on a fitting thing 0.0%, one of the two 78.6%
+-- 2 to 3 cells: mid: mean 0.251, largest 0.347, second 0.212, sum 0.68, others 0.022, fitting above another 87.5% | end: mean 0.261, largest 0.382, second 0.21, sum 0.69, others 0.014, fitting above another 87.9% | tok: mean 0.289, largest 0.435, second 0.226, sum 0.73, others -0.005, fitting above another 94.2% | tokens: the k best cells hold 76.1% of the k fitting cells, the best cell is one in 89.1% | answers on nothing 2: across on one fitting thing and down on a fitting thing 0.0%, one of the two 100.0%
+-- 4 to 7 cells: mid: mean 0.214, largest 0.36, second 0.293, sum 1.26, others -0.008, fitting above another 89.4% | end: mean 0.166, largest 0.348, second 0.238, sum 0.96, others -0.008, fitting above another 85.4% | tok: mean 0.147, largest 0.331, second 0.213, sum 0.79, others -0.01, fitting above another 87.1% | tokens: the k best cells hold 71.9% of the k fitting cells, the best cell is one in 91.8% | answers on nothing 48: across on one fitting thing and down on a fitting thing 50.0%, one of the two 100.0%
+-- 8 or more cells: mid: mean 0.145, largest 0.358, second 0.298, sum 1.76, others -0.008, fitting above another 82.7% | end: mean 0.096, largest 0.336, second 0.238, sum 1.15, others -0.007, fitting above another 75.4% | tok: mean 0.068, largest 0.285, second 0.177, sum 0.74, others -0.014, fitting above another 78.9% | tokens: the k best cells hold 63.5% of the k fitting cells, the best cell is one in 94.8% | answers on nothing 110: across on one fitting thing and down on a fitting thing 61.8%, one of the two 96.4%
+FILE e300stages-freeway-look3000.json: run e300stages, args ['e300stages', 'stages'], made 24 21:10:02, rows 300
+
+== Freeway, whole frames, by description
+-- blue small even: asks 300, things that fit 2.0, cells 2.0
+   things, patches after the slot layers      mark: fitting marked 100.0%, others 0.3%, all marked 100.0%, at most one 1.7% | raw: fitting marked 100.0%, others 0.3%, all marked 100.0%, at most one 1.7% | bare: fitting marked 72.8%, others 53.3%, all marked 58.7%, at most one 40.7%
+   things, patches at the encoder's end       mark: fitting marked 99.0%, others 0.1%, all marked 98.3%, at most one 1.7% | raw: fitting marked 98.7%, others 0.0%, all marked 98.0%, at most one 2.0% | bare: fitting marked 95.0%, others 64.8%, all marked 92.3%, at most one 8.0%
+   cells, image tokens                        mark: fitting marked 86.3%, others 0.0%, digits 0.0% of 76, all marked 77.7%, at most one 24.0% | raw: fitting marked 78.5%, others 0.0%, digits 0.0% of 76, all marked 62.7%, at most one 38.7% | bare: fitting marked 38.3%, others 23.6%, digits 2.6% of 76, all marked 15.0%, at most one 85.7%
+   language model: share on fitting cells 70.6%, on the top one 65.8% (over 80% in 31.0% of asks), on other things 2.3%, none 24.5%, effective number of fitting cells 1.19, sum before sharing 0.74, strict path on fitting things 52.7% | wrote: a thing that fits 79.3%, another thing 0.3%, none 4.7%, nothing 15.7%
+-- green small even: asks 300, things that fit 2.0, cells 2.0
+   things, patches after the slot layers      mark: fitting marked 93.6%, others 16.5%, all marked 91.0%, at most one 9.0% | raw: fitting marked 91.8%, others 12.9%, all marked 87.7%, at most one 12.3% | bare: fitting marked 69.2%, others 54.3%, all marked 47.0%, at most one 53.0%
+   things, patches at the encoder's end       mark: fitting marked 83.1%, others 5.8%, all marked 72.0%, at most one 27.7% | raw: fitting marked 74.2%, others 4.7%, all marked 55.7%, at most one 44.0% | bare: fitting marked 90.0%, others 66.2%, all marked 86.0%, at most one 13.7%
+   cells, image tokens                        mark: fitting marked 37.0%, others 1.3%, digits 0.0% of 88, all marked 9.0%, at most one 91.0% | raw: fitting marked 27.6%, others 0.7%, digits 0.0% of 88, all marked 2.7%, at most one 97.3% | bare: fitting marked 38.0%, others 23.5%, digits 2.3% of 88, all marked 16.0%, at most one 84.0%
+   language model: share on fitting cells 53.6%, on the top one 51.2% (over 80% in 17.7% of asks), on other things 8.6%, none 35.5%, effective number of fitting cells 1.2, sum before sharing 0.75, strict path on fitting things 40.9% | wrote: a thing that fits 69.0%, another thing 3.0%, none 20.0%, nothing 8.0%
+-- orange small even: asks 299, things that fit 1.0, cells 1.0
+   things, patches after the slot layers      mark: fitting marked 7.5%, others 12.7%, all marked 5.7%, at most one 99.0% | raw: fitting marked 25.5%, others 9.3%, all marked 23.7%, at most one 99.0% | bare: fitting marked 34.0%, others 42.8%, all marked 34.1%, at most one 100.0%
+   things, patches at the encoder's end       mark: fitting marked 5.6%, others 1.1%, all marked 4.0%, at most one 99.3% | raw: fitting marked 8.2%, others 0.3%, all marked 6.7%, at most one 99.3% | bare: fitting marked 68.6%, others 48.7%, all marked 69.6%, at most one 100.0%
+   cells, image tokens                        mark: fitting marked 3.9%, others 2.1%, digits 9.7% of 708, all marked 3.3%, at most one 100.0% | raw: fitting marked 4.6%, others 0.6%, digits 2.8% of 708, all marked 4.0%, at most one 100.0% | bare: fitting marked 14.1%, others 18.0%, digits 0.3% of 708, all marked 13.0%, at most one 99.7%
+   language model: share on fitting cells 5.4%, on the top one 5.3% (over 80% in 1.3% of asks), on other things 43.1%, none 50.8%, effective number of fitting cells 1.0, sum before sharing 0.68, strict path on fitting things 3.5% | wrote: a thing that fits 4.7%, another thing 42.5%, none 51.5%, nothing 1.3%
+-- red small even: asks 300, things that fit 4.8, cells 4.8
+   things, patches after the slot layers      mark: fitting marked 87.1%, others 5.6%, all marked 40.0%, at most one 0.0% | raw: fitting marked 84.0%, others 5.8%, all marked 32.0%, at most one 0.0% | bare: fitting marked 24.2%, others 53.3%, all marked 0.0%, at most one 63.7%
+   things, patches at the encoder's end       mark: fitting marked 51.1%, others 5.0%, all marked 1.3%, at most one 9.3% | raw: fitting marked 41.5%, others 5.0%, all marked 0.7%, at most one 24.3% | bare: fitting marked 27.6%, others 64.8%, all marked 0.0%, at most one 62.3%
+   cells, image tokens                        mark: fitting marked 28.8%, others 0.0%, digits 0.0% of 76, all marked 0.0%, at most one 54.0% | raw: fitting marked 16.7%, others 0.0%, digits 0.0% of 76, all marked 0.0%, at most one 82.7% | bare: fitting marked 9.3%, others 23.6%, digits 2.6% of 76, all marked 0.0%, at most one 96.3%
+   language model: share on fitting cells 77.7%, on the top one 58.6% (over 80% in 9.0% of asks), on other things 4.3%, none 17.8%, effective number of fitting cells 1.59, sum before sharing 0.54, strict path on fitting things 36.2% | wrote: a thing that fits 92.3%, none 1.3%, nothing 6.3%
+-- small: asks 300, things that fit 14.4, cells 13.4
+   things, patches after the slot layers      mark: fitting marked 25.1%, others None%, all marked 0.0%, at most one 1.3% | raw: fitting marked 29.3%, others None%, all marked 0.0%, at most one 0.3% | bare: fitting marked 46.3%, others None%, all marked 0.0%, at most one 0.3%
+   things, patches at the encoder's end       mark: fitting marked 0.2%, others None%, all marked 0.0%, at most one 100.0% | raw: fitting marked 0.2%, others None%, all marked 0.0%, at most one 100.0% | bare: fitting marked 56.6%, others None%, all marked 0.0%, at most one 0.0%
+   cells, image tokens                        mark: fitting marked 3.8%, others None%, digits None% of 0, all marked 0.0%, at most one 97.0% | raw: fitting marked 0.6%, others None%, digits None% of 0, all marked 0.0%, at most one 100.0% | bare: fitting marked 20.3%, others None%, digits None% of 0, all marked 0.0%, at most one 13.7%
+   language model: share on fitting cells 90.2%, on the top one 48.9% (over 80% in 0.3% of asks), on other things 0.0%, none 9.8%, effective number of fitting cells 2.98, sum before sharing 0.5, strict path on fitting things 34.0% | wrote: a thing that fits 93.3%, nothing 6.7%
+-- yellow small: asks 300, things that fit 6.0, cells 5.8
+   things, patches after the slot layers      mark: fitting marked 63.8%, others 0.0%, all marked 0.3%, at most one 0.0% | raw: fitting marked 52.1%, others 0.4%, all marked 0.3%, at most one 0.0% | bare: fitting marked 61.4%, others 23.8%, all marked 4.0%, at most one 3.3%
+   things, patches at the encoder's end       mark: fitting marked 20.9%, others 0.0%, all marked 0.0%, at most one 61.7% | raw: fitting marked 12.9%, others 0.0%, all marked 0.0%, at most one 84.3% | bare: fitting marked 69.9%, others 31.9%, all marked 4.7%, at most one 0.3%
+   cells, image tokens                        mark: fitting marked 24.4%, others 0.0%, digits 0.0% of 706, all marked 0.0%, at most one 56.7% | raw: fitting marked 19.6%, others 0.0%, digits 0.0% of 706, all marked 0.0%, at most one 77.3% | bare: fitting marked 27.9%, others 6.1%, digits 0.3% of 706, all marked 0.0%, at most one 46.3%
+   language model: share on fitting cells 85.4%, on the top one 77.4% (over 80% in 60.7% of asks), on other things 3.2%, none 10.0%, effective number of fitting cells 1.32, sum before sharing 0.68, strict path on fitting things 57.0% | wrote: a thing that fits 93.7%, nothing 6.3%
+
+== the size of the mark, Freeway, by description
+-- blue small even: mid: mean 0.485, largest 0.54, second 0.431, sum 0.98, others -0.001, fitting above another 100.0% | end: mean 0.607, largest 0.661, second 0.554, sum 1.21, others -0.023, fitting above another 100.0% | tok: mean 0.38, largest 0.456, second 0.304, sum 0.76, others 0.001, fitting above another 100.0% | tokens: the k best cells hold 97.3% of the k fitting cells, the best cell is one in 99.7% | answers on nothing 47: across on one fitting thing and down on a fitting thing 53.2%, one of the two 100.0%
+-- green small even: mid: mean 0.394, largest 0.459, second 0.333, sum 0.79, others 0.048, fitting above another 93.2% | end: mean 0.369, largest 0.492, second 0.25, sum 0.74, others 0.021, fitting above another 94.1% | tok: mean 0.232, largest 0.295, second 0.171, sum 0.46, others 0.038, fitting above another 92.3% | tokens: the k best cells hold 77.1% of the k fitting cells, the best cell is one in 85.3% | answers on nothing 24: across on one fitting thing and down on a fitting thing 16.7%, one of the two 83.3%
+-- orange small even: mid: mean 0.092, largest 0.094, second 0.359, sum 0.1, others 0.042, fitting above another 76.3% | end: mean 0.078, largest 0.079, second 0.244, sum 0.08, others 0.032, fitting above another 73.4% | tok: mean 0.064, largest 0.065, second 0.218, sum 0.07, others 0.039, fitting above another 68.5% | tokens: the k best cells hold 10.4% of the k fitting cells, the best cell is one in 10.7% | answers on nothing 4: across on one fitting thing and down on a fitting thing 0.0%, one of the two 100.0%
+-- red small even: mid: mean 0.342, largest 0.519, second 0.45, sum 1.65, others 0.001, fitting above another 96.3% | end: mean 0.248, largest 0.405, second 0.322, sum 1.19, others 0.023, fitting above another 95.3% | tok: mean 0.173, largest 0.326, second 0.25, sum 0.83, others -0.001, fitting above another 96.4% | tokens: the k best cells hold 83.8% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 19: across on one fitting thing and down on a fitting thing 47.4%, one of the two 89.5%
+-- small: mid: mean 0.06, largest 0.307, second 0.272, sum 0.86, others None, fitting above another None% | end: mean -0.025, largest 0.178, second 0.105, sum -0.36, others None, fitting above another None% | tok: mean 0.071, largest 0.257, second 0.201, sum 0.95, others None, fitting above another None% | tokens: the k best cells hold 61.2% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 20: across on one fitting thing and down on a fitting thing 10.0%, one of the two 90.0%
+-- yellow small: mid: mean 0.255, largest 0.503, second 0.396, sum 1.53, others 0.021, fitting above another 95.3% | end: mean 0.102, largest 0.279, second 0.196, sum 0.61, others 0.012, fitting above another 78.5% | tok: mean 0.155, largest 0.389, second 0.241, sum 0.89, others 0.018, fitting above another 88.3% | tokens: the k best cells hold 81.0% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 19: across on one fitting thing and down on a fitting thing 47.4%, one of the two 94.7%
+-- Freeway: what is written (of 300 frames): {'small': {'score digit': 250, 'other chicken': 29, 'nothing': 20, 'car 1': 1}, 'yellow small': {'other chicken': 269, 'nothing': 19, 'chicken': 11, 'car 2': 1}, 'red small even': {'score digit': 270, 'nothing': 19, 'none': 4, 'car 0': 4, 'car 7': 2}, 'blue small even': {'car 4': 215, 'nothing': 47, 'car 6': 22, 'none': 14, 'score digit': 1}, 'green small even': {'car 8': 200, 'none': 60, 'nothing': 24, 'car 1': 6, 'car 9': 5}, 'orange small even': {'none': 155, 'score digit': 130, 'car 5': 11, 'nothing': 4}}
+
+== favourite, the twin scenes above: scenes with two or more fits 600; wrote a thing that fits 309, nothing 160, none 112, another thing 19; kinds written {'other': 48, 'twin': 223, 'clutter': 4, 'target': 23, 'digit': 11}
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 52.6% of 2682 pairs
+   the written thing is higher in the picture                          than another fitting thing in 51.7% of 2671 pairs
+   the written thing is further left                                   than another fitting thing in 55.0% of 2672 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 44.9% of 2667 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 51.2% of 2625 pairs
+   the written thing is larger                                         than another fitting thing in 51.2% of 2406 pairs
+   the written thing is hue nearer the word's                          than another fitting thing in 51.6% of 1710 pairs
+   the written thing is more saturated                                 than another fitting thing in 52.8% of 1710 pairs
+   the written thing is brighter                                       than another fitting thing in 58.8% of 2408 pairs
+   it has the larger mark at the image tokens in 94.3% of 2647 pairs, the larger share in the language model in 98.8%
+FILE e300favourite-place-look3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:33:19, rows 400
+
+== favourite, place: things identical but for place: scenes with two or more fits 400; wrote a thing that fits 181, none 127, nothing 67, another thing 25
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 59.3% of 578 pairs
+   the written thing is higher in the picture                          than another fitting thing in 59.3% of 580 pairs
+   the written thing is further left                                   than another fitting thing in 46.4% of 575 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 38.2% of 579 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 51.7% of 557 pairs
+   it has the larger mark at the image tokens in 88.5% of 575 pairs, the larger share in the language model in 97.4%
+   written thing by row of image tokens (top first), % of answers against % of fitting things standing there: ['19/11', '14/13', '13/13', '13/13', '9/13', '14/15', '6/12', '12/11']
+   by column (left first): ['10/10', '13/13', '10/13', '9/13', '14/13', '10/13', '13/14', '20/10']
+FILE e300favourite-kind-look3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:33:54, rows 400
+
+== favourite, kind: digit-like against block, else identical: scenes with two or more fits 400; wrote a thing that fits 230, nothing 92, none 72, another thing 6; kinds written {'digit': 103, 'block': 127}
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 51.6% of 837 pairs
+   the written thing is higher in the picture                          than another fitting thing in 52.4% of 836 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 57.7% of 806 pairs
+   the written thing is further left                                   than another fitting thing in 48.1% of 834 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 41.1% of 833 pairs
+   the written thing is digit-like (against block)                     than another fitting thing in 46.1% of 534 pairs
+   it has the larger mark at the image tokens in 91.8% of 826 pairs, the larger share in the language model in 99.2%
+FILE e300favourite-vary-look3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:34:33, rows 400
+
+== favourite, vary: each thing drawn afresh with the words: scenes with two or more fits 400; wrote a thing that fits 270, nothing 116, none 9, another thing 5
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 52.1% of 1080 pairs
+   the written thing is higher in the picture                          than another fitting thing in 52.5% of 1077 pairs
+   the written thing is further left                                   than another fitting thing in 49.3% of 1077 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 45.1% of 1076 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 54.9% of 1059 pairs
+   the written thing is larger                                         than another fitting thing in 53.0% of 1056 pairs
+   the written thing is hue nearer the word's                          than another fitting thing in 50.2% of 820 pairs
+   the written thing is more saturated                                 than another fitting thing in 61.4% of 822 pairs
+   the written thing is brighter                                       than another fitting thing in 62.4% of 1071 pairs
+   it has the larger mark at the image tokens in 87.6% of 1074 pairs, the larger share in the language model in 98.3%
+FILE e300loose-hue-look3000.json: run e300loose, args ['e300loose', 'loose'], made 25 00:42:59, rows 330
+FILE e300loose-pale-look3000.json: run e300loose, args ['e300loose', 'loose'], made 25 00:44:29, rows 360
+FILE e300loose-sizes-look3000.json: run e300loose, args ['e300loose', 'loose'], made 25 00:46:22, rows 792
+
+== loose: one thing, one part moved in steps; each word of that kind asked alone. mark = score under the word less the mean under the other words of the kind; marked = above 0.258
+-- hue (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step     0: its own word: 93.3 / 93.3 / 0.0 (mark 0.63, n 30) | the next word: 16.7 / 16.7 / 56.7 (mark 0.04, n 30) | white: 0.0 / 0.0 / 83.3
+   step     1: its own word: 93.3 / 80.0 / 0.0 (mark 0.65, n 30) | the next word: 23.3 / 23.3 / 50.0 (mark 0.15, n 30) | white: 0.0 / 0.0 / 70.0
+   step     2: its own word: 86.7 / 80.0 / 0.0 (mark 0.59, n 30) | the next word: 43.3 / 56.7 / 20.0 (mark 0.27, n 30) | white: 3.3 / 3.3 / 63.3
+   step     3: its own word: 93.3 / 80.0 / 0.0 (mark 0.62, n 30) | the next word: 66.7 / 73.3 / 10.0 (mark 0.38, n 30) | white: 0.0 / 0.0 / 66.7
+   step     4: its own word: 86.7 / 86.7 / 0.0 (mark 0.53, n 30) | the next word: 63.3 / 70.0 / 16.7 (mark 0.41, n 30) | white: 6.7 / 3.3 / 66.7
+   step     5: its own word: 86.7 / 86.7 / 3.3 (mark 0.56, n 30) | the next word: 76.7 / 76.7 / 3.3 (mark 0.51, n 30) | white: 0.0 / 0.0 / 73.3
+   step     6: its own word: 70.0 / 83.3 / 3.3 (mark 0.5, n 30) | the next word: 83.3 / 76.7 / 3.3 (mark 0.51, n 30) | white: 0.0 / 0.0 / 70.0
+   step     7: its own word: 63.3 / 56.7 / 23.3 (mark 0.32, n 30) | the next word: 90.0 / 80.0 / 0.0 (mark 0.62, n 30) | white: 0.0 / 0.0 / 66.7
+   step     8: its own word: 53.3 / 43.3 / 20.0 (mark 0.31, n 30) | the next word: 93.3 / 86.7 / 0.0 (mark 0.66, n 30) | white: 0.0 / 0.0 / 73.3
+   step     9: its own word: 33.3 / 40.0 / 40.0 (mark 0.17, n 30) | the next word: 93.3 / 90.0 / 0.0 (mark 0.67, n 30) | white: 0.0 / 0.0 / 73.3
+   step    10: its own word: 30.0 / 26.7 / 40.0 (mark 0.11, n 30) | the next word: 93.3 / 96.7 / 0.0 (mark 0.68, n 30) | white: 0.0 / 0.0 / 76.7
+-- pale (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step  0.05: its own word: 8.3 / 12.5 / 58.3 (mark -0.01, n 24) | the next word: 12.5 / 12.5 / 33.3 (mark -0.04, n 24) | white: 70.8 / 66.7 / 8.3
+   step  0.15: its own word: 45.8 / 50.0 / 33.3 (mark 0.25, n 24) | the next word: 29.2 / 25.0 / 58.3 (mark 0.07, n 24) | white: 37.5 / 41.7 / 41.7
+   step  0.25: its own word: 58.3 / 62.5 / 8.3 (mark 0.34, n 24) | the next word: 33.3 / 33.3 / 33.3 (mark 0.11, n 24) | white: 16.7 / 8.3 / 75.0
+   step  0.35: its own word: 66.7 / 62.5 / 0.0 (mark 0.39, n 24) | the next word: 25.0 / 20.8 / 45.8 (mark 0.08, n 24) | white: 16.7 / 12.5 / 66.7
+   step  0.45: its own word: 87.5 / 79.2 / 4.2 (mark 0.61, n 24) | the next word: 37.5 / 50.0 / 16.7 (mark 0.2, n 24) | white: 0.0 / 0.0 / 87.5
+   step   0.6: its own word: 95.8 / 87.5 / 0.0 (mark 0.6, n 24) | the next word: 29.2 / 33.3 / 29.2 (mark 0.16, n 24) | white: 0.0 / 0.0 / 58.3
+   step   0.8: its own word: 100.0 / 87.5 / 0.0 (mark 0.66, n 24) | the next word: 16.7 / 25.0 / 25.0 (mark 0.04, n 24) | white: 0.0 / 0.0 / 83.3
+   step   1.0: its own word: 87.5 / 83.3 / 0.0 (mark 0.7, n 24) | the next word: 25.0 / 20.8 / 54.2 (mark 0.07, n 24) | white: 0.0 / 0.0 / 70.8
+-- dark (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step  0.15: its own word: 25.0 / 50.0 / 0.0 (mark 0.2, n 24) | the next word: 41.7 / 45.8 / 33.3 (mark 0.16, n 24) | white: 0.0 / 0.0 / 91.7
+   step  0.25: its own word: 66.7 / 70.8 / 4.2 (mark 0.44, n 24) | the next word: 25.0 / 29.2 / 29.2 (mark 0.12, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.4: its own word: 58.3 / 54.2 / 0.0 (mark 0.33, n 24) | the next word: 29.2 / 33.3 / 29.2 (mark 0.15, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.5: its own word: 83.3 / 79.2 / 0.0 (mark 0.55, n 24) | the next word: 33.3 / 33.3 / 41.7 (mark 0.12, n 24) | white: 0.0 / 0.0 / 75.0
+   step   0.6: its own word: 83.3 / 75.0 / 0.0 (mark 0.63, n 24) | the next word: 33.3 / 29.2 / 50.0 (mark 0.12, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.8: its own word: 87.5 / 83.3 / 0.0 (mark 0.55, n 24) | the next word: 33.3 / 33.3 / 45.8 (mark 0.16, n 24) | white: 0.0 / 0.0 / 87.5
+   step   1.0: its own word: 95.8 / 91.7 / 0.0 (mark 0.65, n 24) | the next word: 12.5 / 12.5 / 70.8 (mark 0.04, n 24) | white: 4.2 / 4.2 / 75.0
+-- size: rows = step, columns = word asked. Each cell: marked % / written on the thing % (size: side in pixels; form: height over width)
+                       tiny         small        medium         large
+            2   100.0/95.8      0.0/0.0       0.0/0.0       0.0/0.0  
+            3   100.0/83.3      0.0/0.0       0.0/0.0       0.0/0.0  
+            4    91.7/95.8      4.2/12.5      4.2/0.0       0.0/0.0  
+            5    70.8/79.2     33.3/29.2      0.0/0.0       0.0/0.0  
+            6    37.5/50.0     58.3/41.7      0.0/0.0       0.0/0.0  
+            8     4.2/8.3      75.0/37.5      8.3/8.3       0.0/0.0  
+           10     0.0/4.2      41.7/33.3     37.5/29.2      4.2/0.0  
+           12     0.0/0.0      12.5/4.2      70.8/50.0      0.0/0.0  
+           16     0.0/0.0       0.0/0.0      95.8/66.7     29.2/45.8 
+           20     0.0/0.0       0.0/0.0      58.3/54.2     83.3/87.5 
+           24     0.0/0.0       0.0/0.0      16.7/16.7    100.0/91.7 
+           32     0.0/0.0       0.0/0.0       0.0/0.0     100.0/83.3 
+           40     0.0/0.0       0.0/0.0       0.0/0.0     100.0/95.8 
+-- form: rows = step, columns = word asked. Each cell: marked % / written on the thing % (size: side in pixels; form: height over width)
+                       tall          wide          even
+         0.25     0.0/0.0      87.5/70.8      0.0/4.2  
+          0.4     0.0/0.0      79.2/50.0      0.0/8.3  
+          0.5     0.0/0.0      79.2/75.0      4.2/16.7 
+          0.6     0.0/8.3      58.3/41.7     12.5/29.2 
+         0.67     4.2/4.2      50.0/37.5      4.2/25.0 
+          0.8     4.2/8.3      45.8/45.8      8.3/37.5 
+          1.0     8.3/16.7     12.5/33.3      8.3/41.7 
+         1.25    12.5/16.7      0.0/25.0     25.0/58.3 
+          1.5    45.8/50.0      0.0/0.0       0.0/41.7 
+          1.7    37.5/37.5      0.0/4.2      12.5/33.3 
+          2.0    45.8/45.8      0.0/4.2       4.2/29.2 
+          2.5    54.2/41.7      0.0/0.0       4.2/12.5 
+          4.0    83.3/75.0      0.0/0.0       0.0/0.0  
+-- shape: rows = step, columns = word asked. Each cell: marked % / written on the thing %
+                      block          disc          ring         cross      triangle        sprite
+        block    33.3/37.5      8.3/16.7      0.0/0.0      16.7/20.8      0.0/0.0       0.0/4.2  
+         disc     0.0/0.0     100.0/100.0     0.0/12.5      0.0/12.5      0.0/8.3       0.0/0.0  
+         ring     0.0/0.0       0.0/12.5     95.8/95.8      0.0/0.0       0.0/0.0       8.3/8.3  
+        cross     0.0/8.3       0.0/4.2       0.0/4.2      91.7/87.5      0.0/16.7      8.3/66.7 
+     triangle     0.0/0.0       4.2/25.0      0.0/0.0       8.3/29.2     95.8/87.5      0.0/4.2  
+       sprite     0.0/4.2       8.3/20.8     33.3/29.2     16.7/20.8      0.0/0.0      79.2/87.5 
+        digit     8.3/20.8      0.0/0.0      37.5/37.5     20.8/29.2      0.0/0.0      50.0/54.2 
+FILE e300loose-games-look3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:01:06, rows 146
+FILE e300loose-games-look3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:01:06, rows 146
+
+== every single word asked of the games' things (whole frames). Each cell: marked at its image token % / written on it %. mark as in `loose`; marked = above 0.258
+                                            red    orange    yellow     green      cyan      blue    purple      pink     white      grey
+   freeway car 0 (red)             60     3/10      0/0       2/0       8/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 1 (yellow)          60     0/0       0/0       2/30     87/8       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 2 (yellow)          60     0/0       0/0       2/2       0/0       0/0       0/0       0/0       0/0       0/0      13/5  
+   freeway car 3 (red)             60    30/22      0/0       0/0       0/0       0/0       7/0       5/0      18/33      0/0       0/0  
+   freeway car 4 (blue)            59     0/0       0/0       0/0       0/0       0/0      95/58     73/48      0/0       0/0       0/0  
+   freeway car 5 (orange)          59     0/0      32/36      0/0       0/0       0/0       7/0       3/0       0/0       0/0       0/3  
+   freeway car 6 (blue)            60     0/0       0/0       0/0       0/0       0/0      95/12     83/27      0/0       0/0       0/0  
+   freeway car 7 (red)             60     0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 8 (yellow)          60     0/0       0/0       0/0      93/78      0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 9 (yellow)          60     0/0       0/0       2/3      18/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway chicken (yellow)        60     0/0       0/0      20/17      8/0       0/0       2/0       2/0       0/0       0/0       0/0  
+   freeway other chicken (yellow)  60     0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway score digit (red)      145     0/0       0/14      0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong ball (white)               73     0/0       0/0       0/0       0/0       0/0       7/4       0/0       0/0      30/26      0/0  
+   pong green digit (green)        86     0/0       0/0       0/0     100/93      0/93      0/0       0/0      52/87      0/0       0/45 
+   pong orange digit (orange)      86    81/78    100/80      0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong other paddle (orange)      86     0/0      58/4       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong paddle (green)             86     0/0       0/0       0/0      84/0       0/0       0/0       0/0       0/0       0/1       0/0  
+                                          block      disc      ring     cross  triangle    sprite      tiny     small    medium     large      tall      wide      even
+   freeway car 0 (red)             60     0/0       0/2       2/7       0/2       0/2       0/0       2/2       0/0       0/0       0/0       0/5       0/0       0/0  
+   freeway car 1 (yellow)          60     0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/3       0/0       0/7       0/0       0/2  
+   freeway car 2 (yellow)          60     0/0       0/0       0/0       0/0       2/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 3 (red)             60     0/0       0/3       0/0       0/2       0/2       0/0       0/0       0/0       0/0       0/0       2/5       0/0       0/0  
+   freeway car 4 (blue)            59     0/0       0/0       2/3       2/0       0/0       0/2       0/2       0/0       0/0       0/0       2/8       0/0       0/0  
+   freeway car 5 (orange)          59     0/0       0/0       0/0       0/0       0/0       0/0       2/2       0/0       0/0       0/0       0/2       0/0       0/0  
+   freeway car 6 (blue)            60     0/0       0/0       0/0       0/7       0/0       0/2       0/2       0/0       0/2       0/0       0/12      0/0       0/5  
+   freeway car 7 (red)             60     0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 8 (yellow)          60     2/2       0/0       0/0      32/13      0/0       0/0       0/0       0/0      12/0       0/0       3/15      0/0       0/0  
+   freeway car 9 (yellow)          60     2/0       0/0       0/0       5/0       0/0       0/0       0/0       0/0      12/0       0/0       3/2       0/0       0/2  
+   freeway chicken (yellow)        60     0/0       0/0       0/0       2/8      37/35      0/0       2/0       2/0       2/0       0/0       0/2       3/2       0/7  
+   freeway other chicken (yellow)  60     0/0       0/0       0/0       0/0       2/0       0/0      50/75      0/2       0/0       0/0       0/0       0/0       0/0  
+   freeway score digit (red)      145     3/38      0/2       0/6       0/0       3/11      0/0       1/6       1/37      0/0       0/0       0/0       0/5       0/8  
+   pong ball (white)               73    74/49      0/0       0/0       0/0       0/0       0/0      99/99      0/0       0/0       0/0       0/1       0/0      71/44 
+   pong green digit (green)        86     2/0       0/0      87/65      0/0       0/0      62/43      0/0      12/10     88/71      0/6      12/4       0/0      14/28 
+   pong orange digit (orange)      86     2/0       0/0      28/29      8/12      0/0      46/57      0/0      23/2      54/29      0/0      17/2       0/0       0/15 
+   pong other paddle (orange)      86    19/29      0/0       0/0       0/0       0/0       0/0       0/1      44/36      0/0       0/0      72/38      0/0       0/0  
+   pong paddle (green)             86     9/4       0/0       0/0       5/5       0/0       0/0       1/0      58/8       0/0       0/0      31/21      0/0       0/0  
+-- what is written for each word, all frames of a game: none % | most written things
+   freeway red        none   0.0 | nothing 68, car 3 22, car 0 10
+   freeway orange     none   5.0 | score digit 35, car 5 35, nothing 25
+   freeway yellow     none   3.3 | nothing 45, car 1 30, chicken 17
+   freeway green      none   0.0 | car 8 78, nothing 13, car 1 8
+   freeway cyan       none 100.0 | 
+   freeway blue       none   0.0 | car 4 57, nothing 32, car 6 12
+   freeway purple     none   0.0 | car 4 47, nothing 27, car 6 27
+   freeway pink       none  38.3 | car 3 33, nothing 28
+   freeway white      none 100.0 | 
+   freeway grey       none  88.3 | car 2 5, nothing 3, car 5 3
+   freeway block      none   0.0 | score digit 92, nothing 7, car 8 2
+   freeway disc       none  88.3 | score digit 5, car 3 3, nothing 2
+   freeway ring       none  18.3 | nothing 57, score digit 15, car 0 7
+   freeway cross      none  45.0 | nothing 23, car 8 13, chicken 8
+   freeway triangle   none  23.3 | chicken 35, score digit 27, nothing 12
+   freeway sprite     none   0.0 | nothing 97, car 6 2, car 4 2
+   freeway tiny       none   0.0 | other chicken 75, score digit 13, nothing 5, car 5 2
+   freeway small      none   0.0 | score digit 88, nothing 10, other chicken 2
+   freeway medium     none   0.0 | nothing 95, car 1 3, car 6 2
+   freeway large      none 100.0 | 
+   freeway tall       none   1.7 | nothing 42, car 8 15, car 6 12, car 4 8
+   freeway wide       none  23.3 | nothing 63, score digit 12, chicken 2
+   freeway even       none   0.0 | nothing 65, score digit 20, chicken 7, car 6 5
+   pong    red        none  22.1 | orange digit 78
+   pong    orange     none   0.0 | orange digit 80, nothing 16, other paddle 3
+   pong    yellow     none 100.0 | 
+   pong    green      none   0.0 | green digit 93, nothing 7
+   pong    cyan       none   7.0 | green digit 93
+   pong    blue       none  96.5 | ball 3
+   pong    purple     none 100.0 | 
+   pong    pink       none  12.8 | green digit 87
+   pong    white      none  32.6 | nothing 44, ball 22, paddle 1
+   pong    grey       none  54.7 | green digit 45
+   pong    block      none   0.0 | ball 42, other paddle 29, nothing 26, paddle 3
+   pong    disc       none 100.0 | 
+   pong    ring       none   5.8 | green digit 65, orange digit 29
+   pong    cross      none  83.7 | orange digit 12, paddle 5
+   pong    triangle   none 100.0 | 
+   pong    sprite     none   0.0 | orange digit 57, green digit 43
+   pong    tiny       none   0.0 | ball 84, nothing 15, other paddle 1
+   pong    small      none   0.0 | nothing 43, other paddle 36, green digit 10, paddle 8
+   pong    medium     none   0.0 | green digit 71, orange digit 29
+   pong    large      none  94.2 | green digit 6
+   pong    tall       none   0.0 | other paddle 38, nothing 34, paddle 21, green digit 3
+   pong    wide       none   0.0 | nothing 100
+   pong    even       none   0.0 | ball 37, green digit 28, nothing 20, orange digit 15
+FILE e300list-list-save3000.json: run e300list, args ['e300list', 'list'], made 25 01:02:10, rows 1100
+
+######## save3000, list
+FILE e300list-list-save3000.json: run e300list, args ['e300list', 'list'], made 25 01:02:10, rows 1100
+
+== list: the free answer (scenes)
+   1 fit                               300: on a fit 93.0%, on nothing 3.3%, on another thing 3.0%, none 0.7%
+   2 fit                               200: on a fit 85.5%, on nothing 11.5%, none 2.5%, on another thing 0.5%
+   2 fit, two in one image token       200: on a fit 76.5%, on nothing 20.0%, none 3.0%, on another thing 0.5%
+   3 fit                               200: on a fit 70.5%, on nothing 20.5%, none 8.5%, on another thing 0.5%
+   3 fit, two in one image token       200: on a fit 73.5%, on nothing 21.5%, none 3.5%, on another thing 1.5%
+== list: the first digit of a fitting thing is put on the page, the model writes the other five. Where the answer lands (% of forced answers)
+   no favourite (the free answer is on no fit), its column to itself         255: on it 48.2, within 2 pixels 34.9, on the favourite 0.0, on another fit 0.0, on another thing 0.8, on nothing 51.0
+   no favourite (the free answer is on no fit), shares an image token with another fit  201: on it 12.9, within 2 pixels 3.0, on the favourite 0.0, on another fit 12.9, on another thing 2.0, on nothing 72.1
+   no favourite (the free answer is on no fit), shares its column with another fit   32: on it 18.8, within 2 pixels 12.5, on the favourite 0.0, on another fit 12.5, on another thing 0.0, on nothing 68.8
+   not the favourite, its column to itself                                   480: on it 33.1, within 2 pixels 20.8, on the favourite 1.5, on another fit 0.2, on another thing 1.9, on nothing 63.3
+   not the favourite, shares an image token with another fit                 329: on it 3.6, within 2 pixels 2.1, on the favourite 85.1, on another fit 3.0, on another thing 0.0, on nothing 8.2
+   not the favourite, shares its column with another fit                      91: on it 4.4, within 2 pixels 2.2, on the favourite 69.2, on another fit 5.5, on another thing 0.0, on nothing 20.9
+   one fit                                                                   300: on it 96.3, within 2 pixels 92.3, on the favourite 0.0, on another fit 0.0, on another thing 0.0, on nothing 3.7
+   the favourite, its column to itself                                       280: on it 98.9, within 2 pixels 83.2, on the favourite 0.0, on another fit 0.0, on another thing 0.0, on nothing 1.1
+   the favourite, shares an image token with another fit                     273: on it 98.9, within 2 pixels 28.9, on the favourite 0.0, on another fit 0.7, on another thing 0.0, on nothing 0.4
+   the favourite, shares its column with another fit                          59: on it 94.9, within 2 pixels 55.9, on the favourite 0.0, on another fit 1.7, on another thing 0.0, on nothing 3.4
+FILE e300stages-twins-save3000.json: run e300stages, args ['e300stages', 'stages'], made 24 21:32:07, rows 900
+
+######## save3000
+thresholds on single-fit scenes (stage, way: cut, fitting thing above an N thing %, numbers): {'tok mark': (0.299, 96.1, (257, 1272)), 'tok raw': (0.299, 98.2, (257, 1272)), 'tok bare': (0.088, 71.9, (257, 1272)), 'mid mark': (0.171, 90.8, (257, 1424)), 'mid raw': (0.195, 96.9, (257, 1424)), 'mid bare': (0.089, 77.3, (257, 1424)), 'end mark': (0.214, 94.2, (257, 1424)), 'end raw': (0.231, 97.4, (257, 1424)), 'end bare': (0.085, 77.1, (257, 1424))}
+
+== made-up scenes, one thing fits
+-- 1 cell: asks 257, things that fit 1.0, cells 1.0
+   things, patches after the slot layers      mark: fitting marked 83.3%, others 7.5%, all marked 83.3%, at most one 100.0% | raw: fitting marked 94.2%, others 8.1%, all marked 94.2%, at most one 100.0% | bare: fitting marked 72.4%, others 31.7%, all marked 72.4%, at most one 100.0%
+   things, patches at the encoder's end       mark: fitting marked 81.7%, others 4.6%, all marked 81.7%, at most one 100.0% | raw: fitting marked 90.3%, others 5.1%, all marked 90.3%, at most one 100.0% | bare: fitting marked 73.5%, others 32.4%, all marked 73.5%, at most one 100.0%
+   cells, image tokens                        mark: fitting marked 81.3%, others 3.4%, digits 4.9% of 206, all marked 81.3%, at most one 100.0% | raw: fitting marked 86.4%, others 3.5%, digits 5.3% of 206, all marked 86.4%, at most one 100.0% | bare: fitting marked 68.1%, others 32.7%, digits 21.8% of 206, all marked 68.1%, at most one 100.0%
+   language model: share on fitting cells 77.2%, on the top one 77.2% (over 80% in 70.0% of asks), on other things 8.0%, none 12.6%, effective number of fitting cells 1.0, sum before sharing 0.86, strict path on fitting things 68.6% | wrote: a thing that fits 79.8%, another thing 9.3%, none 5.4%, nothing 5.4%
+
+== made-up scenes, the target and its twins fit (field() scenes, band ignored), by cells that hold a fitting thing
+-- 2 to 3 cells: asks 46, things that fit 2.7, cells 2.6
+   things, patches after the slot layers      mark: fitting marked 71.3%, others 6.7%, all marked 50.0%, at most one 34.8% | raw: fitting marked 79.5%, others 4.0%, all marked 60.9%, at most one 23.9% | bare: fitting marked 57.4%, others 29.0%, all marked 30.4%, at most one 45.7%
+   things, patches at the encoder's end       mark: fitting marked 55.7%, others 2.7%, all marked 30.4%, at most one 54.3% | raw: fitting marked 59.0%, others 2.2%, all marked 37.0%, at most one 45.7% | bare: fitting marked 41.8%, others 33.9%, all marked 19.6%, at most one 69.6%
+   cells, image tokens                        mark: fitting marked 47.5%, others 0.5%, digits 2.0% of 49, all marked 19.6%, at most one 65.2% | raw: fitting marked 50.8%, others 0.0%, digits 0.0% of 49, all marked 21.7%, at most one 65.2% | bare: fitting marked 35.0%, others 29.9%, digits 10.2% of 49, all marked 13.0%, at most one 78.3%
+   language model: share on fitting cells 69.8%, on the top one 60.1% (over 80% in 32.6% of asks), on other things 4.6%, none 22.0%, effective number of fitting cells 1.42, sum before sharing 0.74, strict path on fitting things 51.6% | wrote: a thing that fits 67.4%, another thing 6.5%, none 6.5%, nothing 19.6%
+-- 4 to 7 cells: asks 170, things that fit 6.0, cells 5.6
+   things, patches after the slot layers      mark: fitting marked 58.5%, others 5.4%, all marked 17.6%, at most one 17.1% | raw: fitting marked 60.1%, others 4.4%, all marked 22.4%, at most one 13.5% | bare: fitting marked 41.7%, others 28.5%, all marked 8.8%, at most one 33.5%
+   things, patches at the encoder's end       mark: fitting marked 35.9%, others 1.8%, all marked 2.9%, at most one 32.9% | raw: fitting marked 34.7%, others 1.8%, all marked 3.5%, at most one 34.7% | bare: fitting marked 37.3%, others 28.6%, all marked 6.5%, at most one 35.3%
+   cells, image tokens                        mark: fitting marked 14.3%, others 0.4%, digits 0.7% of 143, all marked 0.0%, at most one 80.0% | raw: fitting marked 13.3%, others 0.4%, digits 0.7% of 143, all marked 0.0%, at most one 82.4% | bare: fitting marked 21.5%, others 25.2%, digits 11.9% of 143, all marked 0.0%, at most one 64.7%
+   language model: share on fitting cells 69.8%, on the top one 50.4% (over 80% in 18.8% of asks), on other things 5.2%, none 22.9%, effective number of fitting cells 2.03, sum before sharing 0.65, strict path on fitting things 41.6% | wrote: a thing that fits 65.3%, another thing 2.4%, none 10.6%, nothing 21.8%
+-- 8 or more cells: asks 384, things that fit 12.7, cells 11.4
+   things, patches after the slot layers      mark: fitting marked 41.4%, others 2.6%, all marked 3.6%, at most one 8.3% | raw: fitting marked 39.4%, others 2.3%, all marked 2.3%, at most one 8.1% | bare: fitting marked 24.7%, others 24.1%, all marked 0.8%, at most one 35.2%
+   things, patches at the encoder's end       mark: fitting marked 18.8%, others 0.9%, all marked 0.0%, at most one 27.6% | raw: fitting marked 18.7%, others 0.9%, all marked 0.0%, at most one 27.9% | bare: fitting marked 22.6%, others 24.9%, all marked 0.3%, at most one 32.6%
+   cells, image tokens                        mark: fitting marked 4.5%, others 0.2%, digits 0.3% of 342, all marked 0.0%, at most one 93.0% | raw: fitting marked 4.2%, others 0.2%, digits 0.3% of 342, all marked 0.0%, at most one 94.3% | bare: fitting marked 9.0%, others 21.7%, digits 10.2% of 342, all marked 0.0%, at most one 69.5%
+   language model: share on fitting cells 66.9%, on the top one 40.9% (over 80% in 12.8% of asks), on other things 5.3%, none 26.2%, effective number of fitting cells 3.15, sum before sharing 0.68, strict path on fitting things 36.5% | wrote: a thing that fits 58.3%, another thing 2.3%, none 18.2%, nothing 21.1%
+
+== the size of the mark, made-up scenes, by cells that hold a fitting thing
+-- 1 cell: mid: mean 0.309, largest 0.309, second None, sum 0.31, others 0.011, fitting above another 90.8% | end: mean 0.45, largest 0.45, second None, sum 0.45, others 0.013, fitting above another 94.3% | tok: mean 0.601, largest 0.601, second None, sum 0.6, others 0.015, fitting above another 96.4% | tokens: the k best cells hold 82.5% of the k fitting cells, the best cell is one in 82.5% | answers on nothing 14: across on one fitting thing and down on a fitting thing 0.0%, one of the two 64.3%
+-- 2 to 3 cells: mid: mean 0.261, largest 0.348, second 0.228, sum 0.7, others 0.017, fitting above another 90.3% | end: mean 0.256, largest 0.365, second 0.21, sum 0.68, others 0.008, fitting above another 91.8% | tok: mean 0.299, largest 0.451, second 0.235, sum 0.76, others -0.009, fitting above another 94.7% | tokens: the k best cells hold 80.4% of the k fitting cells, the best cell is one in 97.8% | answers on nothing 9: across on one fitting thing and down on a fitting thing 55.6%, one of the two 100.0%
+-- 4 to 7 cells: mid: mean 0.219, largest 0.363, second 0.291, sum 1.29, others -0.006, fitting above another 90.1% | end: mean 0.18, largest 0.371, second 0.259, sum 1.06, others -0.012, fitting above another 89.7% | tok: mean 0.145, largest 0.352, second 0.218, sum 0.78, others -0.008, fitting above another 83.9% | tokens: the k best cells hold 68.6% of the k fitting cells, the best cell is one in 93.5% | answers on nothing 37: across on one fitting thing and down on a fitting thing 48.6%, one of the two 97.3%
+-- 8 or more cells: mid: mean 0.155, largest 0.361, second 0.302, sum 1.9, others -0.008, fitting above another 84.6% | end: mean 0.108, largest 0.37, second 0.267, sum 1.3, others -0.013, fitting above another 81.7% | tok: mean 0.063, largest 0.301, second 0.181, sum 0.69, others -0.01, fitting above another 73.1% | tokens: the k best cells hold 55.6% of the k fitting cells, the best cell is one in 95.3% | answers on nothing 81: across on one fitting thing and down on a fitting thing 75.3%, one of the two 98.8%
+FILE e300stages-freeway-save3000.json: run e300stages, args ['e300stages', 'stages'], made 24 21:33:39, rows 300
+
+== Freeway, whole frames, by description
+-- blue small even: asks 300, things that fit 2.0, cells 2.0
+   things, patches after the slot layers      mark: fitting marked 100.0%, others 0.9%, all marked 100.0%, at most one 1.7% | raw: fitting marked 100.0%, others 1.0%, all marked 100.0%, at most one 1.7% | bare: fitting marked 55.1%, others 48.0%, all marked 34.0%, at most one 65.3%
+   things, patches at the encoder's end       mark: fitting marked 99.7%, others 0.3%, all marked 99.3%, at most one 1.7% | raw: fitting marked 99.3%, others 0.2%, all marked 99.0%, at most one 1.7% | bare: fitting marked 94.1%, others 63.6%, all marked 90.3%, at most one 10.0%
+   cells, image tokens                        mark: fitting marked 75.7%, others 0.0%, digits 0.0% of 76, all marked 56.3%, at most one 45.3% | raw: fitting marked 74.0%, others 0.0%, digits 0.0% of 76, all marked 52.3%, at most one 49.3% | bare: fitting marked 40.3%, others 23.3%, digits 2.6% of 76, all marked 15.0%, at most one 85.7%
+   language model: share on fitting cells 68.5%, on the top one 60.2% (over 80% in 24.0% of asks), on other things 3.1%, none 26.2%, effective number of fitting cells 1.3, sum before sharing 0.75, strict path on fitting things 50.5% | wrote: a thing that fits 75.7%, another thing 0.3%, none 5.3%, nothing 18.7%
+-- green small even: asks 300, things that fit 2.0, cells 2.0
+   things, patches after the slot layers      mark: fitting marked 94.3%, others 14.6%, all marked 93.0%, at most one 7.0% | raw: fitting marked 93.6%, others 10.9%, all marked 91.7%, at most one 8.3% | bare: fitting marked 63.5%, others 45.8%, all marked 37.0%, at most one 63.0%
+   things, patches at the encoder's end       mark: fitting marked 92.3%, others 5.8%, all marked 89.7%, at most one 10.0% | raw: fitting marked 90.1%, others 4.1%, all marked 85.7%, at most one 14.0% | bare: fitting marked 88.3%, others 65.2%, all marked 82.7%, at most one 17.0%
+   cells, image tokens                        mark: fitting marked 44.5%, others 0.5%, digits 0.0% of 88, all marked 13.7%, at most one 86.3% | raw: fitting marked 42.6%, others 0.4%, digits 0.0% of 88, all marked 11.7%, at most one 88.3% | bare: fitting marked 36.6%, others 24.4%, digits 2.3% of 88, all marked 16.3%, at most one 83.7%
+   language model: share on fitting cells 69.9%, on the top one 65.6% (over 80% in 42.3% of asks), on other things 8.5%, none 20.0%, effective number of fitting cells 1.2, sum before sharing 0.8, strict path on fitting things 56.4% | wrote: a thing that fits 85.3%, another thing 5.3%, none 4.3%, nothing 5.0%
+-- orange small even: asks 299, things that fit 1.0, cells 1.0
+   things, patches after the slot layers      mark: fitting marked 4.6%, others 17.4%, all marked 2.3%, at most one 99.0% | raw: fitting marked 8.2%, others 15.9%, all marked 6.0%, at most one 99.0% | bare: fitting marked 35.6%, others 39.6%, all marked 35.8%, at most one 100.0%
+   things, patches at the encoder's end       mark: fitting marked 3.6%, others 14.6%, all marked 1.3%, at most one 99.0% | raw: fitting marked 3.6%, others 12.3%, all marked 1.3%, at most one 99.0% | bare: fitting marked 76.1%, others 49.6%, all marked 77.3%, at most one 100.0%
+   cells, image tokens                        mark: fitting marked 2.0%, others 0.6%, digits 2.7% of 708, all marked 1.0%, at most one 100.0% | raw: fitting marked 1.3%, others 0.1%, digits 0.3% of 708, all marked 0.7%, at most one 100.0% | bare: fitting marked 12.8%, others 18.1%, digits 0.3% of 708, all marked 11.7%, at most one 99.7%
+   language model: share on fitting cells 1.7%, on the top one 1.6% (over 80% in 0.0% of asks), on other things 54.1%, none 43.9%, effective number of fitting cells 1.0, sum before sharing 0.72, strict path on fitting things 1.1% | wrote: a thing that fits 1.0%, another thing 59.5%, none 39.5%
+-- red small even: asks 300, things that fit 4.8, cells 4.8
+   things, patches after the slot layers      mark: fitting marked 90.8%, others 6.2%, all marked 55.7%, at most one 0.0% | raw: fitting marked 89.2%, others 6.4%, all marked 49.7%, at most one 0.0% | bare: fitting marked 25.4%, others 48.0%, all marked 0.0%, at most one 61.0%
+   things, patches at the encoder's end       mark: fitting marked 52.1%, others 5.2%, all marked 1.7%, at most one 6.7% | raw: fitting marked 44.1%, others 4.9%, all marked 0.7%, at most one 20.7% | bare: fitting marked 32.9%, others 63.6%, all marked 0.7%, at most one 48.0%
+   cells, image tokens                        mark: fitting marked 9.8%, others 0.0%, digits 0.0% of 76, all marked 0.0%, at most one 95.3% | raw: fitting marked 4.0%, others 0.0%, digits 0.0% of 76, all marked 0.0%, at most one 100.0% | bare: fitting marked 9.5%, others 23.3%, digits 2.6% of 76, all marked 0.0%, at most one 96.3%
+   language model: share on fitting cells 74.5%, on the top one 54.5% (over 80% in 3.7% of asks), on other things 5.3%, none 19.5%, effective number of fitting cells 1.74, sum before sharing 0.59, strict path on fitting things 37.0% | wrote: a thing that fits 85.7%, another thing 7.0%, none 1.7%, nothing 5.7%
+-- small: asks 300, things that fit 14.4, cells 13.4
+   things, patches after the slot layers      mark: fitting marked 26.8%, others None%, all marked 0.0%, at most one 0.0% | raw: fitting marked 32.0%, others None%, all marked 0.0%, at most one 0.0% | bare: fitting marked 41.4%, others None%, all marked 0.0%, at most one 0.0%
+   things, patches at the encoder's end       mark: fitting marked 9.3%, others None%, all marked 0.0%, at most one 66.0% | raw: fitting marked 10.4%, others None%, all marked 0.0%, at most one 52.7% | bare: fitting marked 57.6%, others None%, all marked 0.0%, at most one 0.0%
+   cells, image tokens                        mark: fitting marked 0.2%, others None%, digits None% of 0, all marked 0.0%, at most one 100.0% | raw: fitting marked 0.2%, others None%, digits None% of 0, all marked 0.0%, at most one 100.0% | bare: fitting marked 20.6%, others None%, digits None% of 0, all marked 0.0%, at most one 16.3%
+   language model: share on fitting cells 91.3%, on the top one 45.1% (over 80% in 0.0% of asks), on other things 0.0%, none 8.7%, effective number of fitting cells 3.28, sum before sharing 0.44, strict path on fitting things 29.3% | wrote: a thing that fits 94.7%, nothing 5.3%
+-- yellow small: asks 300, things that fit 6.0, cells 5.8
+   things, patches after the slot layers      mark: fitting marked 77.6%, others 0.0%, all marked 11.3%, at most one 0.0% | raw: fitting marked 71.4%, others 0.5%, all marked 4.3%, at most one 0.0% | bare: fitting marked 54.4%, others 24.9%, all marked 2.3%, at most one 5.0%
+   things, patches at the encoder's end       mark: fitting marked 33.3%, others 0.0%, all marked 0.0%, at most one 12.7% | raw: fitting marked 31.1%, others 0.0%, all marked 0.0%, at most one 18.3% | bare: fitting marked 67.2%, others 37.2%, all marked 3.3%, at most one 0.7%
+   cells, image tokens                        mark: fitting marked 13.9%, others 0.0%, digits 0.0% of 706, all marked 0.0%, at most one 87.0% | raw: fitting marked 8.6%, others 0.0%, digits 0.0% of 706, all marked 0.0%, at most one 97.0% | bare: fitting marked 27.9%, others 6.0%, digits 0.3% of 706, all marked 0.0%, at most one 47.7%
+   language model: share on fitting cells 75.7%, on the top one 51.2% (over 80% in 10.0% of asks), on other things 5.1%, none 17.3%, effective number of fitting cells 2.21, sum before sharing 0.54, strict path on fitting things 36.5% | wrote: a thing that fits 88.3%, nothing 11.7%
+
+== the size of the mark, Freeway, by description
+-- blue small even: mid: mean 0.503, largest 0.554, second 0.454, sum 1.01, others 0.003, fitting above another 100.0% | end: mean 0.617, largest 0.681, second 0.552, sum 1.23, others -0.006, fitting above another 100.0% | tok: mean 0.394, largest 0.478, second 0.308, sum 0.79, others -0.007, fitting above another 100.0% | tokens: the k best cells hold 97.3% of the k fitting cells, the best cell is one in 99.7% | answers on nothing 56: across on one fitting thing and down on a fitting thing 69.6%, one of the two 100.0%
+-- green small even: mid: mean 0.447, largest 0.511, second 0.387, sum 0.9, others 0.033, fitting above another 94.9% | end: mean 0.497, largest 0.606, second 0.393, sum 1.0, others 0.024, fitting above another 96.7% | tok: mean 0.286, largest 0.378, second 0.196, sum 0.57, others 0.028, fitting above another 94.2% | tokens: the k best cells hold 80.8% of the k fitting cells, the best cell is one in 89.7% | answers on nothing 15: across on one fitting thing and down on a fitting thing 20.0%, one of the two 93.3%
+-- orange small even: mid: mean 0.052, largest 0.053, second 0.26, sum 0.06, others 0.048, fitting above another 60.3% | end: mean 0.06, largest 0.061, second 0.287, sum 0.06, others 0.049, fitting above another 69.5% | tok: mean 0.036, largest 0.038, second 0.217, sum 0.04, others 0.037, fitting above another 69.4% | tokens: the k best cells hold 4.6% of the k fitting cells, the best cell is one in 4.7%
+-- red small even: mid: mean 0.36, largest 0.502, second 0.442, sum 1.73, others -0.003, fitting above another 96.1% | end: mean 0.244, largest 0.395, second 0.314, sum 1.17, others 0.006, fitting above another 95.4% | tok: mean 0.158, largest 0.294, second 0.224, sum 0.75, others 0.007, fitting above another 94.8% | tokens: the k best cells hold 85.2% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 17: across on one fitting thing and down on a fitting thing 64.7%, one of the two 100.0%
+-- small: mid: mean 0.071, largest 0.283, second 0.247, sum 1.03, others None, fitting above another None% | end: mean -0.004, largest 0.286, second 0.196, sum -0.06, others None, fitting above another None% | tok: mean 0.07, largest 0.217, second 0.16, sum 0.94, others None, fitting above another None% | tokens: the k best cells hold 59.7% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 16: across on one fitting thing and down on a fitting thing 25.0%, one of the two 93.8%
+-- yellow small: mid: mean 0.259, largest 0.436, second 0.382, sum 1.55, others 0.004, fitting above another 98.3% | end: mean 0.17, largest 0.37, second 0.279, sum 1.02, others -0.003, fitting above another 93.6% | tok: mean 0.15, largest 0.321, second 0.233, sum 0.86, others 0.015, fitting above another 92.0% | tokens: the k best cells hold 81.4% of the k fitting cells, the best cell is one in 100.0% | answers on nothing 35: across on one fitting thing and down on a fitting thing 62.9%, one of the two 100.0%
+-- Freeway: what is written (of 300 frames): {'small': {'score digit': 283, 'nothing': 16, 'chicken': 1}, 'yellow small': {'other chicken': 158, 'chicken': 86, 'nothing': 35, 'car 1': 14, 'car 9': 6}, 'red small even': {'score digit': 272, 'nothing': 17, 'none': 5, 'car 7': 3, 'car 0': 3}, 'blue small even': {'car 4': 182, 'nothing': 56, 'car 6': 43, 'none': 16, 'score digit': 2}, 'green small even': {'car 8': 225, 'car 1': 30, 'nothing': 15, 'none': 13, 'car 9': 8}, 'orange small even': {'score digit': 181, 'none': 119}}
+
+== favourite, the twin scenes above: scenes with two or more fits 600; wrote a thing that fits 366, nothing 127, none 91, another thing 16; kinds written {'digit': 11, 'twin': 266, 'target': 28, 'other': 59, 'clutter': 2}
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 53.2% of 3219 pairs
+   the written thing is higher in the picture                          than another fitting thing in 52.4% of 3207 pairs
+   the written thing is further left                                   than another fitting thing in 56.3% of 3210 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 45.1% of 3198 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 51.6% of 3160 pairs
+   the written thing is larger                                         than another fitting thing in 53.6% of 2875 pairs
+   the written thing is hue nearer the word's                          than another fitting thing in 50.0% of 2056 pairs
+   the written thing is more saturated                                 than another fitting thing in 59.7% of 2056 pairs
+   the written thing is brighter                                       than another fitting thing in 59.3% of 2905 pairs
+   it has the larger mark at the image tokens in 92.8% of 3176 pairs, the larger share in the language model in 97.8%
+FILE e300favourite-place-save3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:48:43, rows 400
+
+== favourite, place: things identical but for place: scenes with two or more fits 400; wrote a thing that fits 207, none 107, nothing 63, another thing 23
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 51.7% of 691 pairs
+   the written thing is higher in the picture                          than another fitting thing in 51.7% of 690 pairs
+   the written thing is further left                                   than another fitting thing in 52.4% of 687 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 38.8% of 689 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 52.1% of 655 pairs
+   it has the larger mark at the image tokens in 83.0% of 687 pairs, the larger share in the language model in 97.7%
+   written thing by row of image tokens (top first), % of answers against % of fitting things standing there: ['18/11', '14/13', '11/13', '9/13', '10/13', '15/15', '11/12', '13/11']
+   by column (left first): ['14/10', '12/13', '12/13', '14/13', '13/13', '8/13', '13/14', '14/10']
+FILE e300favourite-kind-save3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:49:13, rows 400
+
+== favourite, kind: digit-like against block, else identical: scenes with two or more fits 400; wrote a thing that fits 255, nothing 79, none 61, another thing 5; kinds written {'block': 135, 'digit': 120}
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 53.8% of 932 pairs
+   the written thing is higher in the picture                          than another fitting thing in 53.6% of 928 pairs
+   the written thing is further left                                   than another fitting thing in 49.1% of 928 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 40.8% of 926 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 55.2% of 893 pairs
+   the written thing is digit-like (against block)                     than another fitting thing in 50.2% of 594 pairs
+   it has the larger mark at the image tokens in 90.2% of 919 pairs, the larger share in the language model in 98.6%
+FILE e300favourite-vary-save3000.json: run e300favourite, args ['e300favourite', 'favourite'], made 25 00:49:44, rows 400
+
+== favourite, vary: each thing drawn afresh with the words: scenes with two or more fits 400; wrote a thing that fits 319, nothing 67, none 9, another thing 5
+   the written thing is earlier in reading order (cell, then across)   than another fitting thing in 48.8% of 1308 pairs
+   the written thing is higher in the picture                          than another fitting thing in 48.8% of 1305 pairs
+   the written thing is further left                                   than another fitting thing in 49.3% of 1305 pairs
+   the written thing is nearer the middle of the picture               than another fitting thing in 44.4% of 1305 pairs
+   the written thing is nearer the middle of its image token           than another fitting thing in 55.0% of 1279 pairs
+   the written thing is larger                                         than another fitting thing in 54.0% of 1281 pairs
+   the written thing is hue nearer the word's                          than another fitting thing in 51.6% of 949 pairs
+   the written thing is more saturated                                 than another fitting thing in 61.4% of 950 pairs
+   the written thing is brighter                                       than another fitting thing in 63.7% of 1291 pairs
+   it has the larger mark at the image tokens in 89.6% of 1301 pairs, the larger share in the language model in 98.1%
+FILE e300loose-hue-save3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:08:44, rows 330
+FILE e300loose-pale-save3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:09:56, rows 360
+FILE e300loose-sizes-save3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:11:15, rows 792
+
+== loose: one thing, one part moved in steps; each word of that kind asked alone. mark = score under the word less the mean under the other words of the kind; marked = above 0.299
+-- hue (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step     0: its own word: 90.0 / 90.0 / 0.0 (mark 0.67, n 30) | the next word: 10.0 / 16.7 / 56.7 (mark 0.04, n 30) | white: 0.0 / 3.3 / 76.7
+   step     1: its own word: 83.3 / 83.3 / 0.0 (mark 0.72, n 30) | the next word: 23.3 / 30.0 / 43.3 (mark 0.18, n 30) | white: 0.0 / 0.0 / 70.0
+   step     2: its own word: 83.3 / 83.3 / 0.0 (mark 0.64, n 30) | the next word: 40.0 / 53.3 / 20.0 (mark 0.27, n 30) | white: 3.3 / 3.3 / 66.7
+   step     3: its own word: 90.0 / 83.3 / 0.0 (mark 0.69, n 30) | the next word: 60.0 / 66.7 / 10.0 (mark 0.4, n 30) | white: 0.0 / 0.0 / 66.7
+   step     4: its own word: 76.7 / 80.0 / 0.0 (mark 0.56, n 30) | the next word: 73.3 / 76.7 / 13.3 (mark 0.46, n 30) | white: 6.7 / 3.3 / 66.7
+   step     5: its own word: 83.3 / 90.0 / 0.0 (mark 0.59, n 30) | the next word: 76.7 / 80.0 / 3.3 (mark 0.56, n 30) | white: 0.0 / 0.0 / 73.3
+   step     6: its own word: 73.3 / 80.0 / 6.7 (mark 0.56, n 30) | the next word: 80.0 / 76.7 / 3.3 (mark 0.55, n 30) | white: 0.0 / 0.0 / 70.0
+   step     7: its own word: 50.0 / 56.7 / 20.0 (mark 0.33, n 30) | the next word: 93.3 / 76.7 / 0.0 (mark 0.68, n 30) | white: 0.0 / 0.0 / 66.7
+   step     8: its own word: 46.7 / 43.3 / 20.0 (mark 0.35, n 30) | the next word: 90.0 / 86.7 / 0.0 (mark 0.71, n 30) | white: 0.0 / 0.0 / 73.3
+   step     9: its own word: 23.3 / 36.7 / 40.0 (mark 0.17, n 30) | the next word: 93.3 / 93.3 / 0.0 (mark 0.74, n 30) | white: 0.0 / 0.0 / 70.0
+   step    10: its own word: 23.3 / 26.7 / 50.0 (mark 0.1, n 30) | the next word: 93.3 / 96.7 / 0.0 (mark 0.72, n 30) | white: 0.0 / 0.0 / 73.3
+-- pale (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step  0.05: its own word: 8.3 / 29.2 / 41.7 (mark 0.02, n 24) | the next word: 12.5 / 16.7 / 33.3 (mark -0.04, n 24) | white: 70.8 / 70.8 / 4.2
+   step  0.15: its own word: 50.0 / 62.5 / 20.8 (mark 0.29, n 24) | the next word: 29.2 / 29.2 / 50.0 (mark 0.07, n 24) | white: 37.5 / 45.8 / 37.5
+   step  0.25: its own word: 58.3 / 66.7 / 4.2 (mark 0.37, n 24) | the next word: 37.5 / 33.3 / 29.2 (mark 0.14, n 24) | white: 16.7 / 16.7 / 66.7
+   step  0.35: its own word: 66.7 / 62.5 / 0.0 (mark 0.42, n 24) | the next word: 25.0 / 37.5 / 33.3 (mark 0.11, n 24) | white: 16.7 / 20.8 / 58.3
+   step  0.45: its own word: 95.8 / 83.3 / 0.0 (mark 0.67, n 24) | the next word: 41.7 / 50.0 / 20.8 (mark 0.23, n 24) | white: 4.2 / 4.2 / 83.3
+   step   0.6: its own word: 83.3 / 87.5 / 0.0 (mark 0.65, n 24) | the next word: 25.0 / 41.7 / 20.8 (mark 0.2, n 24) | white: 0.0 / 0.0 / 62.5
+   step   0.8: its own word: 91.7 / 87.5 / 0.0 (mark 0.69, n 24) | the next word: 16.7 / 29.2 / 25.0 (mark 0.03, n 24) | white: 0.0 / 0.0 / 83.3
+   step   1.0: its own word: 87.5 / 79.2 / 0.0 (mark 0.72, n 24) | the next word: 20.8 / 29.2 / 41.7 (mark 0.08, n 24) | white: 0.0 / 0.0 / 66.7
+-- dark (hue: tenths of the way to the next colour word; pale: saturation; dark: value). Each cell: marked % / written on the thing % / none %
+   step  0.15: its own word: 25.0 / 41.7 / 4.2 (mark 0.2, n 24) | the next word: 37.5 / 41.7 / 33.3 (mark 0.16, n 24) | white: 0.0 / 0.0 / 91.7
+   step  0.25: its own word: 70.8 / 79.2 / 0.0 (mark 0.48, n 24) | the next word: 25.0 / 29.2 / 29.2 (mark 0.14, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.4: its own word: 45.8 / 54.2 / 4.2 (mark 0.35, n 24) | the next word: 33.3 / 33.3 / 29.2 (mark 0.17, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.5: its own word: 83.3 / 83.3 / 0.0 (mark 0.62, n 24) | the next word: 20.8 / 33.3 / 41.7 (mark 0.08, n 24) | white: 0.0 / 0.0 / 70.8
+   step   0.6: its own word: 75.0 / 79.2 / 0.0 (mark 0.65, n 24) | the next word: 33.3 / 37.5 / 41.7 (mark 0.14, n 24) | white: 0.0 / 0.0 / 83.3
+   step   0.8: its own word: 87.5 / 79.2 / 0.0 (mark 0.62, n 24) | the next word: 25.0 / 29.2 / 41.7 (mark 0.13, n 24) | white: 0.0 / 0.0 / 87.5
+   step   1.0: its own word: 100.0 / 87.5 / 0.0 (mark 0.72, n 24) | the next word: 12.5 / 25.0 / 58.3 (mark 0.02, n 24) | white: 4.2 / 4.2 / 75.0
+-- size: rows = step, columns = word asked. Each cell: marked % / written on the thing % (size: side in pixels; form: height over width)
+                       tiny         small        medium         large
+            2   100.0/91.7      0.0/0.0       0.0/0.0       0.0/0.0  
+            3    95.8/87.5      0.0/0.0       0.0/0.0       0.0/0.0  
+            4    95.8/91.7      0.0/0.0       0.0/0.0       0.0/0.0  
+            5    79.2/75.0     12.5/33.3      0.0/0.0       0.0/0.0  
+            6    37.5/45.8     50.0/41.7      0.0/0.0       0.0/0.0  
+            8     4.2/16.7     66.7/41.7      4.2/8.3       0.0/0.0  
+           10     0.0/4.2      33.3/41.7     25.0/29.2      4.2/0.0  
+           12     0.0/0.0       0.0/0.0      58.3/50.0      0.0/4.2  
+           16     0.0/0.0       0.0/0.0      79.2/70.8     25.0/50.0 
+           20     0.0/0.0       0.0/0.0      50.0/50.0     79.2/91.7 
+           24     0.0/0.0       0.0/0.0      16.7/25.0     95.8/100.0
+           32     0.0/0.0       0.0/0.0       0.0/0.0     100.0/95.8 
+           40     0.0/0.0       0.0/0.0       0.0/0.0     100.0/95.8 
+-- form: rows = step, columns = word asked. Each cell: marked % / written on the thing % (size: side in pixels; form: height over width)
+                       tall          wide          even
+         0.25     0.0/0.0      83.3/66.7      0.0/0.0  
+          0.4     0.0/0.0      83.3/58.3      0.0/16.7 
+          0.5     0.0/0.0      83.3/75.0      4.2/29.2 
+          0.6     4.2/4.2      54.2/37.5      8.3/41.7 
+         0.67     4.2/4.2      45.8/41.7      0.0/29.2 
+          0.8     0.0/8.3      37.5/50.0     12.5/58.3 
+          1.0     8.3/16.7      8.3/29.2     12.5/37.5 
+         1.25    12.5/20.8      0.0/16.7     25.0/62.5 
+          1.5    37.5/54.2      0.0/4.2       0.0/33.3 
+          1.7    37.5/41.7      0.0/4.2      12.5/29.2 
+          2.0    50.0/50.0      0.0/4.2       4.2/37.5 
+          2.5    62.5/45.8      0.0/4.2       4.2/29.2 
+          4.0    83.3/75.0      0.0/0.0       0.0/0.0  
+-- shape: rows = step, columns = word asked. Each cell: marked % / written on the thing %
+                      block          disc          ring         cross      triangle        sprite
+        block    50.0/37.5      4.2/12.5      0.0/0.0      12.5/25.0      0.0/0.0       8.3/8.3  
+         disc     0.0/0.0     100.0/100.0     0.0/25.0      4.2/12.5      0.0/4.2       0.0/12.5 
+         ring     0.0/0.0       0.0/8.3     100.0/95.8      0.0/0.0       0.0/0.0       8.3/12.5 
+        cross     0.0/12.5      0.0/8.3       0.0/4.2      91.7/87.5      0.0/16.7     29.2/70.8 
+     triangle     0.0/4.2       0.0/29.2      0.0/4.2      12.5/20.8     91.7/87.5      0.0/16.7 
+       sprite     0.0/4.2       4.2/12.5     29.2/45.8     20.8/29.2      0.0/0.0      87.5/83.3 
+        digit     4.2/25.0      0.0/8.3      33.3/37.5     12.5/33.3      0.0/0.0      41.7/54.2 
+FILE e300loose-games-save3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:13:04, rows 146
+FILE e300loose-games-save3000.json: run e300loose, args ['e300loose', 'loose'], made 25 01:13:04, rows 146
+
+== every single word asked of the games' things (whole frames). Each cell: marked at its image token % / written on it %. mark as in `loose`; marked = above 0.299
+                                            red    orange    yellow     green      cyan      blue    purple      pink     white      grey
+   freeway car 0 (red)             60     2/8       0/0       2/0       8/0       2/2       0/0       0/0       0/0       0/0       0/0  
+   freeway car 1 (yellow)          60     0/0       0/0       5/55     78/27      0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 2 (yellow)          60     0/0       0/0       2/0       0/0       0/0       0/0       0/0       0/0       0/0      13/13 
+   freeway car 3 (red)             60    32/42      0/0       0/0       0/0       0/0       3/0       5/0       0/8       0/0       0/0  
+   freeway car 4 (blue)            59     2/0       0/0       0/0       0/0       0/0      90/56     63/32      0/0       0/0       0/0  
+   freeway car 5 (orange)          59     0/0      27/29      0/0       0/0       0/0       5/0       3/0       0/0       0/0       0/2  
+   freeway car 6 (blue)            60     0/0       0/0       0/0       0/0       0/0      78/30     58/42      0/0       0/0       0/0  
+   freeway car 7 (red)             60     0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 8 (yellow)          60     0/0       0/0       0/0      92/67      0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 9 (yellow)          60     0/0       0/0       2/3      18/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway chicken (yellow)        60     0/0       0/0       7/12      7/0       0/0       2/0       2/0       0/0       0/0       2/0  
+   freeway other chicken (yellow)  60     0/0       0/0       0/8       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway score digit (red)      145     0/0       0/19      0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong ball (white)               73     0/0       0/0       0/0       0/0       0/0      11/7       0/0       0/0      89/92      0/0  
+   pong green digit (green)        86     0/0       0/0       0/0     100/100    15/100     0/0       0/0      83/88      0/0       0/59 
+   pong orange digit (orange)      86    79/78     98/78      0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong other paddle (orange)      86     0/0      57/6       0/1       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   pong paddle (green)             86     0/0       0/0       0/0      64/0       0/0       0/0       0/0       0/0       0/0       0/0  
+                                          block      disc      ring     cross  triangle    sprite      tiny     small    medium     large      tall      wide      even
+   freeway car 0 (red)             60     0/0       0/2       3/7       0/2       0/2       0/0       2/3       0/0       0/0       0/0       0/7       0/0       0/0  
+   freeway car 1 (yellow)          60     0/0       0/0       0/2       0/0       0/0       0/0       0/2       0/0       0/3       0/0       0/8       0/0       0/0  
+   freeway car 2 (yellow)          60     0/0       0/0       0/0       0/0       0/0       0/0       2/2       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 3 (red)             60     0/0       2/3       0/0       0/0       0/0       0/2       0/0       0/0       0/0       0/0       2/5       0/0       0/0  
+   freeway car 4 (blue)            59     0/0       0/0       0/3       2/0       0/0       0/0       0/2       0/0       0/2       0/0       2/8       0/0       0/0  
+   freeway car 5 (orange)          59     0/0       0/0       0/0       0/0       0/0       0/2       3/3       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 6 (blue)            60     0/0       0/0       0/3       0/3       0/0       0/0       2/2       0/0       0/2       0/0       0/22      0/0       0/2  
+   freeway car 7 (red)             60     0/0       0/0       0/2       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway car 8 (yellow)          60     2/2       0/0       0/0      42/33      0/0       0/0       0/2       0/0      12/5       0/0       0/12      0/0       0/0  
+   freeway car 9 (yellow)          60     2/0       0/0       0/0       8/0       0/0       0/0       0/0       0/0      12/0       0/0       0/0       0/0       0/2  
+   freeway chicken (yellow)        60     0/0       0/0       0/0       3/7      35/40      0/0       3/5       0/0       2/0       0/0       0/0       0/3       0/2  
+   freeway other chicken (yellow)  60     0/0       0/0       0/0       0/0       0/0       0/0       2/35      0/0       0/0       0/0       0/0       0/0       0/0  
+   freeway score digit (red)      145     0/39      0/37      0/12      0/0       1/6       0/0       1/17      0/39      0/0       0/0       0/1       0/7       0/28 
+   pong ball (white)               73    58/38      0/0       0/0       0/0       0/0       0/0      99/99      0/0       0/0       0/0       0/1       0/0      60/34 
+   pong green digit (green)        86     4/1       0/0      85/65      0/1       0/0      42/29      0/0      12/8      88/88      0/76     12/7       0/0       4/28 
+   pong orange digit (orange)      86     2/0       0/0      27/29      8/12      0/0      41/71      0/0      12/2      48/12      0/0      17/7       0/4       0/21 
+   pong other paddle (orange)      86    33/42      0/0       0/0       0/1       0/0       0/0       0/2      20/26      0/0       0/0      56/52      0/0       0/0  
+   pong paddle (green)             86    21/0       0/0       0/0      13/4       0/0       0/0       1/0      57/26      0/0       0/0      17/5       0/0       0/0  
+-- what is written for each word, all frames of a game: none % | most written things
+   freeway red        none   0.0 | nothing 50, car 3 42, car 0 8
+   freeway orange     none   3.3 | score digit 47, car 5 28, nothing 22
+   freeway yellow     none   0.0 | car 1 55, nothing 22, chicken 12, other chicken 8
+   freeway green      none   1.7 | car 8 67, car 1 27, nothing 5
+   freeway cyan       none  98.3 | car 0 2
+   freeway blue       none   0.0 | car 4 55, car 6 30, nothing 15
+   freeway purple     none   1.7 | car 6 42, car 4 32, nothing 25
+   freeway pink       none  25.0 | nothing 67, car 3 8
+   freeway white      none 100.0 | 
+   freeway grey       none  85.0 | car 2 13, car 5 2
+   freeway block      none   0.0 | score digit 95, nothing 3, car 8 2
+   freeway disc       none   5.0 | score digit 88, car 3 3, nothing 2
+   freeway ring       none   5.0 | nothing 48, score digit 30, car 0 7
+   freeway cross      none  25.0 | car 8 33, nothing 30, chicken 7
+   freeway triangle   none  18.3 | chicken 40, nothing 27, score digit 13
+   freeway sprite     none   0.0 | nothing 97, car 5 2, car 3 2
+   freeway tiny       none   0.0 | score digit 42, other chicken 35, chicken 5, car 5 3
+   freeway small      none   0.0 | score digit 93, nothing 7
+   freeway medium     none   0.0 | nothing 88, car 8 5, car 1 3, car 4 2
+   freeway large      none 100.0 | 
+   freeway tall       none   0.0 | nothing 37, car 6 22, car 8 12, car 4 8
+   freeway wide       none  21.7 | nothing 58, score digit 17, chicken 3
+   freeway even       none   0.0 | score digit 67, nothing 28, car 9 2, car 6 2
+   pong    red        none  22.1 | orange digit 78
+   pong    orange     none   0.0 | orange digit 78, nothing 16, other paddle 6
+   pong    yellow     none  97.7 | other paddle 1, nothing 1
+   pong    green      none   0.0 | green digit 100
+   pong    cyan       none   0.0 | green digit 100
+   pong    blue       none  94.2 | ball 6
+   pong    purple     none 100.0 | 
+   pong    pink       none  11.6 | green digit 88
+   pong    white      none  19.8 | ball 78, nothing 2
+   pong    grey       none  40.7 | green digit 59
+   pong    block      none   0.0 | other paddle 42, ball 33, nothing 24, green digit 1
+   pong    disc       none 100.0 | 
+   pong    ring       none   5.8 | green digit 65, orange digit 29
+   pong    cross      none  82.6 | orange digit 12, paddle 3, green digit 1
+   pong    triangle   none 100.0 | 
+   pong    sprite     none   0.0 | orange digit 71, green digit 29
+   pong    tiny       none   0.0 | ball 84, nothing 14, other paddle 2
+   pong    small      none   0.0 | nothing 38, other paddle 26, paddle 26, green digit 8
+   pong    medium     none   0.0 | green digit 88, orange digit 12
+   pong    large      none  24.4 | green digit 76
+   pong    tall       none   0.0 | other paddle 52, nothing 28, orange digit 7, green digit 7
+   pong    wide       none   0.0 | nothing 97, orange digit 3
+   pong    even       none   0.0 | ball 29, green digit 28, nothing 22, orange digit 21
+DONE

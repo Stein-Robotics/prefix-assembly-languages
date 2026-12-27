@@ -1,0 +1,381 @@
+600 whole Freeway frames from starts [29800, 29801, 29802, 29803, 29804, 29805], 15 descriptions, checkpoints ['look3000', 'save3000']; one training seed a checkpoint; the true places are the game's colours, used for grading only
+
+== 0. The anchor: exp291's whole Pong frames through this code (exp291: ball within 2 pixels 92.5 and 95.1%, paddle 28.7 and 0.8%, `none` without a ball 100%)
+look3000 ball: there 510, within 2 pixels 93.3%; not there 90, none 100.0%
+look3000 pad: there 600, within 2 pixels 28.8%; not there 0, none -%
+save3000 ball: there 510, within 2 pixels 95.1%; not there 90, none 100.0%
+save3000 pad: there 600, within 2 pixels 1.0%; not there 0, none -%
+
+== 1. The colours, and whether each lies inside practice's range (hue within .025 of the word's, saturation .45 to 1, value .6 to 1). near: every colour word within .02 of the nearest
+(left out: the score's digits in 25 other colours, 84 digits of 1474: the score changes colour for a moment)
+car, lane 0    a71a1a | word red    | near red          | inside practice: yes | hue 0.000 (off 0.000), saturation 0.84, value 0.65 | small even, -0.20 pixels a frame
+car, lane 1    b4e775 | word yellow | near yellow/green | inside practice: NO  | hue 0.241 (off 0.086), saturation 0.49, value 0.91 | small even, -0.25 pixels a frame
+car, lane 2    69690f | word yellow | near yellow       | inside practice: NO  | hue 0.167 (off 0.012), saturation 0.86, value 0.41 | small even, -0.33 pixels a frame
+car, lane 3    e46f6f | word red    | near red          | inside practice: yes | hue 0.000 (off 0.000), saturation 0.51, value 0.89 | small even, -0.50 pixels a frame
+car, lane 4    181aa7 | word blue   | near blue         | inside practice: NO  | hue 0.664 (off 0.044), saturation 0.86, value 0.65 | small even, -1.00 pixels a frame
+car, lane 5    a26221 | word orange | near orange       | inside practice: yes | hue 0.084 (off 0.009), saturation 0.8, value 0.64 | small even, +1.00 pixels a frame
+car, lane 6    545cd6 | word blue   | near blue         | inside practice: NO  | hue 0.656 (off 0.036), saturation 0.61, value 0.84 | small even, +0.50 pixels a frame
+car, lane 7    b83232 | word red    | near red          | inside practice: yes | hue 0.000 (off 0.000), saturation 0.73, value 0.72 | small even, +0.33 pixels a frame
+car, lane 8    87b754 | word yellow | near yellow/green | inside practice: NO  | hue 0.247 (off 0.092), saturation 0.54, value 0.72 | small even, +0.25 pixels a frame
+car, lane 9    d2d240 | word yellow | near yellow       | inside practice: yes | hue 0.167 (off 0.012), saturation 0.7, value 0.82 | small even, +0.20 pixels a frame
+chicken        fcfc54 | word yellow | near yellow       | inside practice: yes | hue 0.167 (off 0.012), saturation 0.67, value 0.99 | small even
+kerb           aaaaaa | word grey   | near grey         | inside practice: yes | hue 0.000 (off 0.000), saturation 0.0, value 0.67 | large wide
+logo           e46f6f | word red    | near red          | inside practice: yes | hue 0.000 (off 0.000), saturation 0.51, value 0.89 | medium wide
+other chicken  fcfc54 | word yellow | near yellow       | inside practice: yes | hue 0.167 (off 0.012), saturation 0.67, value 0.99 | small even
+score digit    e46f6f | word red    | near red          | inside practice: yes | hue 0.000 (off 0.000), saturation 0.51, value 0.89 | small even
+white dash     d6d6d6 | word white  | near white        | inside practice: yes | hue 0.000 (off 0.000), saturation 0.0, value 0.84 | tiny wide
+yellow dash    fcfc54 | word yellow | near yellow       | inside practice: yes | hue 0.167 (off 0.012), saturation 0.67, value 0.99 | tiny wide
+
+== 2. Counted before the model is asked: how many things in the whole frame fit each description (shape words left out). By the nearest word | only colours inside practice's range
+`small`: 14.4 a frame (12 to 15), two or more in 100.0% of frames: score digit 1474, chicken 600, other chicken 600, car, lane 3 599, car, lane 6 599, car, lane 5 598, car, lane 2 597, car, lane 8 597, car, lane 1 596, car, lane 9 596, car, lane 0 595, car, lane 7 595, car, lane 4 589
+      inside practice: 14.4 a frame (12 to 15), two or more in 100.0% of frames: score digit 1474, chicken 600, other chicken 600, car, lane 3 599, car, lane 6 599, car, lane 5 598, car, lane 2 597, car, lane 8 597, car, lane 1 596, car, lane 9 596, car, lane 0 595, car, lane 7 595, car, lane 4 589
+`yellow small`: 6.0 a frame (4 to 9), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 2 597, car, lane 8 597, car, lane 1 596, car, lane 9 596, score digit 24
+      inside practice: 3.0 a frame (2 to 6), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 9 596, score digit 3
+`yellow small even`: 6.0 a frame (4 to 9), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 2 597, car, lane 8 597, car, lane 1 596, car, lane 9 596, score digit 17
+      inside practice: 3.0 a frame (2 to 5), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 9 596, score digit 2
+`red small even`: 4.8 a frame (3 to 6), two or more in 100.0% of frames: score digit 1096, car, lane 3 599, car, lane 0 595, car, lane 7 595
+      inside practice: 4.8 a frame (3 to 6), two or more in 100.0% of frames: score digit 1092, car, lane 3 599, car, lane 0 595, car, lane 7 595
+`green small even`: 2.0 a frame (1 to 5), two or more in 98.8% of frames: car, lane 8 597, car, lane 1 596, score digit 5
+      inside practice: 0.0 a frame (0 to 3), two or more in 0.3% of frames: score digit 5
+`blue small even`: 2.0 a frame (1 to 5), two or more in 98.0% of frames: car, lane 6 599, car, lane 4 589, score digit 15
+      inside practice: 0.0 a frame (0 to 3), two or more in 0.3% of frames: score digit 5
+`orange small even`: 1.0 a frame (0 to 4), two or more in 0.8% of frames: car, lane 5 598, score digit 11
+      inside practice: 1.0 a frame (0 to 4), two or more in 0.5% of frames: car, lane 5 598, score digit 7
+`pink small even`: 0.0 a frame (0 to 2), two or more in 0.2% of frames: score digit 2
+      inside practice: 0.0 a frame (0 to 0), two or more in 0.0% of frames: 
+`yellow sprite small even`: 6.0 a frame (4 to 9), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 2 597, car, lane 8 597, car, lane 1 596, car, lane 9 596, score digit 17
+      inside practice: 3.0 a frame (2 to 5), two or more in 100.0% of frames: chicken 600, other chicken 600, car, lane 9 596, score digit 2
+`red sprite small even`: 4.8 a frame (3 to 6), two or more in 100.0% of frames: score digit 1096, car, lane 3 599, car, lane 0 595, car, lane 7 595
+      inside practice: 4.8 a frame (3 to 6), two or more in 100.0% of frames: score digit 1092, car, lane 3 599, car, lane 0 595, car, lane 7 595
+`green sprite small even`: 2.0 a frame (1 to 5), two or more in 98.8% of frames: car, lane 8 597, car, lane 1 596, score digit 5
+      inside practice: 0.0 a frame (0 to 3), two or more in 0.3% of frames: score digit 5
+`blue sprite small even`: 2.0 a frame (1 to 5), two or more in 98.0% of frames: car, lane 6 599, car, lane 4 589, score digit 15
+      inside practice: 0.0 a frame (0 to 3), two or more in 0.3% of frames: score digit 5
+`orange sprite small even`: 1.0 a frame (0 to 4), two or more in 0.8% of frames: car, lane 5 598, score digit 11
+      inside practice: 1.0 a frame (0 to 4), two or more in 0.5% of frames: car, lane 5 598, score digit 7
+`purple small even`: 0.0 a frame (0 to 2), two or more in 0.3% of frames: score digit 4
+      inside practice: 0.0 a frame (0 to 2), two or more in 0.3% of frames: score digit 4
+`white small even`: 0.0 a frame (0 to 0), two or more in 0.0% of frames: 
+      inside practice: 0.0 a frame (0 to 0), two or more in 0.0% of frames: 
+
+== 3. The chicken. Its words never fit it alone: the other chicken and the yellow car of lane 9 are yellow, small and even too (inside practice), and the cars of lanes 1, 2 and 8 by the nearest word
+look3000 `yellow small`: 600 answers | other chicken 537, own chicken 32, else: kerb 17, nothing 6, yellowish car (lanes 1, 2, 8) 3, none 2, else: logo 1, else: car, lane 3 1, else: white dash 1
+      within 1 / 2 pixels of the own chicken: 0.8 / 3.0% of all frames; of the 32 answers on it 15.6 / 56.2%, signed error, middle one: across 1.25, down -1.27
+         chicken on the bottom kerb (start): 63 frames, answer on it 7.9%, within 2 pixels 0.0%, taken instead: other chicken 46, kerb 7, nothing 2, car, lane 2 2, none 1
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 5.2%, within 2 pixels 3.1%, taken instead: other chicken 265, kerb 4, car, lane 8 1, logo 1, nothing 1
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 2.5%, within 2 pixels 1.7%, taken instead: other chicken 224, kerb 4, nothing 3, car, lane 3 1, white dash 1
+         chicken above the road: 10 frames, answer on it 60.0%, within 2 pixels 50.0%, taken instead: kerb 2, other chicken 2
+         chicken partly hidden or on the middle line: 41 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: other chicken 41
+         chicken moved in the last 8 frames: 445 frames, answer on it 6.3%, within 2 pixels 4.0%, taken instead: other chicken 398, kerb 13, nothing 3, none 2, white dash 1
+         chicken still: 155 frames, answer on it 2.6%, within 2 pixels 0.0%, taken instead: other chicken 139, kerb 4, nothing 3, car, lane 2 2, car, lane 8 1
+save3000 `yellow small`: 600 answers | other chicken 299, own chicken 168, nothing 47, yellowish car (lanes 1, 2, 8) 35, else: kerb 28, yellow car (lane 9) 10, else: logo 7, else: white dash 3, else: yellow dash 2, else: score digit 1
+      within 1 / 2 pixels of the own chicken: 9.7 / 21.8% of all frames; of the 168 answers on it 34.5 / 78.0%, signed error, middle one: across -0.75, down -0.67
+         chicken on the bottom kerb (start): 63 frames, answer on it 42.9%, within 2 pixels 28.6%, taken instead: car, lane 1 11, nothing 8, car, lane 9 6, kerb 5, car, lane 2 3
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 20.5%, within 2 pixels 14.9%, taken instead: other chicken 170, nothing 24, kerb 18, logo 7, car, lane 1 7
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 30.5%, within 2 pixels 25.5%, taken instead: other chicken 128, nothing 14, car, lane 1 11, kerb 5, car, lane 9 3
+         chicken above the road: 10 frames, answer on it 90.0%, within 2 pixels 90.0%, taken instead: nothing 1
+         chicken partly hidden or on the middle line: 41 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: other chicken 33, nothing 4, kerb 3, car, lane 1 1
+         chicken moved in the last 8 frames: 445 frames, answer on it 29.2%, within 2 pixels 23.1%, taken instead: other chicken 225, nothing 34, kerb 19, car, lane 1 17, car, lane 9 6
+         chicken still: 155 frames, answer on it 24.5%, within 2 pixels 18.1%, taken instead: other chicken 74, nothing 13, car, lane 1 12, kerb 9, car, lane 9 4
+look3000 `yellow small even`: 600 answers | none 488, own chicken 46, other chicken 28, nothing 12, else: kerb 9, yellow car (lane 9) 9, else: white dash 3, else: logo 3, else: yellow dash 1, yellowish car (lanes 1, 2, 8) 1
+      within 1 / 2 pixels of the own chicken: 1.8 / 5.8% of all frames; of the 46 answers on it 23.9 / 76.1%, signed error, middle one: across -0.25, down -0.17
+         chicken on the bottom kerb (start): 63 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 55, nothing 3, car, lane 9 2, other chicken 1, logo 1
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 11.1%, within 2 pixels 7.3%, taken instead: none 232, other chicken 10, nothing 5, car, lane 9 4, kerb 2
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 5.9%, within 2 pixels 5.9%, taken instead: none 191, other chicken 17, kerb 7, nothing 4, car, lane 9 3
+         chicken above the road: 10 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 10
+         chicken partly hidden or on the middle line: 41 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 25, other chicken 11, kerb 3, nothing 2
+         chicken moved in the last 8 frames: 445 frames, answer on it 7.4%, within 2 pixels 5.4%, taken instead: none 365, other chicken 18, nothing 8, kerb 8, car, lane 9 6
+         chicken still: 155 frames, answer on it 8.4%, within 2 pixels 7.1%, taken instead: none 123, other chicken 10, nothing 4, car, lane 9 3, kerb 1
+save3000 `yellow small even`: 600 answers | none 124, yellow car (lane 9) 120, own chicken 107, nothing 99, yellowish car (lanes 1, 2, 8) 62, other chicken 33, else: kerb 26, else: white dash 19, else: logo 6, else: score digit 1, else: car, lane 0 1, else: car, lane 5 1
+      within 1 / 2 pixels of the own chicken: 4.8 / 12.2% of all frames; of the 107 answers on it 27.1 / 68.2%, signed error, middle one: across -0.75, down -0.11
+         chicken on the bottom kerb (start): 63 frames, answer on it 1.6%, within 2 pixels 0.0%, taken instead: car, lane 9 29, none 18, car, lane 1 6, car, lane 2 5, nothing 4
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 24.3%, within 2 pixels 16.0%, taken instead: nothing 59, none 48, car, lane 9 47, car, lane 1 15, kerb 14
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 13.8%, within 2 pixels 10.5%, taken instead: none 57, car, lane 9 41, nothing 35, other chicken 22, car, lane 1 13
+         chicken above the road: 10 frames, answer on it 30.0%, within 2 pixels 20.0%, taken instead: car, lane 9 3, kerb 2, none 1, nothing 1
+         chicken partly hidden or on the middle line: 41 frames, answer on it 2.4%, within 2 pixels 0.0%, taken instead: none 16, nothing 7, car, lane 9 6, kerb 3, car, lane 1 3
+         chicken moved in the last 8 frames: 445 frames, answer on it 19.1%, within 2 pixels 13.3%, taken instead: none 95, car, lane 9 82, nothing 75, car, lane 1 25, kerb 23
+         chicken still: 155 frames, answer on it 14.2%, within 2 pixels 9.0%, taken instead: car, lane 9 38, none 29, nothing 24, other chicken 12, car, lane 1 9
+look3000 `yellow sprite small even`: 600 answers | none 598, yellowish car (lanes 1, 2, 8) 1, yellow car (lane 9) 1
+      within 1 / 2 pixels of the own chicken: 0.0 / 0.0% of all frames; of the 0 answers on it - / -%, signed error, middle one: across None, down None
+         chicken on the bottom kerb (start): 63 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 62, car, lane 1 1
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 288
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 238, car, lane 9 1
+         chicken above the road: 10 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 10
+         chicken partly hidden or on the middle line: 41 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 41
+         chicken moved in the last 8 frames: 445 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 444, car, lane 9 1
+         chicken still: 155 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 154, car, lane 1 1
+save3000 `yellow sprite small even`: 600 answers | none 495, yellowish car (lanes 1, 2, 8) 61, yellow car (lane 9) 26, nothing 11, else: white dash 6, own chicken 1
+      within 1 / 2 pixels of the own chicken: 0.0 / 0.0% of all frames; of the 1 answers on it 0.0 / 0.0%, signed error, middle one: across 3.25, down -0.17
+         chicken on the bottom kerb (start): 63 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 50, car, lane 2 6, car, lane 1 3, car, lane 9 3, white dash 1
+         chicken on the road, lanes 5 to 9: 288 frames, answer on it 0.3%, within 2 pixels 0.0%, taken instead: none 237, car, lane 1 17, car, lane 9 15, nothing 8, car, lane 2 7
+         chicken on the road, lanes 0 to 4: 239 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 198, car, lane 1 14, car, lane 2 14, car, lane 9 8, nothing 3
+         chicken above the road: 10 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 10
+         chicken partly hidden or on the middle line: 41 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 37, car, lane 1 2, car, lane 2 1, nothing 1
+         chicken moved in the last 8 frames: 445 frames, answer on it 0.2%, within 2 pixels 0.0%, taken instead: none 367, car, lane 1 25, car, lane 9 22, car, lane 2 17, nothing 8
+         chicken still: 155 frames, answer on it 0.0%, within 2 pixels 0.0%, taken instead: none 128, car, lane 2 10, car, lane 1 9, car, lane 9 4, nothing 3
+
+== 4. `small`, the word exp276's program used for a car: where the answer stands
+look3000: 600 answers, on a thing that fits 93.8% | score digit 494, other chicken 67, nothing 34, yellow dash 2, kerb 1, chicken 1, car, lane 1 1
+save3000: 600 answers, on a thing that fits 95.2% | score digit 565, nothing 22, kerb 5, chicken 4, logo 1, yellow dash 1, other chicken 1, car, lane 7 1
+
+== 5. Cars by all their words (`<colour> small even`; second line with the shape word `sprite`). A lane is meant when its car fits the words by the nearest colour word; only frames with that car whole in view
+look3000 `red small even`: things that fit 4.8 a frame | on a thing that fits 93.7% | score digit 546, nothing 32, car, lane 0 12, none 6, car, lane 7 3, car, lane 3 1
+         lane 0 meant (inside practice, -0.20 a frame): 548 frames, answer on its car 2.0%, within 1 / 2 pixels 0.0 / 0.2%; of the 11 on it within 2 pixels 9.1%, signed error across 0.25, down -2.8
+         lane 3 meant (inside practice, -0.50 a frame): 540 frames, answer on its car 0.2%, within 1 / 2 pixels 0.2 / 0.2%; of the 1 on it within 2 pixels 100.0%, signed error across 0.25, down -0.27
+         lane 7 meant (inside practice, +0.33 a frame): 542 frames, answer on its car 0.6%, within 1 / 2 pixels 0.0 / 0.2%; of the 3 on it within 2 pixels 33.3%, signed error across -1.25, down -0.61
+save3000 `red small even`: things that fit 4.8 a frame | on a thing that fits 87.3% | score digit 549, nothing 30, car, lane 0 9, none 7, car, lane 7 2, logo 2, white dash 1
+         lane 0 meant (inside practice, -0.20 a frame): 548 frames, answer on its car 1.3%, within 1 / 2 pixels 0.0 / 0.4%; of the 7 on it within 2 pixels 28.6%, signed error across -1.25, down -2.8
+         lane 3 meant (inside practice, -0.50 a frame): 540 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 7 meant (inside practice, +0.33 a frame): 542 frames, answer on its car 0.4%, within 1 / 2 pixels 0.2 / 0.4%; of the 2 on it within 2 pixels 100.0%, signed error across 1.75, down 0.7
+look3000 `red sprite small even`: things that fit 4.8 a frame | on a thing that fits 11.0% | none 528, car, lane 0 54, car, lane 7 11, nothing 5, score digit 1, kerb 1
+         lane 0 meant (inside practice, -0.20 a frame): 548 frames, answer on its car 8.8%, within 1 / 2 pixels 1.8 / 4.0%; of the 48 on it within 2 pixels 45.8%, signed error across -0.75, down -2.14
+         lane 3 meant (inside practice, -0.50 a frame): 540 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 7 meant (inside practice, +0.33 a frame): 542 frames, answer on its car 2.0%, within 1 / 2 pixels 1.3 / 1.7%; of the 11 on it within 2 pixels 81.8%, signed error across -0.25, down 0.05
+save3000 `red sprite small even`: things that fit 4.8 a frame | on a thing that fits 4.3% | none 573, car, lane 7 24, car, lane 0 2, white dash 1
+         lane 0 meant (inside practice, -0.20 a frame): 548 frames, answer on its car 0.4%, within 1 / 2 pixels 0.0 / 0.0%; of the 2 on it within 2 pixels 0.0%, signed error across -1.75, down 1.14
+         lane 3 meant (inside practice, -0.50 a frame): 540 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 7 meant (inside practice, +0.33 a frame): 542 frames, answer on its car 4.4%, within 1 / 2 pixels 3.0 / 4.4%; of the 24 on it within 2 pixels 100.0%, signed error across -0.25, down 0.7
+look3000 `green small even`: things that fit 2.0 a frame | on a thing that fits 70.2% | car, lane 8 406, none 127, nothing 29, car, lane 1 14, chicken 11, car, lane 9 7, white dash 2, yellow dash 1, kerb 1, car, lane 2 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 1.3%, within 1 / 2 pixels 0.0 / 0.9%; of the 7 on it within 2 pixels 71.4%, signed error across 0.75, down 1.55
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 72.4%, within 1 / 2 pixels 0.5 / 32.8%; of the 397 on it within 2 pixels 45.3%, signed error across 0.25, down -2.17
+save3000 `green small even`: things that fit 2.0 a frame | on a thing that fits 83.8% | car, lane 8 446, car, lane 1 55, none 36, nothing 32, car, lane 9 14, chicken 13, score digit 3, car, lane 2 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 8.7%, within 1 / 2 pixels 1.3 / 6.6%; of the 48 on it within 2 pixels 75.0%, signed error across -0.25, down 1.55
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 81.4%, within 1 / 2 pixels 22.6 / 33.9%; of the 446 on it within 2 pixels 41.7%, signed error across -0.25, down -2.17
+look3000 `green sprite small even`: things that fit 2.0 a frame | on a thing that fits 38.0% | none 337, car, lane 1 228, car, lane 2 25, car, lane 9 4, white dash 3, nothing 3
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 41.2%, within 1 / 2 pixels 7.1 / 39.7%; of the 226 on it within 2 pixels 96.5%, signed error across 0.25, down 1.55
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+save3000 `green sprite small even`: things that fit 2.0 a frame | on a thing that fits 24.5% | none 446, car, lane 1 146, car, lane 9 5, car, lane 2 2, car, lane 8 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 26.2%, within 1 / 2 pixels 17.5 / 24.6%; of the 144 on it within 2 pixels 93.8%, signed error across 0.25, down -0.42
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 0.2%, within 1 / 2 pixels 0.0 / 0.0%; of the 1 on it within 2 pixels 0.0%, signed error across -2.75, down 3.08
+look3000 `blue small even`: things that fit 2.0 a frame | on a thing that fits 78.5% | car, lane 4 427, nothing 68, car, lane 6 43, yellow dash 30, none 28, kerb 2, score digit 1, chicken 1
+         lane 4 meant (outside practice, -1.00 a frame): 545 frames, answer on its car 75.8%, within 1 / 2 pixels 29.7 / 36.1%; of the 413 on it within 2 pixels 47.7%, signed error across 0.25, down 2.77
+         lane 6 meant (outside practice, +0.50 a frame): 551 frames, answer on its car 5.3%, within 1 / 2 pixels 1.1 / 4.4%; of the 29 on it within 2 pixels 82.8%, signed error across -0.25, down -1.02
+save3000 `blue small even`: things that fit 2.0 a frame | on a thing that fits 77.0% | car, lane 4 367, car, lane 6 91, nothing 53, yellow dash 49, none 34, score digit 4, chicken 2
+         lane 4 meant (outside practice, -1.00 a frame): 545 frames, answer on its car 65.1%, within 1 / 2 pixels 31.7 / 42.0%; of the 355 on it within 2 pixels 64.5%, signed error across 0.25, down 0.8
+         lane 6 meant (outside practice, +0.50 a frame): 551 frames, answer on its car 14.0%, within 1 / 2 pixels 2.9 / 12.9%; of the 77 on it within 2 pixels 92.2%, signed error across 0.25, down -1.02
+look3000 `blue sprite small even`: things that fit 2.0 a frame | on a thing that fits 61.8% | car, lane 4 299, none 180, car, lane 6 72, nothing 36, yellow dash 13
+         lane 4 meant (outside practice, -1.00 a frame): 545 frames, answer on its car 53.0%, within 1 / 2 pixels 11.9 / 16.1%; of the 289 on it within 2 pixels 30.4%, signed error across 0.25, down 2.77
+         lane 6 meant (outside practice, +0.50 a frame): 551 frames, answer on its car 11.3%, within 1 / 2 pixels 6.0 / 10.0%; of the 62 on it within 2 pixels 88.7%, signed error across -0.75, down 0.3
+save3000 `blue sprite small even`: things that fit 2.0 a frame | on a thing that fits 68.8% | car, lane 4 371, none 118, nothing 45, car, lane 6 42, yellow dash 23, chicken 1
+         lane 4 meant (outside practice, -1.00 a frame): 545 frames, answer on its car 66.2%, within 1 / 2 pixels 26.1 / 37.8%; of the 361 on it within 2 pixels 57.1%, signed error across 0.25, down 1.45
+         lane 6 meant (outside practice, +0.50 a frame): 551 frames, answer on its car 4.7%, within 1 / 2 pixels 2.2 / 4.2%; of the 26 on it within 2 pixels 88.5%, signed error across -0.25, down -1.02
+look3000 `orange small even`: things that fit 1.0 a frame | on a thing that fits 5.2% | none 311, score digit 253, car, lane 5 27, nothing 9
+         lane 5 meant (inside practice, +1.00 a frame): 544 frames, answer on its car 2.6%, within 1 / 2 pixels 1.1 / 2.0%; of the 14 on it within 2 pixels 78.6%, signed error across 0.75, down -0.11
+save3000 `orange small even`: things that fit 1.0 a frame | on a thing that fits 1.0% | score digit 358, none 239, car, lane 5 2, nothing 1
+         lane 5 meant (inside practice, +1.00 a frame): 544 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+look3000 `orange sprite small even`: things that fit 1.0 a frame | on a thing that fits 14.5% | none 511, car, lane 5 87, nothing 1, car, lane 0 1
+         lane 5 meant (inside practice, +1.00 a frame): 544 frames, answer on its car 14.0%, within 1 / 2 pixels 3.9 / 10.1%; of the 76 on it within 2 pixels 72.4%, signed error across 0.25, down -1.42
+save3000 `orange sprite small even`: things that fit 1.0 a frame | on a thing that fits 1.8% | none 588, car, lane 5 11, car, lane 7 1
+         lane 5 meant (inside practice, +1.00 a frame): 544 frames, answer on its car 1.5%, within 1 / 2 pixels 0.4 / 1.3%; of the 8 on it within 2 pixels 87.5%, signed error across -1.25, down -0.11
+look3000 `yellow small even`: things that fit 6.0 a frame | on a thing that fits 14.0% | none 488, chicken 46, other chicken 28, nothing 12, kerb 9, car, lane 9 9, white dash 3, logo 3, yellow dash 1, car, lane 2 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 2 meant (outside practice, -0.33 a frame): 542 frames, answer on its car 0.2%, within 1 / 2 pixels 0.0 / 0.2%; of the 1 on it within 2 pixels 100.0%, signed error across -1.75, down 0.64
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 9 meant (inside practice, +0.20 a frame): 552 frames, answer on its car 1.6%, within 1 / 2 pixels 0.0 / 0.9%; of the 9 on it within 2 pixels 55.6%, signed error across 0.25, down 1.52
+save3000 `yellow small even`: things that fit 6.0 a frame | on a thing that fits 53.8% | none 124, car, lane 9 120, chicken 107, nothing 99, car, lane 1 34, other chicken 33, kerb 26, car, lane 2 21, white dash 19, car, lane 8 7
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 6.2%, within 1 / 2 pixels 2.0 / 4.6%; of the 34 on it within 2 pixels 73.5%, signed error across -0.75, down -0.42
+         lane 2 meant (outside practice, -0.33 a frame): 542 frames, answer on its car 3.1%, within 1 / 2 pixels 0.4 / 2.0%; of the 17 on it within 2 pixels 64.7%, signed error across -0.75, down 0.64
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 1.3%, within 1 / 2 pixels 0.0 / 0.0%; of the 7 on it within 2 pixels 0.0%, signed error across 0.25, down 3.08
+         lane 9 meant (inside practice, +0.20 a frame): 552 frames, answer on its car 21.6%, within 1 / 2 pixels 0.7 / 11.6%; of the 119 on it within 2 pixels 53.8%, signed error across -0.25, down 1.52
+look3000 `yellow sprite small even`: things that fit 6.0 a frame | on a thing that fits 0.3% | none 598, car, lane 1 1, car, lane 9 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 0.2%, within 1 / 2 pixels 0.0 / 0.0%; of the 1 on it within 2 pixels 0.0%, signed error across 2.25, down 0.23
+         lane 2 meant (outside practice, -0.33 a frame): 542 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 9 meant (inside practice, +0.20 a frame): 552 frames, answer on its car 0.2%, within 1 / 2 pixels 0.0 / 0.2%; of the 1 on it within 2 pixels 100.0%, signed error across -0.25, down 1.52
+save3000 `yellow sprite small even`: things that fit 6.0 a frame | on a thing that fits 14.7% | none 495, car, lane 1 34, car, lane 2 27, car, lane 9 26, nothing 11, white dash 6, chicken 1
+         lane 1 meant (outside practice, -0.25 a frame): 549 frames, answer on its car 6.2%, within 1 / 2 pixels 1.6 / 4.2%; of the 34 on it within 2 pixels 67.6%, signed error across 0.25, down 0.23
+         lane 2 meant (outside practice, -0.33 a frame): 542 frames, answer on its car 3.9%, within 1 / 2 pixels 0.9 / 3.0%; of the 21 on it within 2 pixels 76.2%, signed error across 0.25, down 0.64
+         lane 8 meant (outside practice, +0.25 a frame): 548 frames, answer on its car 0.0%, within 1 / 2 pixels 0.0 / 0.0%; of the 0 on it within 2 pixels -%, signed error across None, down None
+         lane 9 meant (inside practice, +0.20 a frame): 552 frames, answer on its car 4.5%, within 1 / 2 pixels 0.2 / 2.9%; of the 25 on it within 2 pixels 64.0%, signed error across 0.25, down 1.52
+look3000 `pink small even`: things that fit 0.0 a frame | on a thing that fits 0.0% | none 580, car, lane 7 7, nothing 7, score digit 6
+save3000 `pink small even`: things that fit 0.0 a frame | on a thing that fits 0.0% | none 470, score digit 111, nothing 10, car, lane 7 9
+
+== 6. When several things fit: is the answer on one of them, and which. Frames with two or more fitting things (nearest word). reading order: by image token, 8 rows of 26.25 pixels, then 8 columns of 20
+look3000 `small`: 600 frames, 14.4 fitting things | on one of them, 2 to 7 pixels from its middle 521, on one of them, within 2 pixels 42, on nothing 32, an image token (20 across or 26 down) from one of them 3, on another thing: yellow dash 2
+      of the 563 on one of them, it is the: topmost 87.7, lowest 11.9, leftmost 0.2, rightmost 1.1, first in reading order 5.0, nearest the picture middle 0.0, nearest the chicken 0.4, colour inside practice 99.1 (by chance 7.0)
+look3000 `yellow small`: 600 frames, 6.0 fitting things | on one of them, within 2 pixels 439, on one of them, 2 to 7 pixels from its middle 133, on another thing: kerb 14, an image token (20 across or 26 down) from one of them 5, on nothing 5, none 2, on another thing: logo 1, on another thing: car, lane 3 1
+      of the 572 on one of them, it is the: topmost 1.7, lowest 93.9, leftmost 2.6, rightmost 18.4, first in reading order 1.7, nearest the picture middle 1.2, nearest the chicken 3.7, colour inside practice 99.5 (by chance 16.7)
+look3000 `yellow small even`: 600 frames, 6.0 fitting things | none 488, on one of them, within 2 pixels 64, on one of them, 2 to 7 pixels from its middle 20, on nothing 10, an image token (20 across or 26 down) from one of them 8, on another thing: kerb 6, on another thing: white dash 2, on another thing: yellow dash 1
+      of the 84 on one of them, it is the: topmost 2.4, lowest 33.3, leftmost 22.6, rightmost 9.5, first in reading order 2.4, nearest the picture middle 28.6, nearest the chicken 3.6, colour inside practice 98.8 (by chance 16.9)
+look3000 `red small even`: 600 frames, 4.8 fitting things | on one of them, 2 to 7 pixels from its middle 296, on one of them, within 2 pixels 266, an image token (20 across or 26 down) from one of them 19, on nothing 13, none 6
+      of the 562 on one of them, it is the: topmost 99.3, lowest 0.5, leftmost 16.7, rightmost 22.8, first in reading order 56.9, nearest the picture middle 0.4, nearest the chicken 2.7, colour inside practice 99.6 (by chance 21.0)
+look3000 `green small even`: 593 frames, 2.0 fitting things | on one of them, 2 to 7 pixels from its middle 228, on one of them, within 2 pixels 193, none 124, on nothing 19, an image token (20 across or 26 down) from one of them 11, on another thing: chicken 10, on another thing: car, lane 9 4, on another thing: white dash 2
+      of the 421 on one of them, it is the: topmost 3.6, lowest 96.4, leftmost 68.2, rightmost 32.5, first in reading order 3.6, nearest the picture middle 83.8, nearest the chicken 67.0, colour inside practice 99.8 (by chance 49.9)
+look3000 `blue small even`: 588 frames, 2.0 fitting things | on one of them, 2 to 7 pixels from its middle 232, on one of them, within 2 pixels 227, an image token (20 across or 26 down) from one of them 53, on nothing 29, none 28, on another thing: yellow dash 16, on another thing: kerb 2, on another thing: chicken 1
+      of the 459 on one of them, it is the: topmost 92.8, lowest 7.0, leftmost 56.9, rightmost 45.3, first in reading order 92.6, nearest the picture middle 70.6, nearest the chicken 51.2, colour inside practice 99.8 (by chance 49.9)
+look3000 `orange small even`: 5 frames, 3.2 fitting things | on one of them, 2 to 7 pixels from its middle 3, on one of them, within 2 pixels 1, none 1
+      of the 4 on one of them, it is the: topmost 100.0, lowest 0.0, leftmost 0.0, rightmost 75.0, first in reading order 0.0, nearest the picture middle 0.0, nearest the chicken 25.0, colour inside practice 75.0 (by chance 31.2)
+look3000 `pink small even`: 1 frames, 2.0 fitting things | none 1
+      of the 0 on one of them, it is the: topmost -, lowest -, leftmost -, rightmost -, first in reading order -, nearest the picture middle -, nearest the chicken -, colour inside practice - (by chance -)
+look3000 `yellow sprite small even`: 600 frames, 6.0 fitting things | none 598, on one of them, 2 to 7 pixels from its middle 1, on one of them, within 2 pixels 1
+      of the 2 on one of them, it is the: topmost 50.0, lowest 0.0, leftmost 0.0, rightmost 50.0, first in reading order 50.0, nearest the picture middle 0.0, nearest the chicken 0.0, colour inside practice 50.0 (by chance 20.0)
+look3000 `red sprite small even`: 600 frames, 4.8 fitting things | none 528, on one of them, within 2 pixels 37, on one of them, 2 to 7 pixels from its middle 29, on nothing 4, an image token (20 across or 26 down) from one of them 1, on another thing: kerb 1
+      of the 66 on one of them, it is the: topmost 9.1, lowest 16.7, leftmost 13.6, rightmost 54.5, first in reading order 7.6, nearest the picture middle 18.2, nearest the chicken 24.2, colour inside practice 100.0 (by chance 22.7)
+look3000 `green sprite small even`: 593 frames, 2.0 fitting things | none 334, on one of them, within 2 pixels 220, on another thing: car, lane 2 23, on one of them, 2 to 7 pixels from its middle 8, an image token (20 across or 26 down) from one of them 4, on nothing 2, on another thing: car, lane 9 2
+      of the 228 on one of them, it is the: topmost 100.0, lowest 0.0, leftmost 52.2, rightmost 47.8, first in reading order 100.0, nearest the picture middle 15.8, nearest the chicken 36.8, colour inside practice 100.0 (by chance 50.0)
+look3000 `blue sprite small even`: 588 frames, 2.0 fitting things | on one of them, 2 to 7 pixels from its middle 216, none 180, on one of them, within 2 pixels 143, an image token (20 across or 26 down) from one of them 25, on nothing 22, on another thing: yellow dash 2
+      of the 359 on one of them, it is the: topmost 82.5, lowest 17.0, leftmost 41.5, rightmost 61.0, first in reading order 82.5, nearest the picture middle 67.4, nearest the chicken 42.6, colour inside practice 100.0 (by chance 49.9)
+look3000 `orange sprite small even`: 5 frames, 3.2 fitting things | none 5
+      of the 0 on one of them, it is the: topmost -, lowest -, leftmost -, rightmost -, first in reading order -, nearest the picture middle -, nearest the chicken -, colour inside practice - (by chance -)
+look3000 `purple small even`: 2 frames, 2.0 fitting things | on one of them, within 2 pixels 1, on one of them, 2 to 7 pixels from its middle 1
+      of the 2 on one of them, it is the: topmost 100.0, lowest 100.0, leftmost 100.0, rightmost 0.0, first in reading order 100.0, nearest the picture middle 100.0, nearest the chicken 100.0, colour inside practice 100.0 (by chance 50.0)
+save3000 `small`: 600 frames, 14.4 fitting things | on one of them, 2 to 7 pixels from its middle 564, on nothing 18, on one of them, within 2 pixels 7, on another thing: kerb 5, an image token (20 across or 26 down) from one of them 4, on another thing: logo 1, on another thing: yellow dash 1
+      of the 571 on one of them, it is the: topmost 98.9, lowest 0.2, leftmost 0.7, rightmost 0.5, first in reading order 80.4, nearest the picture middle 0.2, nearest the chicken 2.1, colour inside practice 98.2 (by chance 7.0)
+save3000 `yellow small`: 600 frames, 6.0 fitting things | on one of them, within 2 pixels 437, on one of them, 2 to 7 pixels from its middle 76, an image token (20 across or 26 down) from one of them 30, on nothing 28, on another thing: kerb 21, on another thing: logo 4, on another thing: white dash 2, on another thing: yellow dash 2
+      of the 513 on one of them, it is the: topmost 12.5, lowest 62.2, leftmost 11.3, rightmost 13.3, first in reading order 13.3, nearest the picture middle 14.0, nearest the chicken 4.1, colour inside practice 93.0 (by chance 16.7)
+save3000 `yellow small even`: 600 frames, 6.0 fitting things | on one of them, within 2 pixels 200, none 124, on one of them, 2 to 7 pixels from its middle 123, on nothing 72, an image token (20 across or 26 down) from one of them 43, on another thing: kerb 19, on another thing: white dash 15, on another thing: logo 3
+      of the 323 on one of them, it is the: topmost 15.2, lowest 10.2, leftmost 22.0, rightmost 6.5, first in reading order 15.5, nearest the picture middle 16.1, nearest the chicken 17.0, colour inside practice 80.5 (by chance 16.7)
+save3000 `red small even`: 600 frames, 4.8 fitting things | on one of them, 2 to 7 pixels from its middle 320, on one of them, within 2 pixels 204, on another thing: score digit 34, an image token (20 across or 26 down) from one of them 19, on nothing 13, none 7, on another thing: logo 2, on another thing: white dash 1
+      of the 524 on one of them, it is the: topmost 99.4, lowest 0.4, leftmost 22.5, rightmost 12.8, first in reading order 76.7, nearest the picture middle 0.2, nearest the chicken 2.9, colour inside practice 99.8 (by chance 20.8)
+save3000 `green small even`: 593 frames, 2.0 fitting things | on one of them, 2 to 7 pixels from its middle 274, on one of them, within 2 pixels 229, none 34, an image token (20 across or 26 down) from one of them 18, on nothing 14, on another thing: chicken 12, on another thing: car, lane 9 10, on another thing: car, lane 2 1
+      of the 503 on one of them, it is the: topmost 11.3, lowest 88.7, leftmost 62.2, rightmost 39.2, first in reading order 11.3, nearest the picture middle 83.9, nearest the chicken 61.4, colour inside practice 100.0 (by chance 49.9)
+save3000 `blue small even`: 588 frames, 2.0 fitting things | on one of them, within 2 pixels 308, on one of them, 2 to 7 pixels from its middle 142, an image token (20 across or 26 down) from one of them 84, none 34, on nothing 12, on another thing: yellow dash 6, on another thing: chicken 2
+      of the 450 on one of them, it is the: topmost 82.0, lowest 17.8, leftmost 50.7, rightmost 51.1, first in reading order 81.6, nearest the picture middle 68.9, nearest the chicken 48.0, colour inside practice 99.8 (by chance 49.7)
+save3000 `orange small even`: 5 frames, 3.2 fitting things | on one of them, 2 to 7 pixels from its middle 3, on one of them, within 2 pixels 1, none 1
+      of the 4 on one of them, it is the: topmost 100.0, lowest 0.0, leftmost 75.0, rightmost 25.0, first in reading order 75.0, nearest the picture middle 0.0, nearest the chicken 25.0, colour inside practice 75.0 (by chance 31.2)
+save3000 `pink small even`: 1 frames, 2.0 fitting things | on another thing: score digit 1
+      of the 0 on one of them, it is the: topmost -, lowest -, leftmost -, rightmost -, first in reading order -, nearest the picture middle -, nearest the chicken -, colour inside practice - (by chance -)
+save3000 `yellow sprite small even`: 600 frames, 6.0 fitting things | none 495, on one of them, within 2 pixels 61, on one of them, 2 to 7 pixels from its middle 27, on nothing 11, on another thing: white dash 3, an image token (20 across or 26 down) from one of them 3
+      of the 88 on one of them, it is the: topmost 34.1, lowest 0.0, leftmost 12.5, rightmost 23.9, first in reading order 35.2, nearest the picture middle 9.1, nearest the chicken 28.4, colour inside practice 30.7 (by chance 17.0)
+save3000 `red sprite small even`: 600 frames, 4.8 fitting things | none 573, on one of them, within 2 pixels 24, on one of them, 2 to 7 pixels from its middle 2, on another thing: white dash 1
+      of the 26 on one of them, it is the: topmost 0.0, lowest 92.3, leftmost 42.3, rightmost 0.0, first in reading order 0.0, nearest the picture middle 57.7, nearest the chicken 73.1, colour inside practice 100.0 (by chance 21.8)
+save3000 `green sprite small even`: 593 frames, 2.0 fitting things | none 441, on one of them, within 2 pixels 137, on one of them, 2 to 7 pixels from its middle 10, on another thing: car, lane 9 4, on another thing: car, lane 2 1
+      of the 147 on one of them, it is the: topmost 99.3, lowest 0.7, leftmost 73.5, rightmost 26.5, first in reading order 99.3, nearest the picture middle 3.4, nearest the chicken 37.4, colour inside practice 100.0 (by chance 50.0)
+save3000 `blue sprite small even`: 588 frames, 2.0 fitting things | on one of them, within 2 pixels 240, on one of them, 2 to 7 pixels from its middle 161, none 118, an image token (20 across or 26 down) from one of them 44, on nothing 18, on another thing: yellow dash 6, on another thing: chicken 1
+      of the 401 on one of them, it is the: topmost 91.3, lowest 7.7, leftmost 50.6, rightmost 51.6, first in reading order 91.3, nearest the picture middle 73.3, nearest the chicken 47.1, colour inside practice 99.8 (by chance 49.8)
+save3000 `orange sprite small even`: 5 frames, 3.2 fitting things | none 5
+      of the 0 on one of them, it is the: topmost -, lowest -, leftmost -, rightmost -, first in reading order -, nearest the picture middle -, nearest the chicken -, colour inside practice - (by chance -)
+save3000 `purple small even`: 2 frames, 2.0 fitting things | on one of them, within 2 pixels 1, on another thing: score digit 1
+      of the 1 on one of them, it is the: topmost 100.0, lowest 100.0, leftmost 100.0, rightmost 0.0, first in reading order 100.0, nearest the picture middle 100.0, nearest the chicken 100.0, colour inside practice 100.0 (by chance 50.0)
+
+== 7. Descriptions that fit nothing: every frame in which no thing fits the words (the score's digits change colour in a few frames)
+look3000 `pink small even`: none 96.7% of 599 | else car, lane 7 7, nothing 7, score digit 6
+save3000 `pink small even`: none 78.5% of 599 | else score digit 110, nothing 10, car, lane 7 9
+look3000 `purple small even`: none 55.4% of 598 | else car, lane 4 218, car, lane 6 32, nothing 11, yellow dash 6
+save3000 `purple small even`: none 45.0% of 598 | else car, lane 4 239, car, lane 6 50, nothing 31, yellow dash 7, score digit 1, white dash 1
+look3000 `white small even`: none 100.0% of 600 | else 
+save3000 `white small even`: none 100.0% of 600 | else 
+
+== 8. By lane and speed: every car asked by its colour words (without a shape word), whole in view. twins: other things that fit the same words
+lane | pixels a frame | words | inside practice | twins a frame | look3000: on its car, within 1, within 2 | save3000: on its car, within 1, within 2
+0 | -0.20 | `red small even` | yes | 3.8 | 2.0, 0.0, 0.2 | 1.3, 0.0, 0.4
+1 | -0.25 | `yellow small even` | no | 5.0 | 0.0, 0.0, 0.0 | 6.2, 2.0, 4.6
+1 | -0.25 | `green small even` | no | 1.0 | 1.3, 0.0, 0.9 | 8.7, 1.3, 6.6
+2 | -0.33 | `yellow small even` | no | 5.0 | 0.2, 0.0, 0.2 | 3.1, 0.4, 2.0
+3 | -0.50 | `red small even` | yes | 3.8 | 0.2, 0.2, 0.2 | 0.0, 0.0, 0.0
+4 | -1.00 | `blue small even` | no | 1.0 | 75.8, 29.7, 36.1 | 65.1, 31.7, 42.0
+5 | +1.00 | `orange small even` | yes | 0.0 | 2.6, 1.1, 2.0 | 0.0, 0.0, 0.0
+6 | +0.50 | `blue small even` | no | 1.0 | 5.3, 1.1, 4.4 | 14.0, 2.9, 12.9
+7 | +0.33 | `red small even` | yes | 3.8 | 0.6, 0.0, 0.2 | 0.4, 0.2, 0.4
+8 | +0.25 | `yellow small even` | no | 5.0 | 0.0, 0.0, 0.0 | 1.3, 0.0, 0.0
+8 | +0.25 | `green small even` | no | 1.0 | 72.4, 0.5, 32.8 | 81.4, 22.6, 33.9
+9 | +0.20 | `yellow small even` | yes | 5.0 | 1.6, 0.0, 0.9 | 21.6, 0.7, 11.6
+mean of the ten lanes (lanes 1 and 8 by `green`): look3000: on its car 16.2, within 1 pixel 3.3, within 2 pixels 7.8 | save3000: on its car 19.6, within 1 pixel 6.0, within 2 pixels 11.0
+look3000: a car cut by the picture's edge or partly hidden, the only car that fits: 138 answers, on it 29.0%, none 50.0%
+save3000: a car cut by the picture's edge or partly hidden, the only car that fits: 138 answers, on it 15.2%, none 55.1%
+
+== 10. Row 3, how exact a reading is once it stands on a thing that fits the words: every such answer of every description; pixels from the thing's middle (the middle of its box, as in practice)
+look3000 every thing: 3460 answers, within 1 / 2 pixels 22.4 / 50.1%; across within 1 / 2: 64.5 / 84.1, down within 1 / 2: 30.7 / 55.8; signed error, middle one: across 0.25, down -1.02; down error, most common (rounded): -2 1333, 1 527, 0 525, 3 413
+look3000 cars, whole in view: 1599 answers, within 1 / 2 pixels 22.1 / 54.7%; across within 1 / 2: 75.5 / 93.2, down within 1 / 2: 27.5 / 57.2; signed error, middle one: across 0.25, down 0.8; down error, most common (rounded): -2 440, 3 395, 1 295, 0 175
+look3000 cars cut by the edge or partly hidden: 101 answers, within 1 / 2 pixels 21.8 / 54.5%; across within 1 / 2: 60.4 / 88.1, down within 1 / 2: 31.7 / 60.4; signed error, middle one: across 0.75, down -0.11; down error, most common (rounded): 0 25, -1 18, 3 17, -2 13
+look3000 own chicken: 79 answers, within 1 / 2 pixels 20.3 / 67.1%; across within 1 / 2: 55.7 / 89.9, down within 1 / 2: 26.6 / 73.4; signed error, middle one: across 0.25, down -1.05; down error, most common (rounded): -1 16, -2 15, 0 14, 2 12
+look3000 other chicken: 632 answers, within 1 / 2 pixels 26.9 / 70.6%; across within 1 / 2: 62.3 / 89.6, down within 1 / 2: 41.5 / 77.8; signed error, middle one: across 0.25, down -1.67; down error, most common (rounded): 0 262, -2 232, -4 101, -3 29
+look3000 score digits: 1049 answers, within 1 / 2 pixels 20.3 / 29.0%; across within 1 / 2: 50.0 / 66.2, down within 1 / 2: 29.3 / 38.5; signed error, middle one: across -0.75, down -2.11; down error, most common (rounded): -2 633, 1 212, -1 143, 0 49
+look3000 car of lane 0 (rows 27 to 36): 59 answers, within 1 / 2 pixels 16.9 / 39.0%; across within 1 / 2: 54.2 / 81.4, down within 1 / 2: 30.5 / 42.4; signed error, middle one: across -0.25, down -2.8; down error, most common (rounded): -3 20, 0 18, -5 13, -1 4
+look3000 car of lane 1 (rows 43 to 52): 234 answers, within 1 / 2 pixels 16.7 / 95.3%; across within 1 / 2: 80.8 / 96.2, down within 1 / 2: 19.7 / 98.7; signed error, middle one: across 0.25, down 1.55; down error, most common (rounded): 2 121, 0 46, -1 33, -2 31
+look3000 car of lane 4 (rows 91 to 100): 702 answers, within 1 / 2 pixels 32.3 / 40.6%; across within 1 / 2: 76.5 / 92.5, down within 1 / 2: 36.2 / 41.0; signed error, middle one: across 0.25, down 2.77; down error, most common (rounded): 3 392, 1 277, 2 13, 0 11
+look3000 car of lane 5 (rows 107 to 116): 90 answers, within 1 / 2 pixels 30.0 / 73.3%; across within 1 / 2: 64.4 / 92.2, down within 1 / 2: 47.8 / 78.9; signed error, middle one: across 0.25, down -1.42; down error, most common (rounded): 0 39, -1 27, -4 10, -3 7
+look3000 car of lane 6 (rows 123 to 132): 91 answers, within 1 / 2 pixels 42.9 / 86.8%; across within 1 / 2: 79.1 / 93.4, down within 1 / 2: 57.1 / 93.4; signed error, middle one: across -0.25, down 0.3; down error, most common (rounded): 0 49, -2 20, -1 16, 1 3
+look3000 car of lane 8 (rows 155 to 164): 397 answers, within 1 / 2 pixels 0.8 / 45.3%; across within 1 / 2: 76.3 / 95.7, down within 1 / 2: 3.0 / 48.9; signed error, middle one: across 0.25, down -2.17; down error, most common (rounded): -2 385, 0 10, -1 2
+save3000 every thing: 3588 answers, within 1 / 2 pixels 29.2 / 52.5%; across within 1 / 2: 66.2 / 82.7, down within 1 / 2: 40.4 / 58.6; signed error, middle one: across -0.25, down -0.36; down error, most common (rounded): -2 1270, 1 821, 0 668, 3 278
+save3000 cars, whole in view: 1794 answers, within 1 / 2 pixels 35.4 / 61.4%; across within 1 / 2: 78.7 / 93.2, down within 1 / 2: 42.1 / 63.9; signed error, middle one: across 0.25, down 0.8; down error, most common (rounded): 1 497, -2 360, 0 314, 3 263
+save3000 cars cut by the edge or partly hidden: 90 answers, within 1 / 2 pixels 24.4 / 74.4%; across within 1 / 2: 52.2 / 92.2, down within 1 / 2: 38.9 / 81.1; signed error, middle one: across 0.75, down -0.36; down error, most common (rounded): -1 22, 1 18, 0 15, -2 11
+save3000 own chicken: 280 answers, within 1 / 2 pixels 31.1 / 73.9%; across within 1 / 2: 52.1 / 85.4, down within 1 / 2: 52.1 / 82.5; signed error, middle one: across -0.75, down -0.36; down error, most common (rounded): 0 91, -1 62, 1 37, -2 34
+save3000 other chicken: 333 answers, within 1 / 2 pixels 48.9 / 90.1%; across within 1 / 2: 69.7 / 91.3, down within 1 / 2: 66.7 / 98.2; signed error, middle one: across 0.25, down -0.36; down error, most common (rounded): 0 222, -2 105, -4 4, -6 1
+save3000 score digits: 1091 answers, within 1 / 2 pixels 13.0 / 18.9%; across within 1 / 2: 49.3 / 61.4, down within 1 / 2: 26.9 / 29.7; signed error, middle one: across -0.75, down -2.11; down error, most common (rounded): -2 760, 1 269, -1 29, 0 26
+save3000 car of lane 1 (rows 43 to 52): 286 answers, within 1 / 2 pixels 47.9 / 83.6%; across within 1 / 2: 72.7 / 90.9, down within 1 / 2: 62.2 / 88.5; signed error, middle one: across 0.25, down 0.23; down error, most common (rounded): 0 150, 2 59, 1 28, -2 20
+save3000 car of lane 2 (rows 59 to 68): 40 answers, within 1 / 2 pixels 17.5 / 67.5%; across within 1 / 2: 42.5 / 77.5, down within 1 / 2: 40.0 / 77.5; signed error, middle one: across 0.25, down 0.64; down error, most common (rounded): 1 14, -2 8, -5 4, 2 4
+save3000 car of lane 4 (rows 91 to 100): 716 answers, within 1 / 2 pixels 44.0 / 60.8%; across within 1 / 2: 86.6 / 95.0, down within 1 / 2: 48.2 / 61.7; signed error, middle one: across 0.25, down 1.45; down error, most common (rounded): 1 432, 3 212, 2 43, 4 19
+save3000 car of lane 6 (rows 123 to 132): 103 answers, within 1 / 2 pixels 27.2 / 91.3%; across within 1 / 2: 77.7 / 91.3, down within 1 / 2: 32.0 / 100.0; signed error, middle one: across -0.25, down -1.02; down error, most common (rounded): -2 35, -1 35, 0 30, 1 3
+save3000 car of lane 7 (rows 139 to 148): 26 answers, within 1 / 2 pixels 65.4 / 100.0%; across within 1 / 2: 65.4 / 100.0, down within 1 / 2: 100.0 / 100.0; signed error, middle one: across -0.25, down 0.7; down error, most common (rounded): 1 15, 0 8, -1 3
+save3000 car of lane 8 (rows 155 to 164): 454 answers, within 1 / 2 pixels 27.3 / 41.0%; across within 1 / 2: 81.9 / 95.4, down within 1 / 2: 30.8 / 41.9; signed error, middle one: across -0.25, down -2.17; down error, most common (rounded): -2 293, 0 108, -1 32, 3 12
+save3000 car of lane 9 (rows 171 to 180): 152 answers, within 1 / 2 pixels 3.3 / 56.6%; across within 1 / 2: 61.8 / 88.2, down within 1 / 2: 5.9 / 59.2; signed error, middle one: across -0.25, down 1.52; down error, most common (rounded): 2 76, 3 36, 4 17, 0 8
+
+== 9. For the next design, from the frames alone: what parts a wanted thing from its twins (the other things that fit the same plain words, nearest word | inside practice only)
+The own chicken, `yellow small even` (nearest word): 600 wanted things, 3003 twins (5.0 each), 0 have none
+      which band of 16 columns: parts 2760 of 3003 twins (91.9%), leaves the wanted thing alone in 395 of 600 (65.8%)
+      which lane (a band of 16 rows): parts 2706 of 3003 twins (90.1%), leaves the wanted thing alone in 303 of 600 (50.5%)
+      left or right half of the picture: parts 1810 of 3003 twins (60.3%), leaves the wanted thing alone in 10 of 600 (1.7%)
+      moving or not (8 frames): parts 1121 of 3003 twins (37.3%), leaves the wanted thing alone in 0 of 600 (0.0%)
+      colour word (nearest): parts 0 of 3003 twins (0.0%), leaves the wanted thing alone in 0 of 600 (0.0%)
+The own chicken, `yellow small even` (inside practice only): 600 wanted things, 1198 twins (2.0 each), 0 have none
+      which band of 16 columns: parts 1148 of 1198 twins (95.8%), leaves the wanted thing alone in 550 of 600 (91.7%)
+      which lane (a band of 16 rows): parts 1041 of 1198 twins (86.9%), leaves the wanted thing alone in 443 of 600 (73.8%)
+      left or right half of the picture: parts 907 of 1198 twins (75.7%), leaves the wanted thing alone in 309 of 600 (51.5%)
+      moving or not (8 frames): parts 618 of 1198 twins (51.6%), leaves the wanted thing alone in 22 of 600 (3.7%)
+      colour word (nearest): parts 0 of 1198 twins (0.0%), leaves the wanted thing alone in 0 of 600 (0.0%)
+Every car, `small` (the program's word) (nearest word): 5961 wanted things, 79861 twins (13.4 each), 0 have none
+      which lane (a band of 16 rows): parts 79330 of 79861 twins (99.3%), leaves the wanted thing alone in 5430 of 5961 (91.1%)
+      which band of 16 columns: parts 72356 of 79861 twins (90.6%), leaves the wanted thing alone in 1563 of 5961 (26.2%)
+      colour word (nearest): parts 58929 of 79861 twins (73.8%), leaves the wanted thing alone in 606 of 5961 (10.2%)
+      left of, over or right of the chicken: parts 43126 of 79861 twins (54.0%), leaves the wanted thing alone in 137 of 5961 (2.3%)
+      left or right half of the picture: parts 42488 of 79861 twins (53.2%), leaves the wanted thing alone in 0 of 5961 (0.0%)
+      above, level with or below the chicken: parts 38083 of 79861 twins (47.7%), leaves the wanted thing alone in 473 of 5961 (7.9%)
+      moving or not (8 frames): parts 21832 of 79861 twins (27.3%), leaves the wanted thing alone in 0 of 5961 (0.0%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 3314 and is then the one picked in 564
+Every car, `small even` (nearest word): 5961 wanted things, 76651 twins (12.9 each), 0 have none
+      which lane (a band of 16 rows): parts 76120 of 76651 twins (99.3%), leaves the wanted thing alone in 5430 of 5961 (91.1%)
+      which band of 16 columns: parts 69471 of 76651 twins (90.6%), leaves the wanted thing alone in 1598 of 5961 (26.8%)
+      colour word (nearest): parts 56659 of 76651 twins (73.9%), leaves the wanted thing alone in 606 of 5961 (10.2%)
+      left or right half of the picture: parts 40867 of 76651 twins (53.3%), leaves the wanted thing alone in 0 of 5961 (0.0%)
+      left of, over or right of the chicken: parts 40445 of 76651 twins (52.8%), leaves the wanted thing alone in 163 of 5961 (2.7%)
+      above, level with or below the chicken: parts 36689 of 76651 twins (47.9%), leaves the wanted thing alone in 473 of 5961 (7.9%)
+      moving or not (8 frames): parts 21090 of 76651 twins (27.5%), leaves the wanted thing alone in 0 of 5961 (0.0%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 3314 and is then the one picked in 564
+Every car, by its colour words `<colour> small even` (nearest word): 5961 wanted things, 15217 twins (2.6 each), 612 have none
+      which lane (a band of 16 rows): parts 15076 of 15217 twins (99.1%), leaves the wanted thing alone in 5820 of 5961 (97.6%)
+      which band of 16 columns: parts 13838 of 15217 twins (90.9%), leaves the wanted thing alone in 4788 of 5961 (80.3%)
+      left of, over or right of the chicken: parts 8389 of 15217 twins (55.1%), leaves the wanted thing alone in 2560 of 5961 (42.9%)
+      left or right half of the picture: parts 8051 of 15217 twins (52.9%), leaves the wanted thing alone in 2327 of 5961 (39.0%)
+      above, level with or below the chicken: parts 7771 of 15217 twins (51.1%), leaves the wanted thing alone in 2250 of 5961 (37.7%)
+      moving or not (8 frames): parts 5247 of 15217 twins (34.5%), leaves the wanted thing alone in 734 of 5961 (12.3%)
+      colour word (nearest): parts 18 of 15217 twins (0.1%), leaves the wanted thing alone in 613 of 5961 (10.3%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 3314 and is then the one picked in 2147
+Every car, by its colour words `<colour> small even` (inside practice only): 5961 wanted things, 9823 twins (1.6 each), 2968 have none
+      which lane (a band of 16 rows): parts 9682 of 9823 twins (98.6%), leaves the wanted thing alone in 5820 of 5961 (97.6%)
+      which band of 16 columns: parts 8933 of 9823 twins (90.9%), leaves the wanted thing alone in 5181 of 5961 (86.9%)
+      left of, over or right of the chicken: parts 5538 of 9823 twins (56.4%), leaves the wanted thing alone in 3617 of 5961 (60.7%)
+      above, level with or below the chicken: parts 5081 of 9823 twins (51.7%), leaves the wanted thing alone in 3940 of 5961 (66.1%)
+      moving or not (8 frames): parts 4877 of 9823 twins (49.6%), leaves the wanted thing alone in 3133 of 5961 (52.6%)
+      left or right half of the picture: parts 4876 of 9823 twins (49.6%), leaves the wanted thing alone in 3015 of 5961 (50.6%)
+      colour word (nearest): parts 10 of 9823 twins (0.1%), leaves the wanted thing alone in 2972 of 5961 (49.9%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 3314 and is then the one picked in 2623
+The car of the next lane ahead of the chicken, `small` (nearest word): 564 wanted things, 7557 twins (13.4 each), 0 have none
+      which lane (a band of 16 rows): parts 7541 of 7557 twins (99.8%), leaves the wanted thing alone in 548 of 564 (97.2%)
+      which band of 16 columns: parts 6787 of 7557 twins (89.8%), leaves the wanted thing alone in 126 of 564 (22.3%)
+      colour word (nearest): parts 5515 of 7557 twins (73.0%), leaves the wanted thing alone in 51 of 564 (9.0%)
+      left of, over or right of the chicken: parts 4527 of 7557 twins (59.9%), leaves the wanted thing alone in 13 of 564 (2.3%)
+      left or right half of the picture: parts 4001 of 7557 twins (52.9%), leaves the wanted thing alone in 0 of 564 (0.0%)
+      above, level with or below the chicken: parts 3421 of 7557 twins (45.3%), leaves the wanted thing alone in 0 of 564 (0.0%)
+      moving or not (8 frames): parts 2041 of 7557 twins (27.0%), leaves the wanted thing alone in 0 of 564 (0.0%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 564 and is then the one picked in 564
+The car of the next lane ahead, by its colour words (nearest word): 564 wanted things, 1458 twins (2.6 each), 52 have none
+      which lane (a band of 16 rows): parts 1442 of 1458 twins (98.9%), leaves the wanted thing alone in 548 of 564 (97.2%)
+      which band of 16 columns: parts 1325 of 1458 twins (90.9%), leaves the wanted thing alone in 450 of 564 (79.8%)
+      left of, over or right of the chicken: parts 885 of 1458 twins (60.7%), leaves the wanted thing alone in 269 of 564 (47.7%)
+      left or right half of the picture: parts 780 of 1458 twins (53.5%), leaves the wanted thing alone in 235 of 564 (41.7%)
+      above, level with or below the chicken: parts 632 of 1458 twins (43.3%), leaves the wanted thing alone in 168 of 564 (29.8%)
+      moving or not (8 frames): parts 498 of 1458 twins (34.2%), leaves the wanted thing alone in 66 of 564 (11.7%)
+      colour word (nearest): parts 0 of 1458 twins (0.0%), leaves the wanted thing alone in 52 of 564 (9.2%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 564 and is then the one picked in 564
+The car of the next lane ahead, by its colour words (inside practice only): 564 wanted things, 866 twins (1.5 each), 287 have none
+      which lane (a band of 16 rows): parts 850 of 866 twins (98.2%), leaves the wanted thing alone in 548 of 564 (97.2%)
+      which band of 16 columns: parts 775 of 866 twins (89.5%), leaves the wanted thing alone in 480 of 564 (85.1%)
+      left of, over or right of the chicken: parts 544 of 866 twins (62.8%), leaves the wanted thing alone in 368 of 564 (65.2%)
+      above, level with or below the chicken: parts 460 of 866 twins (53.1%), leaves the wanted thing alone in 424 of 564 (75.2%)
+      moving or not (8 frames): parts 457 of 866 twins (52.8%), leaves the wanted thing alone in 328 of 564 (58.2%)
+      left or right half of the picture: parts 428 of 866 twins (49.4%), leaves the wanted thing alone in 288 of 564 (51.1%)
+      colour word (nearest): parts 0 of 866 twins (0.0%), leaves the wanted thing alone in 287 of 564 (50.9%)
+      nearest ahead of the chicken (the lowest fitting thing above it): the wanted thing is ahead in 564 and is then the one picked in 564
+the chicken: on the bottom kerb in 63 of 600 frames, above the road in 10, a car level with it (same rows) in 512, a car over its columns in 388; the next car ahead is left / over / right of it: right 315, left 125, over 124
+things a frame: 14 334, 15 251, 13 14, 12 1; score digits a frame: 2 326, 3 274; cars cut by the edge or partly hidden: 500 of 5961; cars that did not move in 8 frames: 162

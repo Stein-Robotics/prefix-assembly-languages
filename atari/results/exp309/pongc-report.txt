@@ -1,0 +1,27 @@
+games 12 decisions 24000 points for / against 15 14 share 51.7 of all points (no verdict)
+all: 24000 button as from its own digits 98.50, page whole 96.0, button as from the true digits 68.5, no legal button 178, saved cells right 99.25
+ball there: 23066 button as from its own digits 98.44, page whole 95.8, button as from the true digits 67.3, no legal button 178, saved cells right 99.22
+no ball: 934 button as from its own digits 100.00, page whole 99.6, button as from the true digits 100.0, no legal button 0, saved cells right 100.00
+button by game [98.5, 98.6, 99.2, 98.6, 98.5, 98.5, 98.2, 98.5, 98.2, 98.4, 97.8, 99.1] mean 98.5 se 0.11
+ball  23066 within 2 pixels 96.0 none 0.07 2 to 8 3.8 farther than 8 0.14
+   by game se 0.3
+pad  24000 within 2 pixels 92.2 none 0.04 2 to 8 6.7 farther than 8 0.98
+   by game se 0.31
+pad whole 22453 within 2 pixels 92.8 none 0.0 2 to 8 7.2 farther than 8 0.05
+pad partly hidden 1547 within 2 pixels 84.6 none 0.65 2 to 8 0.4 farther than 8 14.41
+no ball: 934 answered none 100.0
+pages with a slip 964 wrong buttons 360 tokens a page, median and most 1135 1153
+  row 59 add over room t | pages 254 wrong buttons 16 | place, median 799 | [((' u', ' v'), 159), ((' I', ' X'), 65)]
+  row 10 add there there was1 | pages 174 wrong buttons 168 | place, median 237 | [((' none', '3'), 40), ((' none', ' k'), 26)]
+  row 57 times room room 2 | pages 171 wrong buttons 0 | place, median 776 | [((' w', ' y'), 171)]
+  row 85 add t err -2 | pages 160 wrong buttons 160 | place, median 1085 | [((' Y', ' yes'), 160)]
+  row 11 add there there pwas1 | pages 79 wrong buttons 0 | place, median 261 | [((' winter', ' friend'), 75), ((' none', '3'), 4)]
+  row 31 times lead lead 2 | pages 32 wrong buttons 12 | place, median 483 | [((' v', ' u'), 20), ((' v', ' d'), 12)]
+  row 52 add t1 t 7 | pages 21 wrong buttons 0 | place, median 695 | [((' Z', ' z'), 19), ((' Y', ' y'), 2)]
+  row 43 times top top 2 | pages 20 wrong buttons 0 | place, median 615 | [((' v', ' u'), 18), ((' v', ' t'), 2)]
+  row 71 add err err shift | pages 14 wrong buttons 0 | place, median 934 | [((' m', '8'), 7), ((' n', ' o'), 3)]
+  row 44 add over top shift | pages 12 wrong buttons 0 | place, median 622 | [((' z', ' @'), 12)]
+  row 32 add t lead -20 | pages 8 wrong buttons 0 | place, median 496 | [((' t', ' u'), 8)]
+  row 4 take bx1 1 | pages 6 wrong buttons 1 | place, median 201 | [(('6', '7'), 6)]
+first slips by place on the page [(0, 2), (200, 261), (400, 41), (600, 480), (800, 19), (1000, 161)]
+digits lost to other words of the vocabulary 0 looks answered 48000
