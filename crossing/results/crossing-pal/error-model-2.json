@@ -1,0 +1,2023 @@
+{
+ "rows": {
+  "about": "strays only, first 350 tokens",
+  "by_kind": {
+   "set": {
+    "small": {
+     "run": 933685,
+     "wrong": 0,
+     "writes": {}
+    },
+    "none": {
+     "run": 4125,
+     "wrong": 0,
+     "writes": {}
+    },
+    "large": {
+     "run": 5476,
+     "wrong": 0,
+     "writes": {
+      "value": 117
+     }
+    }
+   },
+   "look": {
+    "small": {
+     "run": 1039699,
+     "wrong": 0,
+     "writes": {
+      "end of line": 45
+     }
+    }
+   },
+   "digit": {
+    "small": {
+     "run": 3005537,
+     "wrong": 7,
+     "writes": {
+      "value": 142
+     }
+    },
+    "none": {
+     "run": 101474,
+     "wrong": 0,
+     "writes": {}
+    }
+   },
+   "add": {
+    "small": {
+     "run": 3412452,
+     "wrong": 1,
+     "writes": {
+      "value": 560,
+      "name": 136
+     }
+    },
+    "none": {
+     "run": 160520,
+     "wrong": 5,
+     "writes": {
+      "number for none": 2858
+     }
+    },
+    "large": {
+     "run": 1194946,
+     "wrong": 0,
+     "writes": {
+      "value": 5730,
+      "no number": 2501,
+      "name": 1455,
+      "operation": 58
+     }
+    }
+   },
+   "jump": {
+    "small": {
+     "run": 970387,
+     "wrong": 0,
+     "writes": {
+      "value": 15
+     }
+    },
+    "none": {
+     "run": 64123,
+     "wrong": 0,
+     "writes": {}
+    },
+    "large": {
+     "run": 400604,
+     "wrong": 0,
+     "writes": {}
+    }
+   },
+   "flip": {
+    "none": {
+     "run": 3353,
+     "wrong": 0,
+     "writes": {}
+    },
+    "small": {
+     "run": 1059557,
+     "wrong": 0,
+     "writes": {
+      "value": 81
+     }
+    },
+    "large": {
+     "run": 38224,
+     "wrong": 0,
+     "writes": {}
+    }
+   },
+   "size": {
+    "none": {
+     "run": 3234,
+     "wrong": 0,
+     "writes": {}
+    },
+    "small": {
+     "run": 20143,
+     "wrong": 0,
+     "writes": {}
+    },
+    "large": {
+     "run": 33711,
+     "wrong": 0,
+     "writes": {}
+    }
+   },
+   "save": {
+    "small": {
+     "run": 69385,
+     "wrong": 0,
+     "writes": {
+      "value": 19
+     }
+    },
+    "none": {
+     "run": 56086,
+     "wrong": 0,
+     "writes": {
+      "number for none": 3
+     }
+    },
+    "large": {
+     "run": 84,
+     "wrong": 0,
+     "writes": {
+      "value": 2
+     }
+    }
+   },
+   "times": {
+    "small": {
+     "run": 609305,
+     "wrong": 0,
+     "writes": {
+      "value": 4
+     }
+    },
+    "large": {
+     "run": 114908,
+     "wrong": 0,
+     "writes": {
+      "value": 4341,
+      "no number": 271,
+      "no operation": 2
+     }
+    },
+    "none": {
+     "run": 716,
+     "wrong": 0,
+     "writes": {}
+    }
+   },
+   "quarter": {
+    "large": {
+     "run": 29621,
+     "wrong": 0,
+     "writes": {}
+    },
+    "small": {
+     "run": 41123,
+     "wrong": 0,
+     "writes": {}
+    }
+   }
+  },
+  "strays": [
+   {
+    "kind": "add",
+    "numbers": "large",
+    "place": "0 to 150",
+    "run": 171721,
+    "wrong": 0,
+    "upper_in_a_million": 17.445
+   },
+   {
+    "kind": "add",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 1023225,
+    "wrong": 0,
+    "upper_in_a_million": 2.928
+   },
+   {
+    "kind": "add",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 1840330,
+    "wrong": 0,
+    "upper_in_a_million": 1.628
+   },
+   {
+    "kind": "add",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 2857754,
+    "wrong": 14,
+    "upper_in_a_million": 7.659
+   },
+   {
+    "kind": "add",
+    "numbers": "large",
+    "place": "1000 to the end",
+    "run": 514268,
+    "wrong": 11,
+    "upper_in_a_million": 35.405
+   },
+   {
+    "kind": "add",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 23219,
+    "wrong": 0,
+    "upper_in_a_million": 129.021
+   },
+   {
+    "kind": "add",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 137301,
+    "wrong": 5,
+    "upper_in_a_million": 76.569
+   },
+   {
+    "kind": "add",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 32998,
+    "wrong": 0,
+    "upper_in_a_million": 90.785
+   },
+   {
+    "kind": "add",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 24232,
+    "wrong": 0,
+    "upper_in_a_million": 123.627
+   },
+   {
+    "kind": "add",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 588177,
+    "wrong": 0,
+    "upper_in_a_million": 5.093
+   },
+   {
+    "kind": "add",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 2824275,
+    "wrong": 1,
+    "upper_in_a_million": 1.68
+   },
+   {
+    "kind": "add",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 3320810,
+    "wrong": 3,
+    "upper_in_a_million": 2.335
+   },
+   {
+    "kind": "add",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 4577047,
+    "wrong": 0,
+    "upper_in_a_million": 0.655
+   },
+   {
+    "kind": "add",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 616593,
+    "wrong": 0,
+    "upper_in_a_million": 4.859
+   },
+   {
+    "kind": "digit",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 16852,
+    "wrong": 0,
+    "upper_in_a_million": 177.767
+   },
+   {
+    "kind": "digit",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 84622,
+    "wrong": 0,
+    "upper_in_a_million": 35.401
+   },
+   {
+    "kind": "digit",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 5736,
+    "wrong": 0,
+    "upper_in_a_million": 522.269
+   },
+   {
+    "kind": "digit",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 22304,
+    "wrong": 0,
+    "upper_in_a_million": 134.314
+   },
+   {
+    "kind": "digit",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 931296,
+    "wrong": 1,
+    "upper_in_a_million": 5.094
+   },
+   {
+    "kind": "digit",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 2074241,
+    "wrong": 6,
+    "upper_in_a_million": 5.709
+   },
+   {
+    "kind": "digit",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 10870,
+    "wrong": 0,
+    "upper_in_a_million": 275.596
+   },
+   {
+    "kind": "digit",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 66382,
+    "wrong": 0,
+    "upper_in_a_million": 45.129
+   },
+   {
+    "kind": "flip",
+    "numbers": "large",
+    "place": "0 to 150",
+    "run": 18930,
+    "wrong": 0,
+    "upper_in_a_million": 158.253
+   },
+   {
+    "kind": "flip",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 19294,
+    "wrong": 0,
+    "upper_in_a_million": 155.268
+   },
+   {
+    "kind": "flip",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 2,
+    "wrong": 0,
+    "upper_in_a_million": 1497866.137
+   },
+   {
+    "kind": "flip",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 329159,
+    "wrong": 0,
+    "upper_in_a_million": 9.101
+   },
+   {
+    "kind": "flip",
+    "numbers": "large",
+    "place": "1000 to the end",
+    "run": 2256,
+    "wrong": 0,
+    "upper_in_a_million": 1327.896
+   },
+   {
+    "kind": "flip",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 1550,
+    "wrong": 0,
+    "upper_in_a_million": 1932.73
+   },
+   {
+    "kind": "flip",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 1803,
+    "wrong": 0,
+    "upper_in_a_million": 1661.526
+   },
+   {
+    "kind": "flip",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 1004,
+    "wrong": 0,
+    "upper_in_a_million": 2983.797
+   },
+   {
+    "kind": "flip",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 455,
+    "wrong": 0,
+    "upper_in_a_million": 6584.027
+   },
+   {
+    "kind": "flip",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 3855,
+    "wrong": 0,
+    "upper_in_a_million": 777.103
+   },
+   {
+    "kind": "flip",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 1055702,
+    "wrong": 0,
+    "upper_in_a_million": 2.838
+   },
+   {
+    "kind": "flip",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 1023871,
+    "wrong": 0,
+    "upper_in_a_million": 2.926
+   },
+   {
+    "kind": "flip",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 3638038,
+    "wrong": 2,
+    "upper_in_a_million": 1.731
+   },
+   {
+    "kind": "flip",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 430919,
+    "wrong": 2,
+    "upper_in_a_million": 14.61
+   },
+   {
+    "kind": "jump",
+    "numbers": "large",
+    "place": "0 to 150",
+    "run": 77991,
+    "wrong": 0,
+    "upper_in_a_million": 38.411
+   },
+   {
+    "kind": "jump",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 322613,
+    "wrong": 0,
+    "upper_in_a_million": 9.286
+   },
+   {
+    "kind": "jump",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 875820,
+    "wrong": 0,
+    "upper_in_a_million": 3.42
+   },
+   {
+    "kind": "jump",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 907805,
+    "wrong": 0,
+    "upper_in_a_million": 3.3
+   },
+   {
+    "kind": "jump",
+    "numbers": "large",
+    "place": "1000 to the end",
+    "run": 263348,
+    "wrong": 0,
+    "upper_in_a_million": 11.376
+   },
+   {
+    "kind": "jump",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 17246,
+    "wrong": 0,
+    "upper_in_a_million": 173.706
+   },
+   {
+    "kind": "jump",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 46877,
+    "wrong": 0,
+    "upper_in_a_million": 63.906
+   },
+   {
+    "kind": "jump",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 19668,
+    "wrong": 0,
+    "upper_in_a_million": 152.315
+   },
+   {
+    "kind": "jump",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 22258,
+    "wrong": 0,
+    "upper_in_a_million": 134.591
+   },
+   {
+    "kind": "jump",
+    "numbers": "none",
+    "place": "1000 to the end",
+    "run": 10,
+    "wrong": 0,
+    "upper_in_a_million": 299573.227
+   },
+   {
+    "kind": "jump",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 393465,
+    "wrong": 0,
+    "upper_in_a_million": 7.614
+   },
+   {
+    "kind": "jump",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 576922,
+    "wrong": 0,
+    "upper_in_a_million": 5.193
+   },
+   {
+    "kind": "jump",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 1535301,
+    "wrong": 2,
+    "upper_in_a_million": 4.101
+   },
+   {
+    "kind": "jump",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 379625,
+    "wrong": 2,
+    "upper_in_a_million": 16.584
+   },
+   {
+    "kind": "jump",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 434186,
+    "wrong": 0,
+    "upper_in_a_million": 6.9
+   },
+   {
+    "kind": "look",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 1039699,
+    "wrong": 0,
+    "upper_in_a_million": 2.881
+   },
+   {
+    "kind": "look",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 40428,
+    "wrong": 0,
+    "upper_in_a_million": 74.1
+   },
+   {
+    "kind": "look",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 12218,
+    "wrong": 0,
+    "upper_in_a_million": 245.19
+   },
+   {
+    "kind": "quarter",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 29621,
+    "wrong": 0,
+    "upper_in_a_million": 101.135
+   },
+   {
+    "kind": "quarter",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 12358,
+    "wrong": 0,
+    "upper_in_a_million": 242.412
+   },
+   {
+    "kind": "quarter",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 41123,
+    "wrong": 0,
+    "upper_in_a_million": 72.848
+   },
+   {
+    "kind": "quarter",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 14238,
+    "wrong": 0,
+    "upper_in_a_million": 210.404
+   },
+   {
+    "kind": "save",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 84,
+    "wrong": 0,
+    "upper_in_a_million": 35663.479
+   },
+   {
+    "kind": "save",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 429,
+    "wrong": 0,
+    "upper_in_a_million": 6983.059
+   },
+   {
+    "kind": "save",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 122122,
+    "wrong": 0,
+    "upper_in_a_million": 24.531
+   },
+   {
+    "kind": "save",
+    "numbers": "large",
+    "place": "1000 to the end",
+    "run": 192,
+    "wrong": 2,
+    "upper_in_a_million": 32790.592
+   },
+   {
+    "kind": "save",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 56086,
+    "wrong": 0,
+    "upper_in_a_million": 53.413
+   },
+   {
+    "kind": "save",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 1469,
+    "wrong": 0,
+    "upper_in_a_million": 2039.3
+   },
+   {
+    "kind": "save",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 1242,
+    "wrong": 0,
+    "upper_in_a_million": 2412.023
+   },
+   {
+    "kind": "save",
+    "numbers": "none",
+    "place": "1000 to the end",
+    "run": 38,
+    "wrong": 0,
+    "upper_in_a_million": 78835.06
+   },
+   {
+    "kind": "save",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 69385,
+    "wrong": 0,
+    "upper_in_a_million": 43.176
+   },
+   {
+    "kind": "save",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 227619,
+    "wrong": 0,
+    "upper_in_a_million": 13.161
+   },
+   {
+    "kind": "save",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 277422,
+    "wrong": 3,
+    "upper_in_a_million": 27.949
+   },
+   {
+    "kind": "save",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 1754736,
+    "wrong": 6,
+    "upper_in_a_million": 6.749
+   },
+   {
+    "kind": "set",
+    "numbers": "large",
+    "place": "0 to 150",
+    "run": 4264,
+    "wrong": 0,
+    "upper_in_a_million": 702.564
+   },
+   {
+    "kind": "set",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 1212,
+    "wrong": 0,
+    "upper_in_a_million": 2471.726
+   },
+   {
+    "kind": "set",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 420881,
+    "wrong": 0,
+    "upper_in_a_million": 7.118
+   },
+   {
+    "kind": "set",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 52882,
+    "wrong": 5,
+    "upper_in_a_million": 198.802
+   },
+   {
+    "kind": "set",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 4119,
+    "wrong": 0,
+    "upper_in_a_million": 727.296
+   },
+   {
+    "kind": "set",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 6,
+    "wrong": 0,
+    "upper_in_a_million": 499288.712
+   },
+   {
+    "kind": "set",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 3632,
+    "wrong": 0,
+    "upper_in_a_million": 824.816
+   },
+   {
+    "kind": "set",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 3115,
+    "wrong": 0,
+    "upper_in_a_million": 961.712
+   },
+   {
+    "kind": "set",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 349798,
+    "wrong": 0,
+    "upper_in_a_million": 8.564
+   },
+   {
+    "kind": "set",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 583887,
+    "wrong": 0,
+    "upper_in_a_million": 5.131
+   },
+   {
+    "kind": "set",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 408794,
+    "wrong": 0,
+    "upper_in_a_million": 7.328
+   },
+   {
+    "kind": "set",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 965583,
+    "wrong": 0,
+    "upper_in_a_million": 3.103
+   },
+   {
+    "kind": "set",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 870577,
+    "wrong": 0,
+    "upper_in_a_million": 3.441
+   },
+   {
+    "kind": "size",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 33711,
+    "wrong": 0,
+    "upper_in_a_million": 88.865
+   },
+   {
+    "kind": "size",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 101374,
+    "wrong": 0,
+    "upper_in_a_million": 29.551
+   },
+   {
+    "kind": "size",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 72294,
+    "wrong": 0,
+    "upper_in_a_million": 41.438
+   },
+   {
+    "kind": "size",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 3234,
+    "wrong": 0,
+    "upper_in_a_million": 926.324
+   },
+   {
+    "kind": "size",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 6230,
+    "wrong": 0,
+    "upper_in_a_million": 480.856
+   },
+   {
+    "kind": "size",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 6254,
+    "wrong": 0,
+    "upper_in_a_million": 479.011
+   },
+   {
+    "kind": "size",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 20143,
+    "wrong": 0,
+    "upper_in_a_million": 148.723
+   },
+   {
+    "kind": "size",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 24586,
+    "wrong": 0,
+    "upper_in_a_million": 121.847
+   },
+   {
+    "kind": "size",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 29659,
+    "wrong": 0,
+    "upper_in_a_million": 101.006
+   },
+   {
+    "kind": "times",
+    "numbers": "large",
+    "place": "0 to 150",
+    "run": 32044,
+    "wrong": 0,
+    "upper_in_a_million": 93.488
+   },
+   {
+    "kind": "times",
+    "numbers": "large",
+    "place": "150 to 350",
+    "run": 82864,
+    "wrong": 0,
+    "upper_in_a_million": 36.152
+   },
+   {
+    "kind": "times",
+    "numbers": "large",
+    "place": "350 to 600",
+    "run": 1898599,
+    "wrong": 1,
+    "upper_in_a_million": 2.499
+   },
+   {
+    "kind": "times",
+    "numbers": "large",
+    "place": "600 to 1000",
+    "run": 1024793,
+    "wrong": 4,
+    "upper_in_a_million": 8.932
+   },
+   {
+    "kind": "times",
+    "numbers": "large",
+    "place": "1000 to the end",
+    "run": 2240,
+    "wrong": 0,
+    "upper_in_a_million": 1337.38
+   },
+   {
+    "kind": "times",
+    "numbers": "none",
+    "place": "0 to 150",
+    "run": 358,
+    "wrong": 0,
+    "upper_in_a_million": 8367.967
+   },
+   {
+    "kind": "times",
+    "numbers": "none",
+    "place": "150 to 350",
+    "run": 358,
+    "wrong": 0,
+    "upper_in_a_million": 8367.967
+   },
+   {
+    "kind": "times",
+    "numbers": "none",
+    "place": "350 to 600",
+    "run": 1004,
+    "wrong": 0,
+    "upper_in_a_million": 2983.797
+   },
+   {
+    "kind": "times",
+    "numbers": "none",
+    "place": "600 to 1000",
+    "run": 431,
+    "wrong": 0,
+    "upper_in_a_million": 6950.655
+   },
+   {
+    "kind": "times",
+    "numbers": "small",
+    "place": "0 to 150",
+    "run": 16268,
+    "wrong": 0,
+    "upper_in_a_million": 184.149
+   },
+   {
+    "kind": "times",
+    "numbers": "small",
+    "place": "150 to 350",
+    "run": 593037,
+    "wrong": 0,
+    "upper_in_a_million": 5.052
+   },
+   {
+    "kind": "times",
+    "numbers": "small",
+    "place": "350 to 600",
+    "run": 432527,
+    "wrong": 0,
+    "upper_in_a_million": 6.926
+   },
+   {
+    "kind": "times",
+    "numbers": "small",
+    "place": "600 to 1000",
+    "run": 1274907,
+    "wrong": 0,
+    "upper_in_a_million": 2.35
+   },
+   {
+    "kind": "times",
+    "numbers": "small",
+    "place": "1000 to the end",
+    "run": 424620,
+    "wrong": 0,
+    "upper_in_a_million": 7.055
+   }
+  ]
+ },
+ "arithmetic": {
+  "about": "exact, from CALC and g of scripts/exp310_page.py: a result that is not in the book becomes the nearest number that is, the smaller one if two are as near; a missing value (none) in, none out; a jump on none is not taken by jpos and taken by jnot",
+  "numbers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   14,
+   17,
+   20,
+   24,
+   29,
+   35,
+   42,
+   50,
+   60,
+   72,
+   86,
+   103,
+   124,
+   149,
+   179
+  ],
+  "results_from_0_to_30_that_change": {
+   "11": 10,
+   "13": 12,
+   "15": 14,
+   "16": 17,
+   "18": 17,
+   "19": 20,
+   "21": 20,
+   "22": 20,
+   "23": 24,
+   "25": 24,
+   "26": 24,
+   "27": 29,
+   "28": 29,
+   "30": 29
+  },
+  "counting_down_by_1_gets_stuck_at": [
+   17,
+   20,
+   24,
+   29,
+   35,
+   42,
+   50,
+   60,
+   72,
+   86,
+   103,
+   124,
+   149,
+   179
+  ]
+ },
+ "own": {
+  "about": "this game, the chosen names; not used by the derivation",
+  "cross-pal-eyespage": {
+   "program": "programs/designs/a.pal",
+   "pages": 4182,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 18549,
+    "jump": 35833,
+    "add": 19105,
+    "look": 4182,
+    "digit": 8364,
+    "save": 8364
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-eyeson": {
+   "program": "programs/designs/a.pal",
+   "pages": 984,
+   "pages_with_a_wrong_row": 1,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 5322,
+    "jump": 10230,
+    "add": 5963,
+    "look": 1837,
+    "digit": 2821,
+    "save": 1968
+   },
+   "rows_wrong": {
+    "digit": 1
+   },
+   "slips": [
+    [
+     "digit w1 1 right 1",
+     "6",
+     "7"
+    ]
+   ]
+  },
+  "cross-pal-eyes-e": {
+   "program": "programs/crossing.pal",
+   "pages": 4182,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 21512,
+    "jump": 18627,
+    "look": 4182,
+    "digit": 8364,
+    "save": 12546,
+    "add": 5479
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off": {
+   "program": "programs/crossing.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 14904,
+    "jump": 11718,
+    "look": 2304,
+    "digit": 4608,
+    "save": 8856,
+    "add": 3042
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-on": {
+   "program": "programs/crossing-permit.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 15011,
+    "jump": 12373,
+    "look": 2267,
+    "digit": 3410,
+    "add": 4179,
+    "save": 8856
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off-b": {
+   "program": "programs/designs/b.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 14580,
+    "jump": 23324,
+    "add": 12416,
+    "look": 2304,
+    "digit": 4608,
+    "save": 8856
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-try": {
+   "program": "programs/crossing.pal",
+   "pages": 80,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 401,
+    "jump": 284,
+    "look": 80,
+    "digit": 160,
+    "add": 43,
+    "save": 240
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off-c": {
+   "program": "programs/designs/c.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 7025,
+    "look": 4910,
+    "digit": 6868,
+    "jump": 12002,
+    "add": 5261
+   },
+   "rows_wrong": {},
+   "slips": []
+  }
+ },
+ "looks": {
+  "about": "answers of the look by what was truly there; made by scripts/crossing_pal_report.py model; lamp: [row of `look small`, row of `look tiny`, how many], rows as tens and units, null for none",
+  "files": [
+   "results/crossing-pal/cross-pal-eyespage.json",
+   "results/crossing-pal/cross-pal-readings.json",
+   "results/crossing-pal/cross-pal-eyeson.json"
+  ],
+  "lamp": {
+   "go": [
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     777
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     617
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     296
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     146
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     37
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     35
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     33
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     31
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     27
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     19
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     2
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      7
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     1
+    ]
+   ],
+   "stopping": [
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     263
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     126
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     116
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     32
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     24
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     16
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     6
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     5
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      7
+     ],
+     1
+    ]
+   ],
+   "walk": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     575
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     32
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     5
+    ]
+   ],
+   "clear": [
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     313
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     302
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     236
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     31
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     12
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     10
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     null,
+     4
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     2
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     2
+    ]
+   ]
+  },
+  "lamp_by_car": {
+   "clear, a car under the box": {
+    "row 19": 890,
+    "row 10": 14,
+    "row 9": 2
+   },
+   "clear, no car under the box": {
+    "row 9": 12
+   },
+   "go, a car under the box": {
+    "row 19": 518,
+    "row 9": 166,
+    "row 10": 60
+   },
+   "go, no car under the box": {
+    "row 9": 1291,
+    "row 10": 5
+   },
+   "stopping, a car under the box": {
+    "row 19": 183,
+    "row 9": 37,
+    "row 10": 29
+   },
+   "stopping, no car under the box": {
+    "row 9": 362,
+    "row 10": 1
+   },
+   "walk, a car under the box": {
+    "row 12": 447,
+    "row 11": 3
+   },
+   "walk, no car under the box": {
+    "row 12": 160,
+    "row 11": 2
+   }
+  },
+  "red read green": {
+   "lamp": {
+    "red": 141008,
+    "wrong": 0
+   },
+   "second lamp": {
+    "red": 3570,
+    "wrong": 0
+   },
+   "both": 0
+  },
+  "walker": {
+   "kerb": {
+    "n": 3954,
+    "off": 564,
+    "none": 1,
+    "rows": {
+     "62": 3235,
+     "50": 199,
+     "49": 187,
+     "61": 74,
+     "60": 72,
+     "59": 33,
+     "33": 32,
+     "56": 24,
+     "57": 21,
+     "55": 14,
+     "52": 10,
+     "42": 9
+    }
+   },
+   "road": {
+    "n": 1130,
+    "off": 1130,
+    "none": 0,
+    "rows": {
+     "50": 79,
+     "29": 75,
+     "25": 74,
+     "41": 71,
+     "32": 71,
+     "53": 70,
+     "47": 70,
+     "44": 70,
+     "38": 68,
+     "35": 68,
+     "22": 68,
+     "13": 66
+    }
+   }
+  },
+  "warden": {
+   "away, true tens 5": {
+    "tens 5": 48
+   },
+   "away, true tens 6": {
+    "tens 6": 331
+   },
+   "watching, true tens 3": {
+    "tens 3": 403
+   },
+   "watching, true tens 4": {
+    "tens 4": 59
+   },
+   "watching, true tens 5": {
+    "tens 5": 12
+   }
+  },
+  "by_condition": [
+   {
+    "condition": [
+     "clear",
+     "car",
+     "warden at the hut"
+    ],
+    "looks": 1218,
+    "wrong": 0,
+    "upper": 0.00246,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "clear",
+     "car",
+     "warden out"
+    ],
+    "looks": 2241,
+    "wrong": 0,
+    "upper": 0.001337,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "clear",
+     "no car",
+     "warden at the hut"
+    ],
+    "looks": 9,
+    "wrong": 0,
+    "upper": 0.332859,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "clear",
+     "no car",
+     "warden out"
+    ],
+    "looks": 19,
+    "wrong": 0,
+    "upper": 0.15767,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "go",
+     "car",
+     "warden at the hut"
+    ],
+    "looks": 1273,
+    "wrong": 0,
+    "upper": 0.002353,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "go",
+     "car",
+     "warden out"
+    ],
+    "looks": 1954,
+    "wrong": 0,
+    "upper": 0.001533,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "go",
+     "no car",
+     "warden at the hut"
+    ],
+    "looks": 2578,
+    "wrong": 0,
+    "upper": 0.001162,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "go",
+     "no car",
+     "warden out"
+    ],
+    "looks": 3406,
+    "wrong": 0,
+    "upper": 0.00088,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "stopping",
+     "car",
+     "warden at the hut"
+    ],
+    "looks": 537,
+    "wrong": 0,
+    "upper": 0.005579,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "stopping",
+     "car",
+     "warden out"
+    ],
+    "looks": 685,
+    "wrong": 0,
+    "upper": 0.004373,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "stopping",
+     "no car",
+     "warden at the hut"
+    ],
+    "looks": 552,
+    "wrong": 0,
+    "upper": 0.005427,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "stopping",
+     "no car",
+     "warden out"
+    ],
+    "looks": 900,
+    "wrong": 0,
+    "upper": 0.003329,
+    "wrong_is": "red read green"
+   },
+   {
+    "condition": [
+     "walk",
+     "car",
+     "warden at the hut"
+    ],
+    "looks": 475,
+    "wrong": 8,
+    "upper": 0.030389,
+    "wrong_is": "green read red"
+   },
+   {
+    "condition": [
+     "walk",
+     "car",
+     "warden out"
+    ],
+    "looks": 753,
+    "wrong": 1,
+    "upper": 0.0063,
+    "wrong_is": "green read red"
+   },
+   {
+    "condition": [
+     "walk",
+     "no car",
+     "warden at the hut"
+    ],
+    "looks": 192,
+    "wrong": 12,
+    "upper": 0.101263,
+    "wrong_is": "green read red"
+   },
+   {
+    "condition": [
+     "walk",
+     "no car",
+     "warden out"
+    ],
+    "looks": 265,
+    "wrong": 8,
+    "upper": 0.05447,
+    "wrong_is": "green read red"
+   }
+  ]
+ },
+ "about": "Second error model (29 December 2026), scripts/crossing_err2.py; bounds, not central figures. `rows` holds strays only (slips that are not repeated confusions), first 350 tokens of rows; use it with `high`. A program's own count is in results/crossing-pal/err2/score.json"
+}

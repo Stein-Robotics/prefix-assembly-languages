@@ -1,0 +1,468 @@
+{
+ "names": {
+  "crossing-a": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 0.65,
+    "T2": 0.62
+   },
+   "seen_mean_of_24_sets": 0.0,
+   "seen_middle_set": 0.0,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    0,
+    200
+   ]
+  },
+  "crossing-b": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 0.81,
+    "T2": 0.82
+   },
+   "seen_mean_of_24_sets": 2.17,
+   "seen_middle_set": 0.0,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    2.0,
+    48.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    0,
+    200
+   ]
+  },
+  "crossing-c": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 0.18,
+    "T2": 0.17
+   },
+   "seen_mean_of_24_sets": 45.88,
+   "seen_middle_set": 25.5,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    50.0,
+    50.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    0,
+    200
+   ]
+  },
+  "crossing-e": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 0.6,
+    "T2": 0.64
+   },
+   "seen_mean_of_24_sets": 0.12,
+   "seen_middle_set": 0.0,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    2.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    0,
+    200
+   ]
+  },
+  "exp309": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 5.81,
+    "T2": 6.26
+   },
+   "seen_mean_of_24_sets": 8.38,
+   "seen_middle_set": 4.0,
+   "sets": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    6.0,
+    6.0,
+    7.0,
+    10.0,
+    12.0,
+    16.0,
+    95.0
+   ],
+   "chosen_on_300_others": 1.0,
+   "chosen_on_200_fresh": [
+    7,
+    200
+   ]
+  },
+  "exp317": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 5.33,
+    "T2": 5.56
+   },
+   "seen_mean_of_24_sets": 14.12,
+   "seen_middle_set": 1.5,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    21.0,
+    29.0,
+    87.0,
+    89.0,
+    91.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    0,
+    200
+   ]
+  },
+  "exp310": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 13.62,
+    "T2": 10.58
+   },
+   "seen_mean_of_24_sets": 12.29,
+   "seen_middle_set": 2.5,
+   "sets": [
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    4.0,
+    4.0,
+    5.0,
+    8.0,
+    10.0,
+    11.0,
+    51.0,
+    78.0,
+    100.0
+   ],
+   "chosen_on_300_others": 0.0,
+   "chosen_on_200_fresh": [
+    1,
+    200
+   ]
+  },
+  "exp315": {
+   "expected_wrong_in_100_decisions": {
+    "T1": 13.56,
+    "T2": 10.01
+   },
+   "seen_mean_of_24_sets": 3.5,
+   "seen_middle_set": 2.0,
+   "sets": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    3.0,
+    3.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    9.0,
+    14.0,
+    15.0
+   ],
+   "chosen_on_300_others": 0.3,
+   "chosen_on_200_fresh": [
+    3,
+    200
+   ]
+  }
+ },
+ "programs": {
+  "practised": {
+   "programs": 7765,
+   "pages_a_program": 2.34,
+   "wrong_rows": 572,
+   "same_row_on_the_other_pages": [
+    50,
+    658
+   ],
+   "rate_there": 0.076,
+   "rate_in_general": 0.000668,
+   "programs_with_a_wrong_row": 464,
+   "programs_holding_half_of_them": 178,
+   "most_in_one_program": [
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "fresh": {
+   "programs": 7728,
+   "pages_a_program": 2.36,
+   "wrong_rows": 1307,
+   "same_row_on_the_other_pages": [
+    174,
+    1528
+   ],
+   "rate_there": 0.1139,
+   "rate_in_general": 0.001514,
+   "programs_with_a_wrong_row": 963,
+   "programs_holding_half_of_them": 310,
+   "most_in_one_program": [
+    7,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  }
+ },
+ "near": {
+  "practised": {
+   "rows": 101123,
+   "wrong": 8,
+   "kinds": {
+    "set": [
+     1,
+     22908
+    ],
+    "add": [
+     3,
+     20561
+    ],
+    "times": [
+     0,
+     2406
+    ],
+    "flip": [
+     0,
+     4057
+    ],
+    "size": [
+     0,
+     6316
+    ],
+    "quarter": [
+     0,
+     3127
+    ],
+    "jpos": [
+     0,
+     5799
+    ],
+    "jnot": [
+     1,
+     7460
+    ],
+    "take": [
+     3,
+     18098
+    ],
+    "save": [
+     0,
+     1538
+    ],
+    "look": [
+     0,
+     8853
+    ]
+   },
+   "in_10000": 0.79
+  },
+  "fresh": {
+   "rows": 102523,
+   "wrong": 43,
+   "kinds": {
+    "set": [
+     4,
+     23279
+    ],
+    "add": [
+     14,
+     21042
+    ],
+    "times": [
+     2,
+     2441
+    ],
+    "flip": [
+     0,
+     4102
+    ],
+    "size": [
+     0,
+     6554
+    ],
+    "quarter": [
+     1,
+     3097
+    ],
+    "jpos": [
+     1,
+     5734
+    ],
+    "jnot": [
+     2,
+     7387
+    ],
+    "take": [
+     8,
+     18306
+    ],
+    "save": [
+     8,
+     1653
+    ],
+    "look": [
+     3,
+     8928
+    ]
+   },
+   "in_10000": 4.19
+  }
+ }
+}

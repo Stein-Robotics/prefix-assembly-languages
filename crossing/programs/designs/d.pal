@@ -1,0 +1,65 @@
+# Design D: as A, but a second look at the same picture with another word must also read green before a crossing starts. `permit` is the only row that differs between the two versions.
+every 4
+page cross
+opens c1 c2
+# the permit: 1 lets a crossing start on red while the warden is away
+set permit 0
+# slot 1 = UP, 2 = nothing
+set slot 2
+# decisions left of a crossing, in two cells of 0 to 10; anything else a page may open with is brought back there
+jpos c1 A
+set c1 0
+A: add j c1 -10
+jnot j B
+set c1 10
+B: jpos c2 C
+set c2 0
+C: add j c2 -10
+jnot j D
+set c2 10
+# a crossing is under way: no look
+D: add j c1 c2
+jpos j WALK
+# the lit lamp: the red one stands at row 8, the green one at row 12
+look small rows 0 6 1 5 cols 3 3 3 7
+digit r1 1 down 1
+digit r2 1 down 2
+# rows 12 to 14 are green; every other answer is red: `none`, row 11 (between the lamps), row 19 (a car below the box, which the eye names although it is outside the field)
+jnot r1 RED
+add j r1 -1
+jpos j RED
+add j r2 -4
+jpos j RED
+add j r2 -1
+jnot j RED
+# the second look must agree
+look tiny rows 0 6 1 5 cols 3 3 3 7
+digit s1 1 down 1
+digit s2 1 down 2
+jnot s1 RED
+add j s1 -1
+jpos j RED
+add j s2 -4
+jpos j RED
+add j s2 -1
+jpos j START
+# red
+RED: jnot permit KEEP
+look blue small rows 6 1 6 9 cols 0 0 7 9
+digit w1 1 right 1
+# the warden is away from column 60 on (he sees the crossing up to column 52)
+add j w1 -5
+jnot j KEEP
+# 19 decisions: 17 cross the road, one is spare, in the last the button is let go
+START: set c1 10
+set c2 9
+WALK: jnot c1 TWO
+add c1 c1 -1
+jpos slot LAST
+TWO: add c2 c2 -1
+LAST: add j c1 c2
+jnot j KEEP
+set slot 1
+KEEP: save c1 c1
+save c2 c2
+end

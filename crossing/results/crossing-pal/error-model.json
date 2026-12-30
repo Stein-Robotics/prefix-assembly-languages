@@ -1,0 +1,1123 @@
+{
+ "rows": {
+  "about": "first wrong row of a page, by kind of row and by the numbers it handles (small: all within -10 to 10; large: one beyond; none: one missing); made by scripts/crossing_rates.py",
+  "sources": {
+   "Skiing, exp317": {
+    "pages": 8971,
+    "pages_with_a_wrong_row": 42
+   },
+   "Freeway, exp310": {
+    "pages": 73005,
+    "pages_with_a_wrong_row": 152
+   },
+   "Freeway, exp315": {
+    "pages": 73005,
+    "pages_with_a_wrong_row": 256
+   },
+   "Pong, exp316": {
+    "pages": 463850,
+    "pages_with_a_wrong_row": 17890
+   }
+  },
+  "files": [
+   "results/exp317/e317play.json",
+   "results/exp310/e310free.json",
+   "results/exp315/e315play.json",
+   "results/exp316/e316pong.json and e316pong-log/"
+  ],
+  "slips_not_placed": 0,
+  "by_kind": {
+   "add": {
+    "large": {
+     "run": 6436625,
+     "wrong": 9744,
+     "writes": {
+      "value": 5730,
+      "no number": 2501,
+      "name": 1455,
+      "operation": 58
+     },
+     "book_steps_off": {
+      "1": 3749,
+      "15": 1316,
+      "-8": 207,
+      "-2": 126,
+      "-4": 123,
+      "-6": 50,
+      "-1": 43,
+      "11": 37
+     }
+    },
+    "none": {
+     "run": 209122,
+     "wrong": 2858,
+     "writes": {
+      "number for none": 2858
+     },
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 11992713,
+     "wrong": 696,
+     "writes": {
+      "value": 560,
+      "name": 136
+     },
+     "book_steps_off": {
+      "26": 499,
+      "5": 34,
+      "-1": 18,
+      "-7": 8,
+      "11": 1
+     }
+    }
+   },
+   "digit": {
+    "none": {
+     "run": 128510,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 3084297,
+     "wrong": 142,
+     "writes": {
+      "value": 142
+     },
+     "book_steps_off": {
+      "1": 105,
+      "-4": 30,
+      "6": 2,
+      "7": 2,
+      "-7": 1,
+      "4": 1,
+      "-2": 1
+     }
+    }
+   },
+   "flip": {
+    "large": {
+     "run": 373258,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "none": {
+     "run": 4812,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 6189018,
+     "wrong": 81,
+     "writes": {
+      "value": 81
+     },
+     "book_steps_off": {
+      "-5": 76,
+      "16": 5
+     }
+    }
+   },
+   "jump": {
+    "large": {
+     "run": 2453952,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "none": {
+     "run": 103268,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 3336048,
+     "wrong": 15,
+     "writes": {
+      "value": 15
+     },
+     "book_steps_off": {
+      "1": 5,
+      "-3": 5,
+      "-7": 3,
+      "5": 2
+     }
+    }
+   },
+   "look": {
+    "small": {
+     "run": 1092513,
+     "wrong": 45,
+     "writes": {
+      "end of line": 45
+     },
+     "book_steps_off": {}
+    }
+   },
+   "quarter": {
+    "large": {
+     "run": 41979,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 55361,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    }
+   },
+   "save": {
+    "large": {
+     "run": 122827,
+     "wrong": 2,
+     "writes": {
+      "value": 2
+     },
+     "book_steps_off": {
+      "19": 1,
+      "23": 1
+     }
+    },
+    "none": {
+     "run": 58291,
+     "wrong": 3,
+     "writes": {
+      "number for none": 3
+     },
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 2330042,
+     "wrong": 19,
+     "writes": {
+      "value": 19
+     },
+     "book_steps_off": {
+      "11": 7,
+      "12": 5,
+      "9": 3,
+      "10": 2,
+      "5": 1,
+      "13": 1
+     }
+    }
+   },
+   "set": {
+    "large": {
+     "run": 481904,
+     "wrong": 117,
+     "writes": {
+      "value": 117
+     },
+     "book_steps_off": {
+      "26": 115,
+      "29": 2
+     }
+    },
+    "none": {
+     "run": 10872,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 3186080,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    }
+   },
+   "size": {
+    "large": {
+     "run": 207379,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "none": {
+     "run": 15718,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 74388,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    }
+   },
+   "times": {
+    "large": {
+     "run": 3058489,
+     "wrong": 4614,
+     "writes": {
+      "value": 4341,
+      "no number": 271,
+      "no operation": 2
+     },
+     "book_steps_off": {
+      "2": 3352,
+      "-1": 754,
+      "-2": 226,
+      "1": 8,
+      "3": 1
+     }
+    },
+    "none": {
+     "run": 2151,
+     "wrong": 0,
+     "writes": {},
+     "book_steps_off": {}
+    },
+    "small": {
+     "run": 2757910,
+     "wrong": 4,
+     "writes": {
+      "value": 4
+     },
+     "book_steps_off": {
+      "-3": 4
+     }
+    }
+   }
+  },
+  "by_place": {
+   "large, before token 600": {
+    "run": 6275616,
+    "wrong": 2490
+   },
+   "large, after token 600": {
+    "run": 6900797,
+    "wrong": 11987
+   },
+   "none, before token 600": {
+    "run": 448995,
+    "wrong": 2858
+   },
+   "none, after token 600": {
+    "run": 83749,
+    "wrong": 3
+   },
+   "small, before token 600": {
+    "run": 17955211,
+    "wrong": 391
+   },
+   "small, after token 600": {
+    "run": 16143159,
+    "wrong": 611
+   }
+  }
+ },
+ "arithmetic": {
+  "about": "exact, from CALC and g of scripts/exp310_page.py: a result that is not in the book becomes the nearest number that is, the smaller one if two are as near; a missing value (none) in, none out; a jump on none is not taken by jpos and taken by jnot",
+  "numbers": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   14,
+   17,
+   20,
+   24,
+   29,
+   35,
+   42,
+   50,
+   60,
+   72,
+   86,
+   103,
+   124,
+   149,
+   179
+  ],
+  "results_from_0_to_30_that_change": {
+   "11": 10,
+   "13": 12,
+   "15": 14,
+   "16": 17,
+   "18": 17,
+   "19": 20,
+   "21": 20,
+   "22": 20,
+   "23": 24,
+   "25": 24,
+   "26": 24,
+   "27": 29,
+   "28": 29,
+   "30": 29
+  },
+  "counting_down_by_1_gets_stuck_at": [
+   17,
+   20,
+   24,
+   29,
+   35,
+   42,
+   50,
+   60,
+   72,
+   86,
+   103,
+   124,
+   149,
+   179
+  ]
+ },
+ "own": {
+  "about": "this game, the chosen names; not used by the derivation",
+  "cross-pal-eyespage": {
+   "program": "programs/designs/a.pal",
+   "pages": 4182,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 18549,
+    "jump": 35833,
+    "add": 19105,
+    "look": 4182,
+    "digit": 8364,
+    "save": 8364
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-eyeson": {
+   "program": "programs/designs/a.pal",
+   "pages": 984,
+   "pages_with_a_wrong_row": 1,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 5322,
+    "jump": 10230,
+    "add": 5963,
+    "look": 1837,
+    "digit": 2821,
+    "save": 1968
+   },
+   "rows_wrong": {
+    "digit": 1
+   },
+   "slips": [
+    [
+     "digit w1 1 right 1",
+     "6",
+     "7"
+    ]
+   ]
+  },
+  "cross-pal-eyes-e": {
+   "program": "programs/crossing.pal",
+   "pages": 4182,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 21512,
+    "jump": 18627,
+    "look": 4182,
+    "digit": 8364,
+    "save": 12546,
+    "add": 5479
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off": {
+   "program": "programs/crossing.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 14904,
+    "jump": 11718,
+    "look": 2304,
+    "digit": 4608,
+    "save": 8856,
+    "add": 3042
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-on": {
+   "program": "programs/crossing-permit.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 15011,
+    "jump": 12373,
+    "look": 2267,
+    "digit": 3410,
+    "add": 4179,
+    "save": 8856
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off-b": {
+   "program": "programs/designs/b.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 14580,
+    "jump": 23324,
+    "add": 12416,
+    "look": 2304,
+    "digit": 4608,
+    "save": 8856
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-try": {
+   "program": "programs/crossing.pal",
+   "pages": 80,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 401,
+    "jump": 284,
+    "look": 80,
+    "digit": 160,
+    "add": 43,
+    "save": 240
+   },
+   "rows_wrong": {},
+   "slips": []
+  },
+  "cross-pal-off-c": {
+   "program": "programs/designs/c.pal",
+   "pages": 2952,
+   "pages_with_a_wrong_row": 0,
+   "wrong_button": 0,
+   "rows_run": {
+    "set": 7025,
+    "look": 4910,
+    "digit": 6868,
+    "jump": 12002,
+    "add": 5261
+   },
+   "rows_wrong": {},
+   "slips": []
+  }
+ },
+ "looks": {
+  "about": "answers of the look by what was truly there; made by scripts/crossing_pal_report.py model; lamp: [row of `look small`, row of `look tiny`, how many], rows as tens and units, null for none",
+  "files": [
+   "results/crossing-pal/cross-pal-eyespage.json",
+   "results/crossing-pal/cross-pal-readings.json",
+   "results/crossing-pal/cross-pal-eyeson.json"
+  ],
+  "lamp": {
+   "go": [
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     777
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     617
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     296
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     146
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     37
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     35
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     33
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     31
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     27
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     19
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     2
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      7
+     ],
+     1
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     1
+    ]
+   ],
+   "stopping": [
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     263
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     126
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     116
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     32
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     24
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     16
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     7
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     6
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     5
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     3
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      7
+     ],
+     1
+    ]
+   ],
+   "walk": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     575
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     32
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     5
+    ]
+   ],
+   "clear": [
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     313
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      8
+     ],
+     302
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     236
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     31
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      9
+     ],
+     12
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     10
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     null,
+     4
+    ],
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      8
+     ],
+     4
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      1,
+      0
+     ],
+     2
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     2
+    ]
+   ]
+  },
+  "lamp_by_car": {
+   "clear, a car under the box": {
+    "row 19": 890,
+    "row 10": 14,
+    "row 9": 2
+   },
+   "clear, no car under the box": {
+    "row 9": 12
+   },
+   "go, a car under the box": {
+    "row 19": 518,
+    "row 9": 166,
+    "row 10": 60
+   },
+   "go, no car under the box": {
+    "row 9": 1291,
+    "row 10": 5
+   },
+   "stopping, a car under the box": {
+    "row 19": 183,
+    "row 9": 37,
+    "row 10": 29
+   },
+   "stopping, no car under the box": {
+    "row 9": 362,
+    "row 10": 1
+   },
+   "walk, a car under the box": {
+    "row 12": 447,
+    "row 11": 3
+   },
+   "walk, no car under the box": {
+    "row 12": 160,
+    "row 11": 2
+   }
+  },
+  "red read green": {
+   "lamp": {
+    "red": 3570,
+    "wrong": 0
+   },
+   "second lamp": {
+    "red": 3570,
+    "wrong": 0
+   },
+   "both": 0
+  },
+  "walker": {
+   "kerb": {
+    "n": 3954,
+    "off": 564,
+    "none": 1,
+    "rows": {
+     "62": 3235,
+     "50": 199,
+     "49": 187,
+     "61": 74,
+     "60": 72,
+     "59": 33,
+     "33": 32,
+     "56": 24,
+     "57": 21,
+     "55": 14,
+     "52": 10,
+     "42": 9
+    }
+   },
+   "road": {
+    "n": 1130,
+    "off": 1130,
+    "none": 0,
+    "rows": {
+     "50": 79,
+     "29": 75,
+     "25": 74,
+     "41": 71,
+     "32": 71,
+     "53": 70,
+     "47": 70,
+     "44": 70,
+     "38": 68,
+     "35": 68,
+     "22": 68,
+     "13": 66
+    }
+   }
+  },
+  "warden": {
+   "away, true tens 5": {
+    "tens 5": 48
+   },
+   "away, true tens 6": {
+    "tens 6": 331
+   },
+   "watching, true tens 3": {
+    "tens 3": 403
+   },
+   "watching, true tens 4": {
+    "tens 4": 59
+   },
+   "watching, true tens 5": {
+    "tens 5": 12
+   }
+  }
+ }
+}

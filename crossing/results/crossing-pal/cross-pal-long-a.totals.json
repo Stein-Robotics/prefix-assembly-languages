@@ -1,0 +1,198 @@
+{
+ "run": "cross-pal-long-a",
+ "first": 100000,
+ "next": 103000,
+ "under_way": 0,
+ "settings": "76db2934312c9cc2",
+ "batch": 96,
+ "names": "results/crossing-pal/design-a/choose.json",
+ "games": 3000,
+ "decisions": 738000,
+ "whole": 738000,
+ "button_differs": 0,
+ "saved_differs": 0,
+ "not_finished": 0,
+ "rows": {
+  "0|small": [
+   738000,
+   0
+  ],
+  "1|small": [
+   738000,
+   0
+  ],
+  "2|none": [
+   3000,
+   0
+  ],
+  "3|small": [
+   657000,
+   0
+  ],
+  "4|small": [
+   738000,
+   0
+  ],
+  "5|small": [
+   738000,
+   0
+  ],
+  "7|none": [
+   3000,
+   0
+  ],
+  "8|small": [
+   576000,
+   0
+  ],
+  "9|small": [
+   738000,
+   0
+  ],
+  "10|small": [
+   738000,
+   0
+  ],
+  "12|small": [
+   675000,
+   0
+  ],
+  "13|small": [
+   675000,
+   0
+  ],
+  "14|small": [
+   576000,
+   0
+  ],
+  "15|small": [
+   576000,
+   0
+  ],
+  "16|small": [
+   576000,
+   0
+  ],
+  "17|small": [
+   576000,
+   0
+  ],
+  "24|small": [
+   567000,
+   0
+  ],
+  "38|small": [
+   738000,
+   0
+  ],
+  "39|small": [
+   738000,
+   0
+  ],
+  "18|small": [
+   249151,
+   0
+  ],
+  "19|small": [
+   249151,
+   0
+  ],
+  "20|small": [
+   249151,
+   0
+  ],
+  "21|small": [
+   249151,
+   0
+  ],
+  "22|small": [
+   25235,
+   0
+  ],
+  "23|small": [
+   25235,
+   0
+  ],
+  "2|small": [
+   735000,
+   0
+  ],
+  "7|small": [
+   735000,
+   0
+  ],
+  "29|small": [
+   9000,
+   0
+  ],
+  "30|small": [
+   9000,
+   0
+  ],
+  "31|small": [
+   171000,
+   0
+  ],
+  "32|small": [
+   90000,
+   0
+  ],
+  "33|small": [
+   90000,
+   0
+  ],
+  "35|large": [
+   63000,
+   0
+  ],
+  "36|large": [
+   63000,
+   0
+  ],
+  "37|small": [
+   162000,
+   0
+  ],
+  "12|large": [
+   63000,
+   0
+  ],
+  "13|large": [
+   63000,
+   0
+  ],
+  "35|small": [
+   108000,
+   0
+  ],
+  "36|small": [
+   108000,
+   0
+  ],
+  "34|small": [
+   81000,
+   0
+  ]
+ },
+ "red_looks": 566960,
+ "red_read_green": 0,
+ "green_looks": 9040,
+ "green_read_red": 40,
+ "kerb_red_seen": 293468,
+ "kerb_red_unseen": 291492,
+ "red_seen": 0,
+ "red_unseen": 0,
+ "fines": 0,
+ "crossings": 9000,
+ "hits": 0,
+ "games_with_red_step": 0,
+ "games_with_wrong_row": 0,
+ "games_with_red_read_green": 0,
+ "scores": {
+  "3": 3000
+ },
+ "kept": 40,
+ "gpu_seconds": 10466.31851696968,
+ "lock_seconds": 10846.317482948303,
+ "parts": 24
+}

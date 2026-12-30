@@ -1,0 +1,34 @@
+# Design C: no counter and no saved cell; a look at the walker says whether he is at the kerb. UP when he is off it, or when the lamp reads green. `permit` is the only row that differs between the two versions.
+every 4
+page cross
+# the permit: 1 lets a crossing start on red while the warden is away
+set permit 0
+# slot 1 = UP, 2 = nothing
+set slot 2
+# the walker: at the kerb he stands at row 62, on the road at row 59 and higher up the picture; not found counts as the kerb
+look yellow small rows 0 8 6 5 cols 1 9 2 8
+digit y1 1 down 1
+jnot y1 KERB
+add j y1 -5
+jnot j GO
+# the lit lamp: the red one stands at row 8, the green one at row 12
+KERB: look small rows 0 6 1 5 cols 3 3 3 7
+digit r1 1 down 1
+digit r2 1 down 2
+# rows 12 to 14 are green; every other answer is red: `none`, row 11 (between the lamps), row 19 (a car below the box, which the eye names although it is outside the field)
+jnot r1 RED
+add j r1 -1
+jpos j RED
+add j r2 -4
+jpos j RED
+add j r2 -1
+jpos j GO
+# red
+RED: jnot permit KEEP
+look blue small rows 6 1 6 9 cols 0 0 7 9
+digit w1 1 right 1
+# the warden is away from column 60 on (he sees the crossing up to column 52)
+add j w1 -5
+jnot j KEEP
+GO: set slot 1
+KEEP: end

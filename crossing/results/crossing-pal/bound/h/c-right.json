@@ -1,0 +1,242 @@
+{
+"design": "c",
+"looks_from": "right",
+"green": [
+[
+[
+0,
+12
+],
+1.0
+]
+],
+"red_steps_with_no_slip": 0.0,
+"crossings": 3.0000000000000018,
+"looks_a_game": {
+"red": 209.9999999999925,
+"red, at the kerb": 191.99999999999608,
+"green": 35.99999999999941
+},
+"rows": [
+{
+"row": 0,
+"text": "set permit 0",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.18789521228545356,
+"name": 0.09419680403701762
+},
+{
+"row": 1,
+"text": "set slot 2",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.014453477868112364,
+"name": 0.1076534903280028
+},
+{
+"row": 2,
+"text": "look yellow small rows 0 8 6 5 cols 1 9 2 8",
+"kind": "look",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.0,
+"name": 0.1187698833510084
+},
+{
+"row": 3,
+"text": "digit y1 1 down 1",
+"kind": "digit",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.0722673893405588,
+"name": 0.08074011774600896
+},
+{
+"row": 4,
+"text": "jnot y1 KERB",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.0,
+"name": 0.08869179600886819
+},
+{
+"row": 5,
+"text": "add j y1 -5",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.4046973803071267,
+"name": 0.34564459930316416
+},
+{
+"row": 6,
+"text": "jnot j GO",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999998533,
+"worst": 0.7804878048780793,
+"value": 0.4046973803071267,
+"name": 0.08869179600886819
+},
+{
+"row": 7,
+"text": "look small rows 0 6 1 5 cols 3 3 3 7",
+"kind": "look",
+"numbers": "small",
+"place": 0,
+"visits": 197.99999999999488,
+"worst": 0.9696969696969749,
+"value": 0.0,
+"name": 0.14756258234518727
+},
+{
+"row": 8,
+"text": "digit r1 1 down 1",
+"kind": "digit",
+"numbers": "small",
+"place": 1,
+"visits": 197.99999999999488,
+"worst": 0.9696969696969749,
+"value": 0.0,
+"name": 0.1170323928944725
+},
+{
+"row": 9,
+"text": "digit r2 1 down 2",
+"kind": "digit",
+"numbers": "small",
+"place": 1,
+"visits": 197.99999999999488,
+"worst": 0.9696969696969749,
+"value": 0.0,
+"name": 0.16718913270639593
+},
+{
+"row": 10,
+"text": "jnot r1 RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 197.99999999999488,
+"worst": 0.9696969696969749,
+"value": 0.0,
+"name": 0.19834710743801456
+},
+{
+"row": 11,
+"text": "add j r1 -1",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 12,
+"text": "jpos j RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 13,
+"text": "add j r2 -4",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 14,
+"text": "jpos j RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 15,
+"text": "add j r2 -1",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 16,
+"text": "jpos j GO",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 17,
+"text": "jnot permit KEEP",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 194.99999999999548,
+"worst": 0.9846153846153873,
+"value": 0.23703703703702508,
+"name": 0.17902097902099146
+},
+{
+"row": 22,
+"text": "set slot 1",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 47.999999999999154,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 22,
+"text": "set slot 1",
+"kind": "set",
+"numbers": "small",
+"place": 1,
+"visits": 3.0000000000000018,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+}
+]
+}

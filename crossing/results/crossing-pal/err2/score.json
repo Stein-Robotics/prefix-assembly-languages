@@ -1,0 +1,2184 @@
+{
+ "exp317": {
+  "600 pages": {
+   "bound": 374.46653419424894,
+   "own": {},
+   "driven_by": [
+    "('ski', 40, 8)",
+    1.0,
+    125
+   ],
+   "seen_covered": 40,
+   "holds": true,
+   "times": 9.361663354856223,
+   "seen_not_covered": {
+    "('ski', 89, -6)": 2
+   },
+   "screen_slips": 0,
+   "row_runs_not_covered": 0.0026459312057886494,
+   "pairs": [
+    1680,
+    1556
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 99.40384362247335,
+     "seen": 18
+    },
+    "50": {
+     "bound": 81.01791504256016,
+     "seen": 18
+    },
+    "200": {
+     "bound": 63.18089537468719,
+     "seen": 17
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 721.9714779265119,
+    "seen_covered": 24,
+    "row_runs_not_covered": 0.00810327318586491
+   }
+  },
+  "the 200 fresh pages only": {
+   "bound": 712.98428110585,
+   "own": {},
+   "driven_by": [
+    "('ski', 57, 2)",
+    1.0,
+    238
+   ],
+   "seen_covered": 39,
+   "holds": true,
+   "times": 18.28164823348333,
+   "seen_not_covered": {
+    "('ski', 89, -6)": 2,
+    "('ski', 89, -42)": 1
+   },
+   "screen_slips": 0,
+   "row_runs_not_covered": 0.008801771153949997,
+   "pairs": [
+    1680,
+    1413
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 301.4796024385699,
+     "seen": 17
+    },
+    "50": {
+     "bound": 188.84861293090356,
+     "seen": 17
+    },
+    "200": {
+     "bound": 0.0,
+     "seen": 0
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 808.8477138595777,
+    "seen_covered": 22,
+    "row_runs_not_covered": 0.02618931907770398
+   }
+  },
+  "confusions": [
+   {
+    "page": "ski",
+    "row": 69,
+    "text": "add q q v",
+    "want": " add",
+    "got": " times",
+    "seen": 17,
+    "share": 0.0023974051614722887,
+    "visits": 480.0,
+    "screen": 0,
+    "expected": 1.15,
+    "miss": false
+   },
+   {
+    "page": "ski",
+    "row": 89,
+    "text": "save u u",
+    "want": " Q",
+    "got": "2",
+    "seen": 5,
+    "share": 0.04310344827586207,
+    "visits": 1.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "ski",
+    "row": 89,
+    "text": "save u u",
+    "want": " Q",
+    "got": "1",
+    "seen": 5,
+    "share": 0.04310344827586207,
+    "visits": 1.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "ski",
+    "row": 89,
+    "text": "save u u",
+    "want": " none",
+    "got": "0",
+    "seen": 3,
+    "share": 0.022388059701492536,
+    "visits": 2.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   }
+  ],
+  "first": {
+   "predicted": 128.26894530155042,
+   "seen": 42,
+   "kinds": {
+    "add": {
+     "first": 115.6,
+     "second": 374.5,
+     "seen": 18
+    },
+    "digit": {
+     "first": 2.5,
+     "second": 81.0,
+     "seen": 0
+    },
+    "flip": {
+     "first": 0.9,
+     "second": 374.5,
+     "seen": 0
+    },
+    "jump": {
+     "first": 0.4,
+     "second": 374.5,
+     "seen": 0
+    },
+    "look": {
+     "first": 1.1,
+     "second": 44.8,
+     "seen": 0
+    },
+    "save": {
+     "first": 0.0,
+     "second": 353.5,
+     "seen": 24
+    },
+    "set": {
+     "first": 0.1,
+     "second": 137.8,
+     "seen": 0
+    },
+    "size": {
+     "first": 0.2,
+     "second": 374.5,
+     "seen": 0
+    },
+    "times": {
+     "first": 7.5,
+     "second": 140.8,
+     "seen": 0
+    }
+   }
+  }
+ },
+ "exp310": {
+  "600 pages": {
+   "bound": 1399.3795100439024,
+   "own": {
+    "('see', 74, -29)": 322.2
+   },
+   "driven_by": [
+    "('see', 89, 10)",
+    1.0,
+    292
+   ],
+   "seen_covered": 152,
+   "holds": true,
+   "times": 9.206444145025674,
+   "seen_not_covered": {},
+   "screen_slips": 1,
+   "row_runs_not_covered": 0.0021568992900073756,
+   "pairs": [
+    3719,
+    3369
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 859.7101084235302,
+     "seen": 21
+    },
+    "50": {
+     "bound": 735.1138981980233,
+     "seen": 8
+    },
+    "200": {
+     "bound": 548.8236783303934,
+     "seen": 5
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 1726.7666846941706,
+    "seen_covered": 152,
+    "row_runs_not_covered": 0.0055165009167618476
+   }
+  },
+  "the 200 fresh pages only": {
+   "bound": 3342.22164110225,
+   "own": {
+    "('see', 74, -29)": 483.3
+   },
+   "driven_by": [
+    "('decide', 27, 6)",
+    1.0,
+    775
+   ],
+   "seen_covered": 152,
+   "holds": true,
+   "times": 21.98830027040954,
+   "seen_not_covered": {},
+   "screen_slips": 1,
+   "row_runs_not_covered": 0.005196538857070945,
+   "pairs": [
+    3719,
+    3214
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 1407.6349223853726,
+     "seen": 8
+    },
+    "50": {
+     "bound": 1043.3264314923827,
+     "seen": 7
+    },
+    "200": {
+     "bound": 483.3400641639495,
+     "seen": 0
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 3676.4950017526985,
+    "seen_covered": 152,
+    "row_runs_not_covered": 0.015197742697252855
+   }
+  },
+  "confusions": [
+   {
+    "page": "see",
+    "row": 74,
+    "text": "times dx2 a 2",
+    "want": " K",
+    "got": " I",
+    "seen": 74,
+    "share": 0.2132564841498559,
+    "visits": 6.0,
+    "screen": 1,
+    "expected": 1.28,
+    "miss": false
+   },
+   {
+    "page": "decide",
+    "row": 67,
+    "text": "set miss dx2",
+    "want": " L",
+    "got": " l",
+    "seen": 50,
+    "share": 0.111358574610245,
+    "visits": 8.0,
+    "screen": 0,
+    "expected": 0.89,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 31,
+    "text": "flip m wu",
+    "want": " U",
+    "got": " P",
+    "seen": 13,
+    "share": 0.007361268403171008,
+    "visits": 48.0,
+    "screen": 0,
+    "expected": 0.35,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 74,
+    "text": "times dx2 a 2",
+    "want": " L",
+    "got": " J",
+    "seen": 6,
+    "share": 0.013363028953229399,
+    "visits": 8.0,
+    "screen": 0,
+    "expected": 0.11,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 61,
+    "text": "look beside",
+    "want": "\n",
+    "got": "2",
+    "seen": 5,
+    "share": 0.00021944261575597982,
+    "visits": 569.0,
+    "screen": 0,
+    "expected": 0.12,
+    "miss": false
+   }
+  ],
+  "first": {
+   "predicted": 29624.811409850026,
+   "seen": 152,
+   "kinds": {
+    "add": {
+     "first": 1928.3,
+     "second": 1077.2,
+     "seen": 0
+    },
+    "digit": {
+     "first": 8.9,
+     "second": 883.5,
+     "seen": 1
+    },
+    "flip": {
+     "first": 3.9,
+     "second": 551.5,
+     "seen": 13
+    },
+    "jump": {
+     "first": 4.4,
+     "second": 1077.2,
+     "seen": 2
+    },
+    "look": {
+     "first": 2.3,
+     "second": 149.6,
+     "seen": 5
+    },
+    "quarter": {
+     "first": 24335.0,
+     "second": 796.8,
+     "seen": 0
+    },
+    "save": {
+     "first": 375.3,
+     "second": 1077.2,
+     "seen": 0
+    },
+    "set": {
+     "first": 2712.2,
+     "second": 1077.2,
+     "seen": 51
+    },
+    "size": {
+     "first": 83.2,
+     "second": 759.9,
+     "seen": 0
+    },
+    "times": {
+     "first": 171.3,
+     "second": 1130.1,
+     "seen": 80
+    }
+   }
+  }
+ },
+ "exp315": {
+  "600 pages": {
+   "bound": 2539.542829972999,
+   "own": {
+    "('see', 31, -6)": 382.8,
+    "('see', 74, -29)": 687.3
+   },
+   "driven_by": [
+    "('see', 74, 1)",
+    2.0,
+    486
+   ],
+   "seen_covered": 256,
+   "holds": true,
+   "times": 9.920089179582027,
+   "seen_not_covered": {},
+   "screen_slips": 4,
+   "row_runs_not_covered": 0.0017297618645257134,
+   "pairs": [
+    3748,
+    3330
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 2050.1440039546237,
+     "seen": 77
+    },
+    "50": {
+     "bound": 1812.1068310984651,
+     "seen": 16
+    },
+    "200": {
+     "bound": 1458.809099108982,
+     "seen": 14
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 6608.840737232328,
+    "seen_covered": 256,
+    "row_runs_not_covered": 0.0046834287336097345
+   }
+  },
+  "the 200 fresh pages only": {
+   "bound": 5378.509264949293,
+   "own": {
+    "('see', 31, -6)": 805.9,
+    "('see', 74, -29)": 1031.0
+   },
+   "driven_by": [
+    "('decide', 33, 72)",
+    1.0,
+    865
+   ],
+   "seen_covered": 251,
+   "holds": true,
+   "times": 21.428323764738217,
+   "seen_not_covered": {
+    "('hen', 66, -3)": 3,
+    "('decide', 74, -42)": 2
+   },
+   "screen_slips": 3,
+   "row_runs_not_covered": 0.0070249192699455894,
+   "pairs": [
+    3748,
+    3126
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 2755.5232531330066,
+     "seen": 77
+    },
+    "50": {
+     "bound": 2472.939035711278,
+     "seen": 14
+    },
+    "200": {
+     "bound": 1836.9012186271752,
+     "seen": 0
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 7156.624975281908,
+    "seen_covered": 253,
+    "row_runs_not_covered": 0.015153322752120961
+   }
+  },
+  "confusions": [
+   {
+    "page": "see",
+    "row": 74,
+    "text": "times dx2 a 2",
+    "want": " K",
+    "got": " I",
+    "seen": 99,
+    "share": 0.2903225806451613,
+    "visits": 3.0,
+    "screen": 1,
+    "expected": 0.87,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 31,
+    "text": "flip m wu",
+    "want": " U",
+    "got": " P",
+    "seen": 61,
+    "share": 0.030886075949367087,
+    "visits": 40.0,
+    "screen": 2,
+    "expected": 1.24,
+    "miss": false
+   },
+   {
+    "page": "decide",
+    "row": 74,
+    "text": "set miss dx2",
+    "want": " L",
+    "got": " l",
+    "seen": 58,
+    "share": 0.11860940695296524,
+    "visits": 5.0,
+    "screen": 0,
+    "expected": 0.59,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 74,
+    "text": "times dx2 a 2",
+    "want": " L",
+    "got": " J",
+    "seen": 11,
+    "share": 0.022494887525562373,
+    "visits": 5.0,
+    "screen": 0,
+    "expected": 0.11,
+    "miss": false
+   },
+   {
+    "page": "see",
+    "row": 61,
+    "text": "look beside",
+    "want": "\n",
+    "got": "2",
+    "seen": 9,
+    "share": 0.0003952569169960474,
+    "visits": 550.0,
+    "screen": 0,
+    "expected": 0.22,
+    "miss": false
+   },
+   {
+    "page": "decide",
+    "row": 74,
+    "text": "set miss dx2",
+    "want": " P",
+    "got": " p",
+    "seen": 4,
+    "share": 0.022857142857142857,
+    "visits": 2.0,
+    "screen": 0,
+    "expected": 0.05,
+    "miss": false
+   },
+   {
+    "page": "hen",
+    "row": 66,
+    "text": "jpos a to row 73",
+    "want": " X",
+    "got": " Y",
+    "seen": 3,
+    "share": 0.013636363636363636,
+    "visits": 3.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   }
+  ],
+  "first": {
+   "predicted": 29658.369911904898,
+   "seen": 256,
+   "kinds": {
+    "add": {
+     "first": 1951.1,
+     "second": 1233.6,
+     "seen": 3
+    },
+    "digit": {
+     "first": 8.9,
+     "second": 1142.9,
+     "seen": 0
+    },
+    "flip": {
+     "first": 3.9,
+     "second": 1422.9,
+     "seen": 61
+    },
+    "jump": {
+     "first": 4.6,
+     "second": 1142.9,
+     "seen": 5
+    },
+    "look": {
+     "first": 2.3,
+     "second": 250.3,
+     "seen": 9
+    },
+    "quarter": {
+     "first": 24335.0,
+     "second": 364.8,
+     "seen": 0
+    },
+    "save": {
+     "first": 378.3,
+     "second": 967.5,
+     "seen": 0
+    },
+    "set": {
+     "first": 2724.2,
+     "second": 967.5,
+     "seen": 66
+    },
+    "size": {
+     "first": 83.9,
+     "second": 1197.3,
+     "seen": 0
+    },
+    "times": {
+     "first": 166.1,
+     "second": 2156.7,
+     "seen": 112
+    }
+   }
+  }
+ },
+ "exp316": {
+  "600 pages": {
+   "bound": 100599.16094610398,
+   "own": {
+    "('pong', 11, 'words')": 5512.8,
+    "('pong', 85, -2)": 10113.2,
+    "('pong', 59, 60)": 9331.8,
+    "('pong', 59, -42)": 7638.5,
+    "('pong', 59, 42)": 9067.9,
+    "('pong', 57, 86)": 11931.4,
+    "('pong', 31, 72)": 8736.8
+   },
+   "driven_by": [
+    "('pong', 58, -29)",
+    1.0,
+    7540
+   ],
+   "seen_covered": 15030,
+   "holds": true,
+   "times": 6.693224281177909,
+   "seen_not_covered": {
+    "('pong, the page after one that broke off', 10, None)": 2790,
+    "('pong, the page after one that broke off', 11, None)": 68,
+    "('pong', 48, -7)": 2
+   },
+   "screen_slips": 11,
+   "row_runs_not_covered": 0.004547919846916863,
+   "pairs": [
+    2060,
+    1688
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 73306.82815770539,
+     "seen": 14825
+    },
+    "50": {
+     "bound": 70212.3716703618,
+     "seen": 11671
+    },
+    "200": {
+     "bound": 68037.52979273013,
+     "seen": 4164
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 127234.10958531476,
+    "seen_covered": 14224,
+    "row_runs_not_covered": 0.01586008305666941
+   }
+  },
+  "the 200 fresh pages only": {
+   "bound": 336997.6305063603,
+   "own": {
+    "('pong', 11, 'words')": 16187.3,
+    "('pong', 85, -2)": 36236.5,
+    "('pong', 59, 60)": 23072.1,
+    "('pong', 59, -42)": 25099.1,
+    "('pong', 59, 42)": 22011.0,
+    "('pong', 57, 86)": 21252.6
+   },
+   "driven_by": [
+    "('pong', 82, 20)",
+    1.0,
+    39084
+   ],
+   "seen_covered": 15030,
+   "holds": true,
+   "times": 22.421665369684654,
+   "seen_not_covered": {
+    "('pong, the page after one that broke off', 10, None)": 2790,
+    "('pong, the page after one that broke off', 11, None)": 68,
+    "('pong', 48, -7)": 2
+   },
+   "screen_slips": 7,
+   "row_runs_not_covered": 0.013726553762169684,
+   "pairs": [
+    2060,
+    1538
+   ],
+   "visited_more_than": {
+    "10": {
+     "bound": 174153.89079323492,
+     "seen": 13666
+    },
+    "50": {
+     "bound": 165362.85867015304,
+     "seen": 4169
+    },
+    "200": {
+     "bound": 143858.47806109823,
+     "seen": 0
+    }
+   },
+   "slips_at_screened_pairs_without_own_words": [],
+   "row_with_all_its_values": {
+    "bound": 246934.72532347767,
+    "seen_covered": 14091,
+    "row_runs_not_covered": 0.04802756322043381
+   }
+  },
+  "confusions": [
+   {
+    "page": "pong",
+    "row": 57,
+    "text": "times room room 2",
+    "want": " w",
+    "got": " y",
+    "seen": 3352,
+    "share": 0.046160625757408834,
+    "visits": 65.0,
+    "screen": 3,
+    "expected": 3.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " u",
+    "got": " v",
+    "seen": 3294,
+    "share": 0.04178453185848566,
+    "visits": 76.0,
+    "screen": 2,
+    "expected": 3.18,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 85,
+    "text": "add t err -2",
+    "want": " Y",
+    "got": " yes",
+    "seen": 2501,
+    "share": 0.009673139922104343,
+    "visits": 230.0,
+    "screen": 2,
+    "expected": 2.22,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 11,
+    "text": "add there there pwas1",
+    "want": " winter",
+    "got": " friend",
+    "seen": 1591,
+    "share": 0.0034518819373931457,
+    "visits": 600.0,
+    "screen": 1,
+    "expected": 2.07,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " I",
+    "got": " X",
+    "seen": 1316,
+    "share": 0.02630632071322912,
+    "visits": 47.0,
+    "screen": 1,
+    "expected": 1.24,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "3",
+    "seen": 759,
+    "share": 0.2655703289013296,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 31,
+    "text": "times lead lead 2",
+    "want": " v",
+    "got": " u",
+    "seen": 480,
+    "share": 0.011264961276695611,
+    "visits": 35.0,
+    "screen": 1,
+    "expected": 0.39,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 52,
+    "text": "add t1 t 7",
+    "want": " Z",
+    "got": " z",
+    "seen": 477,
+    "share": 0.009419431279620853,
+    "visits": 44.0,
+    "screen": 0,
+    "expected": 0.41,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": " k",
+    "seen": 456,
+    "share": 0.1595521343596921,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "7",
+    "seen": 373,
+    "share": 0.1305108467459762,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "9",
+    "seen": 358,
+    "share": 0.12526242127361792,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "5",
+    "seen": 293,
+    "share": 0.10251924422673198,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 31,
+    "text": "times lead lead 2",
+    "want": " v",
+    "got": " d",
+    "seen": 271,
+    "share": 0.0063600093874677304,
+    "visits": 35.0,
+    "screen": 1,
+    "expected": 0.22,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "8",
+    "seen": 265,
+    "share": 0.0927221833449965,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 43,
+    "text": "times top top 2",
+    "want": " v",
+    "got": " u",
+    "seen": 242,
+    "share": 0.0105419062554452,
+    "visits": 20.0,
+    "screen": 0,
+    "expected": 0.21,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 32,
+    "text": "add t lead -20",
+    "want": " t",
+    "got": " u",
+    "seen": 218,
+    "share": 0.002953249251527426,
+    "visits": 63.0,
+    "screen": 0,
+    "expected": 0.19,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " s",
+    "got": " k",
+    "seen": 206,
+    "share": 0.00262952987579939,
+    "visits": 62.0,
+    "screen": 1,
+    "expected": 0.16,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 44,
+    "text": "add over top shift",
+    "want": " z",
+    "got": " @",
+    "seen": 191,
+    "share": 0.014319988004198531,
+    "visits": 10.0,
+    "screen": 0,
+    "expected": 0.14,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " s",
+    "got": " q",
+    "seen": 126,
+    "share": 0.0016083532250035103,
+    "visits": 62.0,
+    "screen": 1,
+    "expected": 0.1,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "6",
+    "seen": 122,
+    "share": 0.042687193841847444,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 4,
+    "text": "take bx1 1",
+    "want": "6",
+    "got": "7",
+    "seen": 105,
+    "share": 0.0014504565484659696,
+    "visits": 71.0,
+    "screen": 0,
+    "expected": 0.1,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "4",
+    "seen": 81,
+    "share": 0.02834149755073478,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " m",
+    "got": "8",
+    "seen": 79,
+    "share": 0.0023860581714941556,
+    "visits": 33.0,
+    "screen": 0,
+    "expected": 0.08,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 10,
+    "text": "add there there was1",
+    "want": " none",
+    "got": "2",
+    "seen": 78,
+    "share": 0.02729181245626312,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong, the page after one that broke off",
+    "row": 11,
+    "text": "add there there pwas1",
+    "want": " none",
+    "got": "3",
+    "seen": 68,
+    "share": 0.023792862141357594,
+    "visits": 0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " q",
+    "got": " k",
+    "seen": 50,
+    "share": 0.0017497200447928333,
+    "visits": 35.0,
+    "screen": 0,
+    "expected": 0.06,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " o",
+    "got": " k",
+    "seen": 44,
+    "share": 0.0004581424406497293,
+    "visits": 111.0,
+    "screen": 0,
+    "expected": 0.05,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 50,
+    "text": "add shift shift t",
+    "want": " add",
+    "got": " times",
+    "seen": 41,
+    "share": 9.46499682576326e-05,
+    "visits": 418.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " M",
+    "got": " X",
+    "seen": 36,
+    "share": 0.00044099272362006027,
+    "visits": 63.0,
+    "screen": 0,
+    "expected": 0.03,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 3,
+    "text": "look ball",
+    "want": "\n",
+    "got": "2",
+    "seen": 31,
+    "share": 6.725854183481302e-05,
+    "visits": 600.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 6,
+    "text": "take by1 3",
+    "want": "5",
+    "got": "1",
+    "seen": 30,
+    "share": 0.00039501751244305165,
+    "visits": 111.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 38,
+    "text": "times shift lead vel",
+    "want": " I",
+    "got": " H",
+    "seen": 28,
+    "share": 0.000659941548034317,
+    "visits": 35.0,
+    "screen": 0,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 76,
+    "text": "add t1 py2 t",
+    "want": " S",
+    "got": " X",
+    "seen": 25,
+    "share": 0.0005277601857715853,
+    "visits": 47.0,
+    "screen": 0,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 52,
+    "text": "add t1 t 7",
+    "want": " Y",
+    "got": " y",
+    "seen": 22,
+    "share": 0.00029519899095617637,
+    "visits": 61.0,
+    "screen": 0,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 31,
+    "text": "times lead lead 2",
+    "want": " v",
+    "got": " t",
+    "seen": 21,
+    "share": 0.000492842055855433,
+    "visits": 35.0,
+    "screen": 1,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 69,
+    "text": "add err err t1",
+    "want": " P",
+    "got": " O",
+    "seen": 19,
+    "share": 0.0014727540500736377,
+    "visits": 14.0,
+    "screen": 0,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " n",
+    "got": " o",
+    "seen": 19,
+    "share": 0.00036483035388544326,
+    "visits": 38.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 80,
+    "text": "add err err t",
+    "want": " S",
+    "got": " X",
+    "seen": 18,
+    "share": 0.00041633899245963827,
+    "visits": 53.0,
+    "screen": 0,
+    "expected": 0.02,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " W",
+    "got": " V",
+    "seen": 16,
+    "share": 0.0005124427505364635,
+    "visits": 23.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 43,
+    "text": "times top top 2",
+    "want": " v",
+    "got": " t",
+    "seen": 14,
+    "share": 0.0006098623453563339,
+    "visits": 20.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " s",
+    "got": " w",
+    "seen": 13,
+    "share": 0.00016594120575433042,
+    "visits": 62.0,
+    "screen": 1,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " s",
+    "got": " l",
+    "seen": 13,
+    "share": 0.00016594120575433042,
+    "visits": 62.0,
+    "screen": 1,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " k",
+    "got": "5",
+    "seen": 12,
+    "share": 0.00045773573390296,
+    "visits": 27.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 82,
+    "text": "add t err 3",
+    "want": " H",
+    "got": " I",
+    "seen": 8,
+    "share": 0.008105369807497468,
+    "visits": 5.0,
+    "screen": 0,
+    "expected": 0.04,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 80,
+    "text": "add err err t",
+    "want": " n",
+    "got": " w",
+    "seen": 8,
+    "share": 0.00022159437150296381,
+    "visits": 20.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 80,
+    "text": "add err err t",
+    "want": " q",
+    "got": " p",
+    "seen": 8,
+    "share": 0.0004753134097795734,
+    "visits": 20.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 59,
+    "text": "add over room t",
+    "want": " v",
+    "got": " w",
+    "seen": 8,
+    "share": 0.0002474252311879504,
+    "visits": 37.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 70,
+    "text": "times err err 2",
+    "want": " t",
+    "got": " u",
+    "seen": 7,
+    "share": 0.03211009174311927,
+    "visits": 12.0,
+    "screen": 0,
+    "expected": 0.39,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " M",
+    "got": " L",
+    "seen": 7,
+    "share": 6.376156817022517e-05,
+    "visits": 128.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": "2",
+    "got": " P",
+    "seen": 6,
+    "share": 0.00021677866897897247,
+    "visits": 24.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 44,
+    "text": "add over top shift",
+    "want": " q",
+    "got": " p",
+    "seen": 6,
+    "share": 0.00017331523152026344,
+    "visits": 36.0,
+    "screen": 0,
+    "expected": 0.01,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 80,
+    "text": "add err err t",
+    "want": " Y",
+    "got": "0",
+    "seen": 5,
+    "share": 6.30596544330937e-05,
+    "visits": 59.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 76,
+    "text": "add t1 py2 t",
+    "want": "0",
+    "got": " T",
+    "seen": 5,
+    "share": 2.7762816704331553e-05,
+    "visits": 143.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 83,
+    "text": "jnot t to row 88",
+    "want": "1",
+    "got": " Y",
+    "seen": 5,
+    "share": 0.00025303643724696357,
+    "visits": 15.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 38,
+    "text": "times shift lead vel",
+    "want": " N",
+    "got": " M",
+    "seen": 4,
+    "share": 0.0008652390222799049,
+    "visits": 4.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 70,
+    "text": "times err err 2",
+    "want": " U",
+    "got": " R",
+    "seen": 4,
+    "share": 0.0001190547056372403,
+    "visits": 28.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 71,
+    "text": "add err err shift",
+    "want": " O",
+    "got": " P",
+    "seen": 3,
+    "share": 9.26126014879758e-05,
+    "visits": 31.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 73,
+    "text": "add t1 py1 t",
+    "want": " Y",
+    "got": " R",
+    "seen": 3,
+    "share": 3.372036822642103e-05,
+    "visits": 75.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 67,
+    "text": "flip t py2",
+    "want": " S",
+    "got": "8",
+    "seen": 3,
+    "share": 7.456009543692216e-05,
+    "visits": 42.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   },
+   {
+    "page": "pong",
+    "row": 83,
+    "text": "jnot t to row 88",
+    "want": "1",
+    "got": " U",
+    "seen": 3,
+    "share": 0.00015182186234817814,
+    "visits": 15.0,
+    "screen": 0,
+    "expected": 0.0,
+    "miss": false
+   }
+  ],
+  "first": {
+   "predicted": 4364.241059893714,
+   "seen": 17890,
+   "kinds": {
+    "add": {
+     "first": 137.6,
+     "second": 77758.8,
+     "seen": 13277
+    },
+    "digit": {
+     "first": 11.6,
+     "second": 21320.8,
+     "seen": 141
+    },
+    "flip": {
+     "first": 1028.1,
+     "second": 38266.8,
+     "seen": 7
+    },
+    "jump": {
+     "first": 10.4,
+     "second": 17172.7,
+     "seen": 8
+    },
+    "look": {
+     "first": 81.6,
+     "second": 3898.6,
+     "seen": 31
+    },
+    "save": {
+     "first": 125.3,
+     "second": 21320.8,
+     "seen": 0
+    },
+    "set": {
+     "first": 335.4,
+     "second": 5705.2,
+     "seen": 0
+    },
+    "times": {
+     "first": 2634.2,
+     "second": 35487.7,
+     "seen": 4426
+    }
+   }
+  }
+ },
+ "a": {
+  "600 screen pages": {
+   "wrong_rows": 7515.841588960678,
+   "times_the_nights_limit": 2505.2805296535594,
+   "driven_by": [
+    "('cross', 24, 0)",
+    226.0,
+    567000.0
+   ],
+   "red_steps_from_rows": [
+    3112.4248981156884,
+    "('cross', 21, -2)",
+    4.0,
+    9000.0
+   ],
+   "not_covered": [
+    [
+     "('cross', 16, 1)",
+     40
+    ],
+    [
+     "('cross', 20, 1)",
+     40
+    ],
+    [
+     "('cross', 20, -3)",
+     40
+    ],
+    [
+     "('cross', 21, -3)",
+     40
+    ],
+    [
+     "('cross', 23, 0)",
+     40
+    ]
+   ],
+   "visited_more_than": {
+    "10": 7515.841588960678,
+    "50": 7515.841588960678,
+    "200": 7515.841588960678
+   },
+   "all_values": 7515.841588960678,
+   "all_values_not_covered": 1.3329772035023114e-05
+  },
+  "screen and trial": {
+   "wrong_rows": 55.70576541732628,
+   "times_the_nights_limit": 18.568588472442094,
+   "driven_by": [
+    "('cross', 16, 2)",
+    484.0,
+    9000.0
+   ],
+   "red_steps_from_rows": [
+    25.722519819137922,
+    "('cross', 21, -2)",
+    484.0,
+    9000.0
+   ],
+   "not_covered": [],
+   "visited_more_than": {
+    "10": 55.70576541732628,
+    "50": 55.70576541732628,
+    "200": 55.70576541732628
+   },
+   "all_values": 55.70576541732628,
+   "all_values_not_covered": 0.0
+  },
+  "first": {
+   "set": 0.45,
+   "jump": 26.57,
+   "add": 365.36,
+   "look": 23.99,
+   "digit": 53.25,
+   "save": 12.36
+  },
+  "strays": 107.4314448802819,
+  "eye": {
+   "green, car, warden at the hut": {
+    "before": [
+     8,
+     475
+    ],
+    "night_looks": 2710,
+    "bound": 82.35347521722531,
+    "at_all_eight": 103.86373328070472,
+    "seen": 12
+   },
+   "green, car, warden out": {
+    "before": [
+     1,
+     753
+    ],
+    "night_looks": 4215,
+    "bound": 26.554301387803836,
+    "at_all_eight": 40.170849617494206,
+    "seen": 14
+   },
+   "green, no car, warden at the hut": {
+    "before": [
+     12,
+     192
+    ],
+    "night_looks": 840,
+    "bound": 85.06124081837821,
+    "at_all_eight": 103.79777894919283,
+    "seen": 9
+   },
+   "green, no car, warden out": {
+    "before": [
+     8,
+     265
+    ],
+    "night_looks": 1275,
+    "bound": 69.4497297617936,
+    "at_all_eight": 87.58960310259249,
+    "seen": 5
+   },
+   "red, car, warden at the hut": {
+    "before": [
+     0,
+     3028
+    ],
+    "night_looks": 110020,
+    "bound": 108.84757752193201,
+    "at_all_eight": 184.402451503311,
+    "seen": 0
+   },
+   "red, car, warden out": {
+    "before": [
+     0,
+     4880
+    ],
+    "night_looks": 165333,
+    "bound": 101.49454999661927,
+    "at_all_eight": 171.9454328676341,
+    "seen": 0
+   },
+   "red, no car, warden at the hut": {
+    "before": [
+     0,
+     3139
+    ],
+    "night_looks": 120134,
+    "bound": 114.65094009274775,
+    "at_all_eight": 194.23412905998745,
+    "seen": 0
+   },
+   "red, no car, warden out": {
+    "before": [
+     0,
+     4325
+    ],
+    "night_looks": 171473,
+    "bound": 118.77160696950834,
+    "at_all_eight": 201.21509355366246,
+    "seen": 0
+   }
+  },
+  "red_steps": {
+   "lamp": 12.062294337909906,
+   "rows": 25.722519819137922,
+   "all": 37.784814157047826
+  }
+ },
+ "b": {
+  "600 screen pages": {
+   "wrong_rows": 8987.196820661973,
+   "times_the_nights_limit": 2995.732273553991,
+   "driven_by": [
+    "('cross', 26, 1)",
+    3.0,
+    9000.0
+   ],
+   "red_steps_from_rows": [
+    1965.0696993732145,
+    "('cross', 11, -5)",
+    5.0,
+    9000
+   ],
+   "not_covered": [
+    [
+     "('cross', 17, 1)",
+     17
+    ],
+    [
+     "('cross', 21, 1)",
+     17
+    ],
+    [
+     "('cross', 21, -3)",
+     17
+    ],
+    [
+     "('cross', 22, -3)",
+     17
+    ],
+    [
+     "('cross', 24, 0)",
+     17
+    ]
+   ],
+   "visited_more_than": {
+    "10": 7549.245329356058,
+    "50": 7549.245329356058,
+    "200": 7549.245329356058
+   },
+   "all_values": 8987.196820661973,
+   "all_values_not_covered": 5.1409865273246435e-06
+  },
+  "screen and trial": {
+   "wrong_rows": 55.84082133486111,
+   "times_the_nights_limit": 18.61360711162037,
+   "driven_by": [
+    "('cross', 23, 1)",
+    967.0,
+    18025.0
+   ],
+   "red_steps_from_rows": [
+    20.258450509002213,
+    "('cross', 11, -5)",
+    485.0,
+    9000
+   ],
+   "not_covered": [
+    [
+     "('cross', 17, 1)",
+     17
+    ],
+    [
+     "('cross', 21, 1)",
+     17
+    ],
+    [
+     "('cross', 21, -3)",
+     17
+    ],
+    [
+     "('cross', 22, -3)",
+     17
+    ],
+    [
+     "('cross', 24, 0)",
+     17
+    ]
+   ],
+   "visited_more_than": {
+    "10": 55.84082133486111,
+    "50": 55.84082133486111,
+    "200": 55.84082133486111
+   },
+   "all_values": 55.8210982649812,
+   "all_values_not_covered": 5.1409865273246435e-06
+  },
+  "first": {
+   "set": 0.57,
+   "jump": 26.69,
+   "add": 365.88,
+   "look": 23.99,
+   "digit": 53.25,
+   "save": 18.54
+  },
+  "strays": 123.71146953418592,
+  "eye": {
+   "green, car, warden at the hut": {
+    "before": [
+     8,
+     475
+    ],
+    "night_looks": 5421,
+    "bound": 164.73733917069316,
+    "at_all_eight": 207.76579266225102,
+    "seen": 0
+   },
+   "green, car, warden out": {
+    "before": [
+     1,
+     753
+    ],
+    "night_looks": 8494,
+    "bound": 53.511799759906474,
+    "at_all_eight": 80.95164807852807,
+    "seen": 1
+   },
+   "green, no car, warden at the hut": {
+    "before": [
+     12,
+     192
+    ],
+    "night_looks": 1626,
+    "bound": 164.65425901271783,
+    "at_all_eight": 200.92284353736613,
+    "seen": 13
+   },
+   "green, no car, warden out": {
+    "before": [
+     8,
+     265
+    ],
+    "night_looks": 2484,
+    "bound": 135.30441468885905,
+    "at_all_eight": 170.64515616222724,
+    "seen": 3
+   },
+   "red, car, warden at the hut": {
+    "before": [
+     0,
+     3028
+    ],
+    "night_looks": 106541,
+    "bound": 105.4056513067093,
+    "at_all_eight": 178.57136507557038,
+    "seen": 0
+   },
+   "red, car, warden out": {
+    "before": [
+     0,
+     4880
+    ],
+    "night_looks": 159827,
+    "bound": 98.11452911584298,
+    "at_all_eight": 166.21922241134772,
+    "seen": 0
+   },
+   "red, no car, warden at the hut": {
+    "before": [
+     0,
+     3139
+    ],
+    "night_looks": 120134,
+    "bound": 114.65094009274775,
+    "at_all_eight": 194.23412905998745,
+    "seen": 0
+   },
+   "red, no car, warden out": {
+    "before": [
+     0,
+     4325
+    ],
+    "night_looks": 171473,
+    "bound": 118.77160696950834,
+    "at_all_eight": 201.21509355366246,
+    "seen": 0
+   }
+  },
+  "red_steps": {
+   "lamp": 11.871134971065471,
+   "rows": 20.258450509002213,
+   "all": 32.12958548006768
+  }
+ },
+ "c": {
+  "600 screen pages": {
+   "wrong_rows": 41.8894767064753,
+   "times_the_nights_limit": 13.963158902158433,
+   "driven_by": [
+    "('cross', 13, 9)",
+    59.0,
+    825.0
+   ],
+   "red_steps_from_rows": [
+    13.956753833809799,
+    "('cross', 14, 5)",
+    59.0,
+    825.0
+   ],
+   "not_covered": [
+    [
+     "('cross', 3, None)",
+     4.0
+    ],
+    [
+     "('cross', 4, None)",
+     4.0
+    ]
+   ],
+   "visited_more_than": {
+    "10": 41.8894767064753,
+    "50": 41.8894767064753,
+    "200": 29.478005571771273
+   },
+   "all_values": 41.8894767064753,
+   "all_values_not_covered": 0.00022181556036155936
+  },
+  "screen and trial": {
+   "wrong_rows": 41.8894767064753,
+   "times_the_nights_limit": 13.963158902158433,
+   "driven_by": [
+    "('cross', 13, 9)",
+    59.0,
+    825.0
+   ],
+   "red_steps_from_rows": [
+    13.956753833809799,
+    "('cross', 14, 5)",
+    59.0,
+    825.0
+   ],
+   "not_covered": [
+    [
+     "('cross', 3, None)",
+     4.0
+    ],
+    [
+     "('cross', 4, None)",
+     4.0
+    ]
+   ],
+   "visited_more_than": {
+    "10": 41.8894767064753,
+    "50": 41.8894767064753,
+    "200": 29.478005571771273
+   },
+   "all_values": 41.8894767064753,
+   "all_values_not_covered": 0.00022181556036155936
+  },
+  "first": {
+   "set": 0.0,
+   "look": 0.2,
+   "digit": 0.32,
+   "jump": 0.06,
+   "add": 0.31
+  },
+  "strays": 0.2071815360000001,
+  "walker": {
+   "go": {
+    "before": [
+     481,
+     2300
+    ],
+    "play_looks": 944,
+    "bound": 217.4850859856881
+   },
+   "stopping": {
+    "before": [
+     52,
+     688
+    ],
+    "play_looks": 184,
+    "bound": 18.626482552468726
+   },
+   "clear": {
+    "before": [
+     0,
+     582
+    ],
+    "play_looks": 504,
+    "bound": 3.5456179714088303
+   }
+  }
+ },
+ "e": {
+  "600 screen pages": {
+   "wrong_rows": 9034.12995961432,
+   "times_the_nights_limit": 3011.3766532047734,
+   "driven_by": [
+    "('cross', 5, 0)",
+    3.0,
+    9047.0
+   ],
+   "red_steps_from_rows": [
+    850.3699058498099,
+    "('cross', 0, 0)",
+    300.0,
+    738000.0
+   ],
+   "not_covered": [
+    [
+     "('cross', 10, 1)",
+     115
+    ],
+    [
+     "('cross', 14, 1)",
+     115
+    ],
+    [
+     "('cross', 14, -3)",
+     115
+    ],
+    [
+     "('cross', 15, -3)",
+     115
+    ],
+    [
+     "('cross', 17, 0)",
+     115
+    ]
+   ],
+   "visited_more_than": {
+    "10": 7549.498302303603,
+    "50": 7549.498302303603,
+    "200": 7549.498302303603
+   },
+   "all_values": 9034.12995961432,
+   "all_values_not_covered": 5.0942111781887804e-05
+  },
+  "screen and trial": {
+   "wrong_rows": 27.994387050583974,
+   "times_the_nights_limit": 9.331462350194657,
+   "driven_by": [
+    "('cross', 19, 1)",
+    963.0,
+    8999.0
+   ],
+   "red_steps_from_rows": [
+    3.1222275879343884,
+    "('cross', 0, 0)",
+    81708.0,
+    738000.0
+   ],
+   "not_covered": [],
+   "visited_more_than": {
+    "10": 27.994387050583974,
+    "50": 27.994387050583974,
+    "200": 27.994387050583974
+   },
+   "all_values": 27.994387050583974,
+   "all_values_not_covered": 0.0
+  },
+  "first": {
+   "set": 0.59,
+   "jump": 13.51,
+   "look": 23.99,
+   "digit": 53.25,
+   "save": 18.54,
+   "add": 42.34
+  },
+  "strays": 87.8802030599363,
+  "eye": {
+   "green, car, warden at the hut": {
+    "before": [
+     8,
+     475
+    ],
+    "night_looks": 5440,
+    "bound": 165.314725159301,
+    "at_all_eight": 208.49398857824121,
+    "seen": 1
+   },
+   "green, car, warden out": {
+    "before": [
+     1,
+     753
+    ],
+    "night_looks": 8513,
+    "bound": 53.631498864620184,
+    "at_all_eight": 81.1327266414539,
+    "seen": 11
+   },
+   "green, no car, warden at the hut": {
+    "before": [
+     12,
+     192
+    ],
+    "night_looks": 1698,
+    "bound": 171.94522251143596,
+    "at_all_eight": 209.81979601872555,
+    "seen": 73
+   },
+   "green, no car, warden out": {
+    "before": [
+     8,
+     265
+    ],
+    "night_looks": 2510,
+    "bound": 136.7206444722368,
+    "at_all_eight": 172.4312970882409,
+    "seen": 30
+   },
+   "red, car, warden at the hut": {
+    "before": [
+     0,
+     3028
+    ],
+    "night_looks": 106472,
+    "bound": 105.33738660166465,
+    "at_all_eight": 178.45571547410043,
+    "seen": 0
+   },
+   "red, car, warden out": {
+    "before": [
+     0,
+     4880
+    ],
+    "night_looks": 159777,
+    "bound": 98.08383513763035,
+    "at_all_eight": 166.16722267963428,
+    "seen": 0
+   },
+   "red, no car, warden at the hut": {
+    "before": [
+     0,
+     3139
+    ],
+    "night_looks": 120135,
+    "bound": 114.65189445154786,
+    "at_all_eight": 194.23574587228924,
+    "seen": 0
+   },
+   "red, no car, warden out": {
+    "before": [
+     0,
+     4325
+    ],
+    "night_looks": 171473,
+    "bound": 118.77160696950834,
+    "at_all_eight": 201.21509355366246,
+    "seen": 0
+   }
+  },
+  "red_steps": {
+   "lamp": 11.868624475207081,
+   "rows": 3.1222275879343884,
+   "all": 14.99085206314147
+  }
+ }
+}

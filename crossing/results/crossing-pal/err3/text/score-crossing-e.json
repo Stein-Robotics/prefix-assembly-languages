@@ -1,0 +1,1552 @@
+{
+"program": "crossing-e",
+"about": {
+"rows_measured": 306156,
+"joined": 306156,
+"at_the_same_place": 1.0
+},
+"rows_scored": 33,
+"wrong_rows_seen": 0,
+"predicted": {
+"T1": 4438.6,
+"T2": 4728.5,
+"T1 count": 4996.9,
+"T2 count": 4810.1
+},
+"visits_in_play": 11287321.6262,
+"T1": {
+"agree_rows": 0.288,
+"agree_visits": 0.312,
+"mean_said": 7.013,
+"mean_measured": 6.647,
+"off_by_row": 1.048,
+"spread_of_rows": 1.092,
+"agree_wrong_rows": null,
+"slips_in_the_tenth_of_rows_called_worst": 0.0,
+"furthest": [
+{
+"page": "cross",
+"row": 4,
+"op": "jpos",
+"n": 4479,
+"gap": 4.385,
+"T1": 7.515,
+"seen": 0,
+"play": 171029.0,
+"lowest": {
+"numbers": [
+0
+],
+"want": 868,
+"rival": 1251,
+"at": 42
+}
+},
+{
+"page": "cross",
+"row": 0,
+"op": "set",
+"n": 20000,
+"gap": 4.837,
+"T1": 7.447,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 5738,
+"rival": 492,
+"at": 12
+}
+},
+{
+"page": "cross",
+"row": 10,
+"op": "take",
+"n": 15769,
+"gap": 8.647,
+"T1": 7.159,
+"seen": 0,
+"play": 576018.0,
+"lowest": {
+"numbers": [
+4,
+0
+],
+"want": 2892,
+"rival": 2388,
+"at": 150
+}
+},
+{
+"page": "cross",
+"row": 35,
+"op": "save",
+"n": 20000,
+"gap": 6.954,
+"T1": 5.777,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 89
+}
+},
+{
+"page": "cross",
+"row": 2,
+"op": "set",
+"n": 20000,
+"gap": 5.63,
+"T1": 7.357,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 4081,
+"rival": 4231,
+"at": 25
+}
+},
+{
+"page": "cross",
+"row": 27,
+"op": "set",
+"n": 247,
+"gap": 8.141,
+"T1": 7.122,
+"seen": 0,
+"play": 8999.0,
+"lowest": {
+"numbers": [
+9,
+9
+],
+"want": 8690,
+"rival": 10799,
+"at": 285
+}
+},
+{
+"page": "cross",
+"row": 19,
+"op": "jpos",
+"n": 488,
+"gap": 6.026,
+"T1": 7.432,
+"seen": 0,
+"play": 18046.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 736,
+"rival": 523,
+"at": 268
+}
+},
+{
+"page": "cross",
+"row": 29,
+"op": "jpos",
+"n": 2373,
+"gap": 6.36,
+"T1": 7.717,
+"seen": 0,
+"play": 89990.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 66
+}
+},
+{
+"page": "cross",
+"row": 36,
+"op": "save",
+"n": 20000,
+"gap": 6.345,
+"T1": 5.661,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+2
+],
+"want": 8690,
+"rival": 2698,
+"at": 107
+}
+},
+{
+"page": "cross",
+"row": 6,
+"op": "set",
+"n": 15769,
+"gap": 8.131,
+"T1": 7.45,
+"seen": 0,
+"play": 576018.0,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 2698,
+"rival": 6956,
+"at": 42
+}
+},
+{
+"page": "cross",
+"row": 3,
+"op": "jnot",
+"n": 20000,
+"gap": 6.32,
+"T1": 7.553,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 540,
+"rival": 768,
+"at": 31
+}
+},
+{
+"page": "cross",
+"row": 13,
+"op": "jpos",
+"n": 6968,
+"gap": 6.657,
+"T1": 7.866,
+"seen": 0,
+"play": 257315.1235,
+"lowest": {
+"numbers": [
+0
+],
+"want": 702,
+"rival": 715,
+"at": 181
+}
+}
+]
+},
+"T2": {
+"agree_rows": 0.513,
+"agree_visits": 0.351,
+"mean_said": 6.967,
+"mean_measured": 6.647,
+"off_by_row": 1.003,
+"spread_of_rows": 1.092,
+"agree_wrong_rows": null,
+"slips_in_the_tenth_of_rows_called_worst": 0.0,
+"furthest": [
+{
+"page": "cross",
+"row": 4,
+"op": "jpos",
+"n": 4479,
+"gap": 4.385,
+"T2": 7.189,
+"seen": 0,
+"play": 171029.0,
+"lowest": {
+"numbers": [
+0
+],
+"want": 868,
+"rival": 1251,
+"at": 42
+}
+},
+{
+"page": "cross",
+"row": 0,
+"op": "set",
+"n": 20000,
+"gap": 4.837,
+"T2": 7.331,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 5738,
+"rival": 492,
+"at": 12
+}
+},
+{
+"page": "cross",
+"row": 2,
+"op": "set",
+"n": 20000,
+"gap": 5.63,
+"T2": 7.905,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 4081,
+"rival": 4231,
+"at": 25
+}
+},
+{
+"page": "cross",
+"row": 35,
+"op": "save",
+"n": 20000,
+"gap": 6.954,
+"T2": 5.412,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 89
+}
+},
+{
+"page": "cross",
+"row": 10,
+"op": "take",
+"n": 15769,
+"gap": 8.647,
+"T2": 7.43,
+"seen": 0,
+"play": 576018.0,
+"lowest": {
+"numbers": [
+4,
+0
+],
+"want": 2892,
+"rival": 2388,
+"at": 150
+}
+},
+{
+"page": "cross",
+"row": 36,
+"op": "save",
+"n": 20000,
+"gap": 6.345,
+"T2": 5.338,
+"seen": 0,
+"play": 738000.0,
+"lowest": {
+"numbers": [
+2
+],
+"want": 8690,
+"rival": 2698,
+"at": 107
+}
+},
+{
+"page": "cross",
+"row": 29,
+"op": "jpos",
+"n": 2373,
+"gap": 6.36,
+"T2": 7.681,
+"seen": 0,
+"play": 89990.0,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 66
+}
+},
+{
+"page": "cross",
+"row": 17,
+"op": "jnot",
+"n": 1064,
+"gap": 8.1,
+"T2": 7.273,
+"seen": 0,
+"play": 39426.0661,
+"lowest": {
+"numbers": [
+1
+],
+"want": 737,
+"rival": 3516,
+"at": 251
+}
+},
+{
+"page": "cross",
+"row": 20,
+"op": "jnot",
+"n": 15522,
+"gap": 7.674,
+"T2": 6.955,
+"seen": 0,
+"play": 567019.0,
+"lowest": {
+"numbers": [
+0
+],
+"want": 699,
+"rival": 1343,
+"at": 257
+}
+},
+{
+"page": "cross",
+"row": 28,
+"op": "add",
+"n": 2373,
+"gap": 6.783,
+"T2": 6.153,
+"seen": 0,
+"play": 89990.0,
+"lowest": {
+"numbers": [
+5,
+-1,
+4
+],
+"want": 1777,
+"rival": 718,
+"at": 53
+}
+},
+{
+"page": "cross",
+"row": 27,
+"op": "set",
+"n": 247,
+"gap": 8.141,
+"T2": 7.516,
+"seen": 0,
+"play": 8999.0,
+"lowest": {
+"numbers": [
+9,
+9
+],
+"want": 8690,
+"rival": 10799,
+"at": 285
+}
+},
+{
+"page": "cross",
+"row": 26,
+"op": "set",
+"n": 247,
+"gap": 7.059,
+"T2": 6.467,
+"seen": 0,
+"play": 8999.0,
+"lowest": {
+"numbers": [
+10,
+10
+],
+"want": 501,
+"rival": 91,
+"at": 279
+}
+}
+]
+},
+"misses": [],
+"called_bad_and_were_not": [
+{
+"page": "cross",
+"row": 36,
+"op": "save",
+"n": 20000,
+"gap": 6.345,
+"low": 4.312,
+"T1": 5.661,
+"T2": 5.338,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 1328.87,
+"said_T2": 1502.08,
+"lowest": {
+"numbers": [
+2
+],
+"want": 8690,
+"rival": 2698,
+"at": 107
+}
+},
+{
+"page": "cross",
+"row": 35,
+"op": "save",
+"n": 20000,
+"gap": 6.954,
+"low": 6.0,
+"T1": 5.777,
+"T2": 5.412,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 886.7,
+"said_T2": 1321.07,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 89
+}
+},
+{
+"page": "cross",
+"row": 37,
+"op": "save",
+"n": 20000,
+"gap": 4.935,
+"low": 4.0,
+"T1": 5.701,
+"T2": 5.63,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 1103.19,
+"said_T2": 962.14,
+"lowest": {
+"numbers": [
+0
+],
+"want": 4081,
+"rival": 2291,
+"at": 193
+}
+},
+{
+"page": "cross",
+"row": 8,
+"op": "look",
+"n": 15769,
+"gap": 5.829,
+"low": 5.812,
+"T1": 6.633,
+"T2": 6.426,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 137.93,
+"said_T2": 173.38,
+"lowest": {
+"numbers": [],
+"want": 6251,
+"rival": 1573,
+"at": 54
+}
+},
+{
+"page": "cross",
+"row": 14,
+"op": "add",
+"n": 6968,
+"gap": 5.302,
+"low": 4.25,
+"T1": 6.465,
+"T2": 6.147,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 110.55,
+"said_T2": 119.46,
+"lowest": {
+"numbers": [
+9,
+-4,
+5
+],
+"want": 37,
+"rival": 35,
+"at": 192
+}
+},
+{
+"page": "cross",
+"row": 20,
+"op": "jnot",
+"n": 15522,
+"gap": 7.674,
+"low": 6.0,
+"T1": 7.758,
+"T2": 6.955,
+"wrong_in_sample": 0,
+"play": 567019.0,
+"seen": 0,
+"said_T1": 36.48,
+"said_T2": 78.3,
+"lowest": {
+"numbers": [
+0
+],
+"want": 699,
+"rival": 1343,
+"at": 257
+}
+},
+{
+"page": "cross",
+"row": 12,
+"op": "add",
+"n": 6968,
+"gap": 5.79,
+"low": 5.375,
+"T1": 6.716,
+"T2": 6.431,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 55.73,
+"said_T2": 77.04,
+"lowest": {
+"numbers": [
+1,
+-1,
+0
+],
+"want": 4688,
+"rival": 6783,
+"at": 168
+}
+},
+{
+"page": "cross",
+"row": 3,
+"op": "jnot",
+"n": 20000,
+"gap": 6.32,
+"low": 4.625,
+"T1": 7.553,
+"T2": 7.242,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 60.65,
+"said_T2": 65.55,
+"lowest": {
+"numbers": [
+1
+],
+"want": 540,
+"rival": 768,
+"at": 31
+}
+},
+{
+"page": "cross",
+"row": 1,
+"op": "set",
+"n": 20000,
+"gap": 6.459,
+"low": 6.312,
+"T1": 7.307,
+"T2": 7.321,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 81.33,
+"said_T2": 62.77,
+"lowest": {
+"numbers": [
+2,
+2
+],
+"want": 3187,
+"rival": 2240,
+"at": 19
+}
+},
+{
+"page": "cross",
+"row": 9,
+"op": "take",
+"n": 15769,
+"gap": 7.729,
+"low": 7.125,
+"T1": 7.21,
+"T2": 7.29,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 64.06,
+"said_T2": 45.13,
+"lowest": {
+"numbers": [
+3,
+1
+],
+"want": 4688,
+"rival": 13200,
+"at": 143
+}
+},
+{
+"page": "cross",
+"row": 0,
+"op": "set",
+"n": 20000,
+"gap": 4.837,
+"low": 4.562,
+"T1": 7.447,
+"T2": 7.331,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 68.8,
+"said_T2": 44.76,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 5738,
+"rival": 492,
+"at": 12
+}
+},
+{
+"page": "cross",
+"row": 28,
+"op": "add",
+"n": 2373,
+"gap": 6.783,
+"low": 4.75,
+"T1": 6.36,
+"T2": 6.153,
+"wrong_in_sample": 0,
+"play": 89990.0,
+"seen": 0,
+"said_T1": 43.75,
+"said_T2": 40.84,
+"lowest": {
+"numbers": [
+5,
+-1,
+4
+],
+"want": 1777,
+"rival": 718,
+"at": 53
+}
+}
+],
+"rows": [
+{
+"page": "cross",
+"row": 0,
+"op": "set",
+"n": 20000,
+"gap": 4.837,
+"low": 4.562,
+"T1": 7.447,
+"T2": 7.331,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 68.8,
+"said_T2": 44.76,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 5738,
+"rival": 492,
+"at": 12
+}
+},
+{
+"page": "cross",
+"row": 1,
+"op": "set",
+"n": 20000,
+"gap": 6.459,
+"low": 6.312,
+"T1": 7.307,
+"T2": 7.321,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 81.33,
+"said_T2": 62.77,
+"lowest": {
+"numbers": [
+2,
+2
+],
+"want": 3187,
+"rival": 2240,
+"at": 19
+}
+},
+{
+"page": "cross",
+"row": 2,
+"op": "set",
+"n": 20000,
+"gap": 5.63,
+"low": 5.5,
+"T1": 7.357,
+"T2": 7.905,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 76.58,
+"said_T2": 21.73,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 4081,
+"rival": 4231,
+"at": 25
+}
+},
+{
+"page": "cross",
+"row": 3,
+"op": "jnot",
+"n": 20000,
+"gap": 6.32,
+"low": 4.625,
+"T1": 7.553,
+"T2": 7.242,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 60.65,
+"said_T2": 65.55,
+"lowest": {
+"numbers": [
+1
+],
+"want": 540,
+"rival": 768,
+"at": 31
+}
+},
+{
+"page": "cross",
+"row": 4,
+"op": "jpos",
+"n": 4479,
+"gap": 4.385,
+"low": 2.875,
+"T1": 7.515,
+"T2": 7.189,
+"wrong_in_sample": 0,
+"play": 171029.0,
+"seen": 0,
+"said_T1": 14.79,
+"said_T2": 16.18,
+"lowest": {
+"numbers": [
+0
+],
+"want": 868,
+"rival": 1251,
+"at": 42
+}
+},
+{
+"page": "cross",
+"row": 5,
+"op": "jpos",
+"n": 2353,
+"gap": 7.074,
+"low": 6.375,
+"T1": 7.437,
+"T2": 7.566,
+"wrong_in_sample": 0,
+"play": 90038.0,
+"seen": 0,
+"said_T1": 8.52,
+"said_T2": 4.32,
+"lowest": {
+"numbers": [
+6
+],
+"want": 905,
+"rival": 913,
+"at": 53
+}
+},
+{
+"page": "cross",
+"row": 6,
+"op": "set",
+"n": 15769,
+"gap": 8.131,
+"low": 8.125,
+"T1": 7.45,
+"T2": 8.062,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 53.53,
+"said_T2": 13.94,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 2698,
+"rival": 6956,
+"at": 42
+}
+},
+{
+"page": "cross",
+"row": 7,
+"op": "set",
+"n": 15769,
+"gap": 7.492,
+"low": 7.125,
+"T1": 7.413,
+"T2": 7.878,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 55.93,
+"said_T2": 17.56,
+"lowest": {
+"numbers": [
+0,
+0
+],
+"want": 8690,
+"rival": 2240,
+"at": 70
+}
+},
+{
+"page": "cross",
+"row": 8,
+"op": "look",
+"n": 15769,
+"gap": 5.829,
+"low": 5.812,
+"T1": 6.633,
+"T2": 6.426,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 137.93,
+"said_T2": 173.38,
+"lowest": {
+"numbers": [],
+"want": 6251,
+"rival": 1573,
+"at": 54
+}
+},
+{
+"page": "cross",
+"row": 9,
+"op": "take",
+"n": 15769,
+"gap": 7.729,
+"low": 7.125,
+"T1": 7.21,
+"T2": 7.29,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 64.06,
+"said_T2": 45.13,
+"lowest": {
+"numbers": [
+3,
+1
+],
+"want": 4688,
+"rival": 13200,
+"at": 143
+}
+},
+{
+"page": "cross",
+"row": 10,
+"op": "take",
+"n": 15769,
+"gap": 8.647,
+"low": 7.75,
+"T1": 7.159,
+"T2": 7.43,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 60.2,
+"said_T2": 31.89,
+"lowest": {
+"numbers": [
+4,
+0
+],
+"want": 2892,
+"rival": 2388,
+"at": 150
+}
+},
+{
+"page": "cross",
+"row": 11,
+"op": "jnot",
+"n": 15769,
+"gap": 7.87,
+"low": 7.625,
+"T1": 7.767,
+"T2": 7.685,
+"wrong_in_sample": 0,
+"play": 576018.0,
+"seen": 0,
+"said_T1": 36.72,
+"said_T2": 22.52,
+"lowest": {
+"numbers": [
+1
+],
+"want": 4688,
+"rival": 13200,
+"at": 179
+}
+},
+{
+"page": "cross",
+"row": 12,
+"op": "add",
+"n": 6968,
+"gap": 5.79,
+"low": 5.375,
+"T1": 6.716,
+"T2": 6.431,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 55.73,
+"said_T2": 77.04,
+"lowest": {
+"numbers": [
+1,
+-1,
+0
+],
+"want": 4688,
+"rival": 6783,
+"at": 168
+}
+},
+{
+"page": "cross",
+"row": 13,
+"op": "jpos",
+"n": 6968,
+"gap": 6.657,
+"low": 6.25,
+"T1": 7.866,
+"T2": 7.455,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 14.56,
+"said_T2": 13.34,
+"lowest": {
+"numbers": [
+0
+],
+"want": 702,
+"rival": 715,
+"at": 181
+}
+},
+{
+"page": "cross",
+"row": 14,
+"op": "add",
+"n": 6968,
+"gap": 5.302,
+"low": 4.25,
+"T1": 6.465,
+"T2": 6.147,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 110.55,
+"said_T2": 119.46,
+"lowest": {
+"numbers": [
+9,
+-4,
+5
+],
+"want": 37,
+"rival": 35,
+"at": 192
+}
+},
+{
+"page": "cross",
+"row": 15,
+"op": "jpos",
+"n": 6968,
+"gap": 7.766,
+"low": 5.375,
+"T1": 7.59,
+"T2": 7.527,
+"wrong_in_sample": 0,
+"play": 257315.1235,
+"seen": 0,
+"said_T1": 20.27,
+"said_T2": 12.77,
+"lowest": {
+"numbers": [
+-2
+],
+"want": 502,
+"rival": 623,
+"at": 227
+}
+},
+{
+"page": "cross",
+"row": 16,
+"op": "add",
+"n": 1064,
+"gap": 5.264,
+"low": 4.625,
+"T1": 6.419,
+"T2": 6.189,
+"wrong_in_sample": 0,
+"play": 39426.0661,
+"seen": 0,
+"said_T1": 18.07,
+"said_T2": 17.17,
+"lowest": {
+"numbers": [
+0,
+-1,
+-1
+],
+"want": 803,
+"rival": 1711,
+"at": 216
+}
+},
+{
+"page": "cross",
+"row": 17,
+"op": "jnot",
+"n": 1064,
+"gap": 8.1,
+"low": 7.375,
+"T1": 7.584,
+"T2": 7.273,
+"wrong_in_sample": 0,
+"play": 39426.0661,
+"seen": 0,
+"said_T1": 3.17,
+"said_T2": 3.18,
+"lowest": {
+"numbers": [
+1
+],
+"want": 737,
+"rival": 3516,
+"at": 251
+}
+},
+{
+"page": "cross",
+"row": 18,
+"op": "set",
+"n": 488,
+"gap": 7.634,
+"low": 7.375,
+"T1": 7.173,
+"T2": 7.474,
+"wrong_in_sample": 0,
+"play": 18046.0,
+"seen": 0,
+"said_T1": 2.07,
+"said_T2": 0.91,
+"lowest": {
+"numbers": [
+1,
+1
+],
+"want": 4081,
+"rival": 5761,
+"at": 240
+}
+},
+{
+"page": "cross",
+"row": 19,
+"op": "jpos",
+"n": 488,
+"gap": 6.026,
+"low": 5.375,
+"T1": 7.432,
+"T2": 6.928,
+"wrong_in_sample": 0,
+"play": 18046.0,
+"seen": 0,
+"said_T1": 1.72,
+"said_T2": 2.58,
+"lowest": {
+"numbers": [
+1
+],
+"want": 736,
+"rival": 523,
+"at": 268
+}
+},
+{
+"page": "cross",
+"row": 20,
+"op": "jnot",
+"n": 15522,
+"gap": 7.674,
+"low": 6.0,
+"T1": 7.758,
+"T2": 6.955,
+"wrong_in_sample": 0,
+"play": 567019.0,
+"seen": 0,
+"said_T1": 36.48,
+"said_T2": 78.3,
+"lowest": {
+"numbers": [
+0
+],
+"want": 699,
+"rival": 1343,
+"at": 257
+}
+},
+{
+"page": "cross",
+"row": 26,
+"op": "set",
+"n": 247,
+"gap": 7.059,
+"low": 6.938,
+"T1": 6.883,
+"T2": 6.467,
+"wrong_in_sample": 0,
+"play": 8999.0,
+"seen": 0,
+"said_T1": 1.4,
+"said_T2": 2.58,
+"lowest": {
+"numbers": [
+10,
+10
+],
+"want": 501,
+"rival": 91,
+"at": 279
+}
+},
+{
+"page": "cross",
+"row": 27,
+"op": "set",
+"n": 247,
+"gap": 8.141,
+"low": 7.938,
+"T1": 7.122,
+"T2": 7.516,
+"wrong_in_sample": 0,
+"play": 8999.0,
+"seen": 0,
+"said_T1": 0.97,
+"said_T2": 0.43,
+"lowest": {
+"numbers": [
+9,
+9
+],
+"want": 8690,
+"rival": 10799,
+"at": 285
+}
+},
+{
+"page": "cross",
+"row": 28,
+"op": "add",
+"n": 2373,
+"gap": 6.783,
+"low": 4.75,
+"T1": 6.36,
+"T2": 6.153,
+"wrong_in_sample": 0,
+"play": 89990.0,
+"seen": 0,
+"said_T1": 43.75,
+"said_T2": 40.84,
+"lowest": {
+"numbers": [
+5,
+-1,
+4
+],
+"want": 1777,
+"rival": 718,
+"at": 53
+}
+},
+{
+"page": "cross",
+"row": 29,
+"op": "jpos",
+"n": 2373,
+"gap": 6.36,
+"low": 6.0,
+"T1": 7.717,
+"T2": 7.681,
+"wrong_in_sample": 0,
+"play": 89990.0,
+"seen": 0,
+"said_T1": 6.11,
+"said_T2": 3.55,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 66
+}
+},
+{
+"page": "cross",
+"row": 30,
+"op": "jpos",
+"n": 246,
+"gap": 7.875,
+"low": 7.875,
+"T1": 7.408,
+"T2": 7.601,
+"wrong_in_sample": 0,
+"play": 8999,
+"seen": 0,
+"said_T1": 0.88,
+"said_T2": 0.39,
+"lowest": {
+"numbers": [
+9
+],
+"want": 8690,
+"rival": 6476,
+"at": 77
+}
+},
+{
+"page": "cross",
+"row": 31,
+"op": "add",
+"n": 2105,
+"gap": 6.783,
+"low": 5.625,
+"T1": 6.308,
+"T2": 6.223,
+"wrong_in_sample": 0,
+"play": 80991,
+"seen": 0,
+"said_T1": 41.7,
+"said_T2": 33.69,
+"lowest": {
+"numbers": [
+1,
+-1,
+0
+],
+"want": 32,
+"rival": 34,
+"at": 64
+}
+},
+{
+"page": "cross",
+"row": 32,
+"op": "jnot",
+"n": 2105,
+"gap": 7.945,
+"low": 7.0,
+"T1": 7.705,
+"T2": 7.876,
+"wrong_in_sample": 0,
+"play": 80991,
+"seen": 0,
+"said_T1": 5.57,
+"said_T2": 2.49,
+"lowest": {
+"numbers": [
+0
+],
+"want": 699,
+"rival": 1343,
+"at": 77
+}
+},
+{
+"page": "cross",
+"row": 33,
+"op": "set",
+"n": 4258,
+"gap": 7.413,
+"low": 7.125,
+"T1": 7.259,
+"T2": 7.548,
+"wrong_in_sample": 0,
+"play": 161982.0,
+"seen": 0,
+"said_T1": 18.63,
+"said_T2": 7.48,
+"lowest": {
+"numbers": [
+1,
+1
+],
+"want": 3187,
+"rival": 11646,
+"at": 77
+}
+},
+{
+"page": "cross",
+"row": 34,
+"op": "set",
+"n": 4258,
+"gap": 7.373,
+"low": 7.0,
+"T1": 7.234,
+"T2": 7.568,
+"wrong_in_sample": 0,
+"play": 161982.0,
+"seen": 0,
+"said_T1": 19.19,
+"said_T2": 7.29,
+"lowest": {
+"numbers": [
+1,
+1
+],
+"want": 4081,
+"rival": 3289,
+"at": 83
+}
+},
+{
+"page": "cross",
+"row": 35,
+"op": "save",
+"n": 20000,
+"gap": 6.954,
+"low": 6.0,
+"T1": 5.777,
+"T2": 5.412,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 886.7,
+"said_T2": 1321.07,
+"lowest": {
+"numbers": [
+1
+],
+"want": 2698,
+"rival": 8690,
+"at": 89
+}
+},
+{
+"page": "cross",
+"row": 36,
+"op": "save",
+"n": 20000,
+"gap": 6.345,
+"low": 4.312,
+"T1": 5.661,
+"T2": 5.338,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 1328.87,
+"said_T2": 1502.08,
+"lowest": {
+"numbers": [
+2
+],
+"want": 8690,
+"rival": 2698,
+"at": 107
+}
+},
+{
+"page": "cross",
+"row": 37,
+"op": "save",
+"n": 20000,
+"gap": 4.935,
+"low": 4.0,
+"T1": 5.701,
+"T2": 5.63,
+"wrong_in_sample": 0,
+"play": 738000.0,
+"seen": 0,
+"said_T1": 1103.19,
+"said_T2": 962.14,
+"lowest": {
+"numbers": [
+0
+],
+"want": 4081,
+"rival": 2291,
+"at": 193
+}
+}
+]
+}

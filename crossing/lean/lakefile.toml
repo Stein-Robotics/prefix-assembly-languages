@@ -1,0 +1,5 @@
+name = "crossing"
+defaultTargets = ["Crossing"]
+
+[[lean_lib]]
+name = "Crossing"

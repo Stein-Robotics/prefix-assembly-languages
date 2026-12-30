@@ -1,0 +1,4 @@
+# For the game, the replays and the comparison with Lean. The versions are those of the tests (Python 3.12.3, Linux). The tables need no package.
+# Training also needs torch. Play by the model needs the packages of ../atari/requirements.txt.
+numpy==2.5.5
+pillow==13.0.0

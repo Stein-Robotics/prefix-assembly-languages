@@ -1,0 +1,38 @@
+{
+ "a": {
+  "instructions_average": 25.722519819137922,
+  "driven_by_average": "('cross', 21, -2)",
+  "instructions_worst": 54.91348140495884,
+  "driven_by_worst": "('cross', 16, 2)",
+  "lamp": 12.062294337909906,
+  "recorded": {
+   "lamp": 12.062294337909906,
+   "rows": 25.722519819137922,
+   "all": 37.784814157047826
+  }
+ },
+ "b": {
+  "instructions_average": 20.258450509002213,
+  "driven_by_average": "('cross', 11, -5)",
+  "instructions_worst": 54.12176835573971,
+  "driven_by_worst": "('cross', 17, 2)",
+  "lamp": 11.871134971065471,
+  "recorded": {
+   "lamp": 11.871134971065471,
+   "rows": 20.258450509002213,
+   "all": 32.12958548006768
+  }
+ },
+ "e": {
+  "instructions_average": 3.1222275879343884,
+  "driven_by_average": "('cross', 0, 0)",
+  "instructions_worst": 27.13201629591316,
+  "driven_by_worst": "('cross', 10, 2)",
+  "lamp": 11.868624475207081,
+  "recorded": {
+   "lamp": 11.868624475207081,
+   "rows": 3.1222275879343884,
+   "all": 14.99085206314147
+  }
+ }
+}

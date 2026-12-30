@@ -1,0 +1,653 @@
+{
+"design": "b",
+"looks_from": "exact",
+"green": [
+[
+[
+0,
+12
+],
+0.654875
+],
+[
+[
+0,
+11
+],
+0.324625
+],
+[
+[
+0,
+10
+],
+0.013875
+],
+[
+[
+0,
+13
+],
+0.00325
+],
+[
+[
+0,
+9
+],
+0.002375
+],
+[
+[
+0,
+0
+],
+0.00025
+],
+[
+[
+0,
+15
+],
+0.00025
+],
+[
+[
+0,
+6
+],
+0.000125
+],
+[
+[
+0,
+14
+],
+0.000125
+],
+[
+[
+0,
+8
+],
+0.000125
+],
+[
+[
+0,
+19
+],
+0.000125
+]
+],
+"red_steps_with_no_slip": 0.0,
+"crossings": 2.9645038164784068,
+"looks_a_game": {
+"red": 181.2668996565099,
+"red, at the kerb": 181.2668996565099,
+"green": 11.372031646880952
+},
+"rows": [
+{
+"row": 0,
+"text": "set permit 0",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.1773915759963003,
+"name": 0.08113018259547018
+},
+{
+"row": 1,
+"text": "set slot 2",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.013645505845869602,
+"name": 0.10198463492595453
+},
+{
+"row": 2,
+"text": "set g 0",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.0,
+"name": 0.08113018259547018
+},
+{
+"row": 3,
+"text": "jpos c1 A",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.0,
+"name": 0.09999766692000256
+},
+{
+"row": 4,
+"text": "set c1 0",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 219.31946565168343,
+"worst": 0.8400139172579346,
+"value": 0.38914564372069743,
+"name": 0.0909997881819535
+},
+{
+"row": 5,
+"text": "add j c1 -10",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.3547831519926006,
+"name": 0.06954758880778471
+},
+{
+"row": 6,
+"text": "jnot j B",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.3547831519926006,
+"name": 0.08286145027634859
+},
+{
+"row": 8,
+"text": "jpos c2 C",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.0,
+"name": 0.09999766692000256
+},
+{
+"row": 9,
+"text": "set c2 0",
+"kind": "set",
+"numbers": "small",
+"place": 0,
+"visits": 192.63893130338562,
+"worst": 0.9409671162005878,
+"value": 0.43563292416694055,
+"name": 0.09765096332608138
+},
+{
+"row": 10,
+"text": "add j c2 -10",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.3547831519926006,
+"name": 0.06954758880778471
+},
+{
+"row": 11,
+"text": "jnot j D",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 245.99999999996,
+"worst": 0.7489081441992584,
+"value": 0.3547831519926006,
+"name": 0.08286145027634859
+},
+{
+"row": 13,
+"text": "add j c1 c2",
+"kind": "add",
+"numbers": "large",
+"place": 0,
+"visits": 20.75152671534707,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 13,
+"text": "add j c1 c2",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 225.24847328463738,
+"worst": 0.8310630326950329,
+"value": 0.006824242156440437,
+"name": 0.06957064635836252
+},
+{
+"row": 14,
+"text": "jpos j WALK",
+"kind": "jump",
+"numbers": "large",
+"place": 0,
+"visits": 20.75152671534707,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 14,
+"text": "jpos j WALK",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 225.24847328463738,
+"worst": 0.8179030063399447,
+"value": 0.006824242156440437,
+"name": 0.10798589624489052
+},
+{
+"row": 15,
+"text": "look small rows 0 6 1 5 cols 3 3 3 7",
+"kind": "look",
+"numbers": "small",
+"place": 0,
+"visits": 192.63893130338562,
+"worst": 0.9409671162005878,
+"value": 0.0,
+"name": 0.11762502400642348
+},
+{
+"row": 16,
+"text": "digit r1 1 down 1",
+"kind": "digit",
+"numbers": "small",
+"place": 1,
+"visits": 192.63893130338562,
+"worst": 0.9409671162005878,
+"value": 0.0,
+"name": 0.09765096332608138
+},
+{
+"row": 17,
+"text": "digit r2 1 down 2",
+"kind": "digit",
+"numbers": "small",
+"place": 1,
+"visits": 192.63893130338562,
+"worst": 0.9411476498968574,
+"value": 0.0,
+"name": 0.14126293827540037
+},
+{
+"row": 18,
+"text": "jnot r1 RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 192.63893130338562,
+"worst": 0.9409671162005878,
+"value": 0.0,
+"name": 0.12036472031306772
+},
+{
+"row": 19,
+"text": "add j r1 -1",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 11.339337055896257,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 20,
+"text": "jpos j RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 11.339337055896257,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 21,
+"text": "add j r2 -4",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 11.339337055896257,
+"worst": 2.9343996276816373e-07,
+"value": 0.0,
+"name": 9.465805250585937e-09
+},
+{
+"row": 22,
+"text": "jpos j RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 11.339337055896257,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 23,
+"text": "add j r2 -1",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 11.3350725440287,
+"worst": 1.5659796803085755e-05,
+"value": 0.0,
+"name": 5.05154735583412e-07
+},
+{
+"row": 24,
+"text": "jnot j RED",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 11.3350725440287,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 25,
+"text": "set g 1",
+"kind": "set",
+"numbers": "small",
+"place": 1,
+"visits": 7.485639831559463,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 26,
+"text": "jpos was START",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 7.485639831559463,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 27,
+"text": "jnot permit KEEP",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 189.67442748690962,
+"worst": 0.9556738989973755,
+"value": 0.23006964235120456,
+"name": 0.11113346548535498
+},
+{
+"row": 32,
+"text": "set c1 10",
+"kind": "set",
+"numbers": "small",
+"place": 1,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.0021361229644691134,
+"name": 0.0007073388306874146
+},
+{
+"row": 33,
+"text": "set c2 9",
+"kind": "set",
+"numbers": "small",
+"place": 1,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.002029316816245656,
+"name": 0.0008161601892547086
+},
+{
+"row": 34,
+"text": "jnot c1 TWO",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 53.36106869661703,
+"worst": 0.05555555555554961,
+"value": 0.0,
+"name": 0.022609819121444472
+},
+{
+"row": 34,
+"text": "jnot c1 TWO",
+"kind": "jump",
+"numbers": "small",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.0,
+"name": 0.0010059648844302192
+},
+{
+"row": 35,
+"text": "add c1 c1 -1",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 26.680534348302285,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 35,
+"text": "add c1 c1 -1",
+"kind": "add",
+"numbers": "small",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.002029316816245656,
+"name": 0.0007907100328155833
+},
+{
+"row": 36,
+"text": "jpos slot LAST",
+"kind": "jump",
+"numbers": "small",
+"place": 0,
+"visits": 26.680534348302285,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 36,
+"text": "jpos slot LAST",
+"kind": "jump",
+"numbers": "small",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.0,
+"name": 0.0010059648844302192
+},
+{
+"row": 37,
+"text": "add c2 c2 -1",
+"kind": "add",
+"numbers": "small",
+"place": 0,
+"visits": 26.68053434830502,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 38,
+"text": "add j c1 c2",
+"kind": "add",
+"numbers": "large",
+"place": 1,
+"visits": 17.78702289886973,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 38,
+"text": "add j c1 c2",
+"kind": "add",
+"numbers": "large",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.002990572150256754,
+"name": 0.0007717120287131367
+},
+{
+"row": 38,
+"text": "add j c1 c2",
+"kind": "add",
+"numbers": "small",
+"place": 1,
+"visits": 35.57404579774014,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 39,
+"text": "jnot j KEEP",
+"kind": "jump",
+"numbers": "large",
+"place": 1,
+"visits": 17.78702289886973,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 39,
+"text": "jnot j KEEP",
+"kind": "jump",
+"numbers": "large",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.002990572150256754,
+"name": 0.0008718362331728559
+},
+{
+"row": 39,
+"text": "jnot j KEEP",
+"kind": "jump",
+"numbers": "small",
+"place": 1,
+"visits": 35.57404579774014,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 40,
+"text": "set slot 1",
+"kind": "set",
+"numbers": "small",
+"place": 1,
+"visits": 50.396564880137426,
+"worst": 0.05882352941175944,
+"value": 0.0,
+"name": 0.0011098779134294209
+},
+{
+"row": 40,
+"text": "set slot 1",
+"kind": "set",
+"numbers": "small",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0057675320040666035,
+"value": 0.0056607258558431265,
+"name": 0.0009793922271056487
+},
+{
+"row": 41,
+"text": "save c1 c1",
+"kind": "save",
+"numbers": "small",
+"place": 1,
+"visits": 243.03549618348342,
+"worst": 0.7581883082041058,
+"value": 0.34339386344667006,
+"name": 0.10516282303284114
+},
+{
+"row": 41,
+"text": "save c1 c1",
+"kind": "save",
+"numbers": "small",
+"place": 2,
+"visits": 2.9645038164783997,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+},
+{
+"row": 42,
+"text": "save c2 c2",
+"kind": "save",
+"numbers": "small",
+"place": 1,
+"visits": 238.51436016840358,
+"worst": 0.7724866099856551,
+"value": 0.34986902179198953,
+"name": 0.10715344748595584
+},
+{
+"row": 42,
+"text": "save c2 c2",
+"kind": "save",
+"numbers": "small",
+"place": 2,
+"visits": 7.485639831559463,
+"worst": 0.0023407705830016407,
+"value": 0.0010836900847229815,
+"name": 8.855741204134146e-05
+},
+{
+"row": 43,
+"text": "save g was",
+"kind": "save",
+"numbers": "small",
+"place": 1,
+"visits": 238.51436016840358,
+"worst": 0.7599831705249361,
+"value": 0.0,
+"name": 0.07887172250925722
+},
+{
+"row": 43,
+"text": "save g was",
+"kind": "save",
+"numbers": "small",
+"place": 2,
+"visits": 7.485639831559463,
+"worst": 0.0,
+"value": 0.0,
+"name": 0.0
+}
+]
+}

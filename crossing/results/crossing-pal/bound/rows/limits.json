@@ -1,0 +1,1298 @@
+{
+ "pages": 18234,
+ "programs": 7644,
+ "visits": 863276,
+ "wrong": 1307,
+ "spread_all": 1.5156254117964638,
+ "spread_by_kind": {
+  "add": 1.353902047205861,
+  "digit": 1.25487874638774,
+  "flip": 1.0526250326320497,
+  "jump": 1.1981280094612121,
+  "look": 1.3024297453157712,
+  "quarter": 1.3509436026883845,
+  "save": 1.2550863260510348,
+  "set": 1.2428702735700814,
+  "size": 1.0967191362838986,
+  "times": 1.1515130102034787
+ },
+ "shape_program": 1.005012520859401,
+ "shape_row": 0.083325554512083,
+ "classes": {
+  "add|small|0": {
+   "visits": 10552,
+   "programs": 3383,
+   "wrong": 5,
+   "rate": 0.00047384382107657316,
+   "spread": 1.353902047205861,
+   "limit": 0.0011199533005834326,
+   "covered": true
+  },
+  "add|small|1": {
+   "visits": 19012,
+   "programs": 4635,
+   "wrong": 8,
+   "rate": 0.00042078687144961075,
+   "spread": 1.353902047205861,
+   "limit": 0.0008347757408958474,
+   "covered": true
+  },
+  "add|small|2": {
+   "visits": 22086,
+   "programs": 4808,
+   "wrong": 8,
+   "rate": 0.0003622204111201666,
+   "spread": 1.353902047205861,
+   "limit": 0.0007185889878616251,
+   "covered": true
+  },
+  "add|small|3": {
+   "visits": 26114,
+   "programs": 4905,
+   "wrong": 12,
+   "rate": 0.0004595236271731638,
+   "spread": 1.0,
+   "limit": 0.0007445204164373443,
+   "covered": true
+  },
+  "add|small|4": {
+   "visits": 42124,
+   "programs": 4066,
+   "wrong": 96,
+   "rate": 0.002278985851296173,
+   "spread": 1.1159429274555772,
+   "limit": 0.0027264713798403535,
+   "covered": true
+  },
+  "add|large|0": {
+   "visits": 11231,
+   "programs": 2988,
+   "wrong": 23,
+   "rate": 0.0020479031252782476,
+   "spread": 1.594275015795036,
+   "limit": 0.0031802847226825868,
+   "covered": true
+  },
+  "add|large|1": {
+   "visits": 21895,
+   "programs": 4197,
+   "wrong": 20,
+   "rate": 0.0009134505594884677,
+   "spread": 1.0911162412224764,
+   "limit": 0.0013497058977956704,
+   "covered": true
+  },
+  "add|large|2": {
+   "visits": 25971,
+   "programs": 4635,
+   "wrong": 26,
+   "rate": 0.0010011166300874052,
+   "spread": 1.1479784122488046,
+   "limit": 0.001422180170065282,
+   "covered": true
+  },
+  "add|large|3": {
+   "visits": 33340,
+   "programs": 4879,
+   "wrong": 55,
+   "rate": 0.0016496700659868026,
+   "spread": 1.0862735360492497,
+   "limit": 0.002084963794320144,
+   "covered": true
+  },
+  "add|large|4": {
+   "visits": 48978,
+   "programs": 4133,
+   "wrong": 405,
+   "rate": 0.008269018743109152,
+   "spread": 1.2163540414810103,
+   "limit": 0.009054193559174323,
+   "covered": true
+  },
+  "add|none|0": {
+   "visits": 478,
+   "programs": 318,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.353902047205861,
+   "limit": 0.008485396972843761,
+   "covered": true
+  },
+  "add|none|1": {
+   "visits": 2137,
+   "programs": 829,
+   "wrong": 1,
+   "rate": 0.0004679457182966776,
+   "spread": 1.353902047205861,
+   "limit": 0.0027328154538635726,
+   "covered": true
+  },
+  "add|none|2": {
+   "visits": 4243,
+   "programs": 1082,
+   "wrong": 3,
+   "rate": 0.0007070469007777516,
+   "spread": 1.353902047205861,
+   "limit": 0.0021113288631357746,
+   "covered": true
+  },
+  "add|none|3": {
+   "visits": 6652,
+   "programs": 1053,
+   "wrong": 10,
+   "rate": 0.001503307276007216,
+   "spread": 1.0,
+   "limit": 0.0025499260484825852,
+   "covered": true
+  },
+  "add|none|4": {
+   "visits": 17040,
+   "programs": 1485,
+   "wrong": 47,
+   "rate": 0.0027582159624413146,
+   "spread": 1.1818730790388876,
+   "limit": 0.0035932380348909425,
+   "covered": true
+  },
+  "digit|small|0": {
+   "visits": 7355,
+   "programs": 1784,
+   "wrong": 3,
+   "rate": 0.0004078857919782461,
+   "spread": 1.25487874638774,
+   "limit": 0.001172782260555648,
+   "covered": true
+  },
+  "digit|small|1": {
+   "visits": 9266,
+   "programs": 1861,
+   "wrong": 3,
+   "rate": 0.00032376429958989856,
+   "spread": 1.25487874638774,
+   "limit": 0.0009309101582545641,
+   "covered": true
+  },
+  "digit|small|2": {
+   "visits": 5027,
+   "programs": 1294,
+   "wrong": 7,
+   "rate": 0.0013924806047344342,
+   "spread": 1.25487874638774,
+   "limit": 0.0028170032182107986,
+   "covered": true
+  },
+  "digit|small|3": {
+   "visits": 5147,
+   "programs": 1235,
+   "wrong": 5,
+   "rate": 0.0009714396735962696,
+   "spread": 1.25487874638774,
+   "limit": 0.002226487506191873,
+   "covered": true
+  },
+  "digit|small|4": {
+   "visits": 12894,
+   "programs": 1993,
+   "wrong": 19,
+   "rate": 0.0014735535908174345,
+   "spread": 1.0,
+   "limit": 0.00216217794751857,
+   "covered": true
+  },
+  "digit|none|0": {
+   "visits": 2370,
+   "programs": 741,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.25487874638774,
+   "limit": 0.0015862302735984775,
+   "covered": true
+  },
+  "digit|none|1": {
+   "visits": 2843,
+   "programs": 852,
+   "wrong": 1,
+   "rate": 0.00035174111853675694,
+   "spread": 1.25487874638774,
+   "limit": 0.001946837146967261,
+   "covered": true
+  },
+  "digit|none|2": {
+   "visits": 1826,
+   "programs": 573,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.25487874638774,
+   "limit": 0.0020587983288216823,
+   "covered": true
+  },
+  "digit|none|3": {
+   "visits": 1544,
+   "programs": 476,
+   "wrong": 1,
+   "rate": 0.0006476683937823834,
+   "spread": 1.25487874638774,
+   "limit": 0.003584752596391142,
+   "covered": true
+  },
+  "digit|none|4": {
+   "visits": 3845,
+   "programs": 973,
+   "wrong": 6,
+   "rate": 0.0015604681404421327,
+   "spread": 1.25487874638774,
+   "limit": 0.0033349773513088694,
+   "covered": true
+  },
+  "flip|small|0": {
+   "visits": 2922,
+   "programs": 1511,
+   "wrong": 1,
+   "rate": 0.00034223134839151266,
+   "spread": 1.0526250326320497,
+   "limit": 0.00167963665299061,
+   "covered": true
+  },
+  "flip|small|1": {
+   "visits": 4832,
+   "programs": 2344,
+   "wrong": 2,
+   "rate": 0.0004139072847682119,
+   "spread": 1.0526250326320497,
+   "limit": 0.0013388027591288618,
+   "covered": true
+  },
+  "flip|small|2": {
+   "visits": 5361,
+   "programs": 2689,
+   "wrong": 1,
+   "rate": 0.00018653236336504383,
+   "spread": 1.0526250326320497,
+   "limit": 0.000915481869061474,
+   "covered": true
+  },
+  "flip|small|3": {
+   "visits": 6418,
+   "programs": 3056,
+   "wrong": 2,
+   "rate": 0.0003116235587410408,
+   "spread": 1.0526250326320497,
+   "limit": 0.001007961192288978,
+   "covered": true
+  },
+  "flip|small|4": {
+   "visits": 9931,
+   "programs": 2969,
+   "wrong": 11,
+   "rate": 0.0011076427348706071,
+   "spread": 1.0,
+   "limit": 0.0018334056315915254,
+   "covered": true
+  },
+  "flip|large|0": {
+   "visits": 1215,
+   "programs": 830,
+   "wrong": 1,
+   "rate": 0.0008230452674897119,
+   "spread": 1.0526250326320497,
+   "limit": 0.004039422469167541,
+   "covered": true
+  },
+  "flip|large|1": {
+   "visits": 2520,
+   "programs": 1457,
+   "wrong": 1,
+   "rate": 0.0003968253968253968,
+   "spread": 1.0526250326320497,
+   "limit": 0.001947578690491493,
+   "covered": true
+  },
+  "flip|large|2": {
+   "visits": 2911,
+   "programs": 1718,
+   "wrong": 1,
+   "rate": 0.00034352456200618345,
+   "spread": 1.0526250326320497,
+   "limit": 0.0016859836138916394,
+   "covered": true
+  },
+  "flip|large|3": {
+   "visits": 3841,
+   "programs": 2126,
+   "wrong": 2,
+   "rate": 0.000520697734964853,
+   "spread": 1.0526250326320497,
+   "limit": 0.001684221539211315,
+   "covered": true
+  },
+  "flip|large|4": {
+   "visits": 5357,
+   "programs": 2177,
+   "wrong": 10,
+   "rate": 0.0018667164457718873,
+   "spread": 1.0,
+   "limit": 0.0031663446097640767,
+   "covered": true
+  },
+  "flip|none|0": {
+   "visits": 40,
+   "programs": 31,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0526250326320497,
+   "limit": 0.07883635181897736,
+   "covered": false
+  },
+  "flip|none|1": {
+   "visits": 301,
+   "programs": 212,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0526250326320497,
+   "limit": 0.010476591603850812,
+   "covered": true
+  },
+  "flip|none|2": {
+   "visits": 577,
+   "programs": 388,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0526250326320497,
+   "limit": 0.0054652583583346525,
+   "covered": true
+  },
+  "flip|none|3": {
+   "visits": 1042,
+   "programs": 563,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0526250326320497,
+   "limit": 0.003026347478655561,
+   "covered": true
+  },
+  "flip|none|4": {
+   "visits": 2552,
+   "programs": 938,
+   "wrong": 2,
+   "rate": 0.0007836990595611285,
+   "spread": 1.0526250326320497,
+   "limit": 0.002534911807253394,
+   "covered": true
+  },
+  "jump|small|0": {
+   "visits": 7327,
+   "programs": 2728,
+   "wrong": 3,
+   "rate": 0.00040944452026750374,
+   "spread": 1.1981280094612121,
+   "limit": 0.001151086205283629,
+   "covered": true
+  },
+  "jump|small|1": {
+   "visits": 12660,
+   "programs": 4039,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.0002835191066938309,
+   "covered": true
+  },
+  "jump|small|2": {
+   "visits": 13926,
+   "programs": 4126,
+   "wrong": 4,
+   "rate": 0.0002872325147206664,
+   "spread": 1.1981280094612121,
+   "limit": 0.0007083187423851177,
+   "covered": true
+  },
+  "jump|small|3": {
+   "visits": 15570,
+   "programs": 4362,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.0002305299865603018,
+   "covered": true
+  },
+  "jump|small|4": {
+   "visits": 21445,
+   "programs": 3747,
+   "wrong": 19,
+   "rate": 0.0008859874096525997,
+   "spread": 1.0995248621794949,
+   "limit": 0.0013245595445239245,
+   "covered": true
+  },
+  "jump|large|0": {
+   "visits": 4299,
+   "programs": 1924,
+   "wrong": 2,
+   "rate": 0.00046522447080716444,
+   "spread": 1.1981280094612121,
+   "limit": 0.001615237732616619,
+   "covered": true
+  },
+  "jump|large|1": {
+   "visits": 10196,
+   "programs": 3460,
+   "wrong": 3,
+   "rate": 0.00029423303256178896,
+   "spread": 1.1981280094612121,
+   "limit": 0.000827187978237853,
+   "covered": true
+  },
+  "jump|large|2": {
+   "visits": 12325,
+   "programs": 3809,
+   "wrong": 1,
+   "rate": 8.113590263691683e-05,
+   "spread": 1.1981280094612121,
+   "limit": 0.00043484771232615865,
+   "covered": true
+  },
+  "jump|large|3": {
+   "visits": 14291,
+   "programs": 4188,
+   "wrong": 5,
+   "rate": 0.000349870547897278,
+   "spread": 1.1981280094612121,
+   "limit": 0.0007873572580001307,
+   "covered": true
+  },
+  "jump|large|4": {
+   "visits": 17434,
+   "programs": 3780,
+   "wrong": 19,
+   "rate": 0.001089824480899392,
+   "spread": 1.2028649510671656,
+   "limit": 0.0016597321386510862,
+   "covered": true
+  },
+  "jump|none|0": {
+   "visits": 210,
+   "programs": 177,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.017092151860685235,
+   "covered": true
+  },
+  "jump|none|1": {
+   "visits": 875,
+   "programs": 555,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.004102116446564457,
+   "covered": true
+  },
+  "jump|none|2": {
+   "visits": 1358,
+   "programs": 689,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.0026431162671162736,
+   "covered": true
+  },
+  "jump|none|3": {
+   "visits": 1962,
+   "programs": 702,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1981280094612121,
+   "limit": 0.0018294352144464319,
+   "covered": true
+  },
+  "jump|none|4": {
+   "visits": 4589,
+   "programs": 1098,
+   "wrong": 2,
+   "rate": 0.00043582479843103073,
+   "spread": 1.1981280094612121,
+   "limit": 0.0015131634370274232,
+   "covered": true
+  },
+  "look|small|0": {
+   "visits": 5458,
+   "programs": 2443,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3024297453157712,
+   "limit": 0.0007148807312233396,
+   "covered": true
+  },
+  "look|small|1": {
+   "visits": 3149,
+   "programs": 1694,
+   "wrong": 3,
+   "rate": 0.000952683391552874,
+   "spread": 1.3024297453157712,
+   "limit": 0.002790090758369645,
+   "covered": true
+  },
+  "look|small|2": {
+   "visits": 1532,
+   "programs": 1032,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3024297453157712,
+   "limit": 0.0025468792630659186,
+   "covered": true
+  },
+  "look|small|3": {
+   "visits": 2684,
+   "programs": 1544,
+   "wrong": 2,
+   "rate": 0.0007451564828614009,
+   "spread": 1.3024297453157712,
+   "limit": 0.002712711562415967,
+   "covered": true
+  },
+  "look|small|4": {
+   "visits": 4556,
+   "programs": 2011,
+   "wrong": 8,
+   "rate": 0.001755926251097454,
+   "spread": 1.3024297453157712,
+   "limit": 0.0034389423903759255,
+   "covered": true
+  },
+  "quarter|small|0": {
+   "visits": 1325,
+   "programs": 821,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.0030544579961765002,
+   "covered": true
+  },
+  "quarter|small|1": {
+   "visits": 2042,
+   "programs": 1268,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.0019819573187727043,
+   "covered": true
+  },
+  "quarter|small|2": {
+   "visits": 2333,
+   "programs": 1548,
+   "wrong": 1,
+   "rate": 0.0004286326618088298,
+   "spread": 1.3509436026883845,
+   "limit": 0.0024993684604319214,
+   "covered": true
+  },
+  "quarter|small|3": {
+   "visits": 2856,
+   "programs": 1871,
+   "wrong": 1,
+   "rate": 0.00035014005602240897,
+   "spread": 1.3509436026883845,
+   "limit": 0.0020416759867603893,
+   "covered": true
+  },
+  "quarter|small|4": {
+   "visits": 4487,
+   "programs": 2093,
+   "wrong": 2,
+   "rate": 0.0004457321149988857,
+   "spread": 1.3509436026883845,
+   "limit": 0.0016574076624460046,
+   "covered": true
+  },
+  "quarter|large|0": {
+   "visits": 533,
+   "programs": 400,
+   "wrong": 1,
+   "rate": 0.001876172607879925,
+   "spread": 1.3509436026883845,
+   "limit": 0.010940012416862424,
+   "covered": true
+  },
+  "quarter|large|1": {
+   "visits": 1108,
+   "programs": 794,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.0036526686326117893,
+   "covered": true
+  },
+  "quarter|large|2": {
+   "visits": 1310,
+   "programs": 937,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.0030894327060563835,
+   "covered": true
+  },
+  "quarter|large|3": {
+   "visits": 1705,
+   "programs": 1212,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.0023736990292867227,
+   "covered": true
+  },
+  "quarter|large|4": {
+   "visits": 2392,
+   "programs": 1396,
+   "wrong": 11,
+   "rate": 0.00459866220735786,
+   "spread": 1.176697629103156,
+   "limit": 0.007941911109094694,
+   "covered": true
+  },
+  "quarter|none|0": {
+   "visits": 21,
+   "programs": 18,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.19272175452066012,
+   "covered": false
+  },
+  "quarter|none|1": {
+   "visits": 123,
+   "programs": 105,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.032903714186454165,
+   "covered": false
+  },
+  "quarter|none|2": {
+   "visits": 278,
+   "programs": 231,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.01455811814724411,
+   "covered": true
+  },
+  "quarter|none|3": {
+   "visits": 452,
+   "programs": 317,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.3509436026883845,
+   "limit": 0.008953886825074918,
+   "covered": true
+  },
+  "quarter|none|4": {
+   "visits": 1126,
+   "programs": 638,
+   "wrong": 1,
+   "rate": 0.0008880994671403197,
+   "spread": 1.3509436026883845,
+   "limit": 0.005178531632493493,
+   "covered": true
+  },
+  "save|small|0": {
+   "visits": 18,
+   "programs": 9,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2550863260510348,
+   "limit": 0.20888820086576054,
+   "covered": false
+  },
+  "save|small|1": {
+   "visits": 1310,
+   "programs": 291,
+   "wrong": 8,
+   "rate": 0.0061068702290076335,
+   "spread": 1.2550863260510348,
+   "limit": 0.011816417892801542,
+   "covered": true
+  },
+  "save|small|2": {
+   "visits": 2902,
+   "programs": 661,
+   "wrong": 8,
+   "rate": 0.0027567195037904893,
+   "spread": 1.2550863260510348,
+   "limit": 0.005334082508466582,
+   "covered": true
+  },
+  "save|small|3": {
+   "visits": 1583,
+   "programs": 530,
+   "wrong": 2,
+   "rate": 0.0012634238787113076,
+   "spread": 1.2550863260510348,
+   "limit": 0.004502992174012066,
+   "covered": true
+  },
+  "save|small|4": {
+   "visits": 6885,
+   "programs": 1775,
+   "wrong": 43,
+   "rate": 0.006245461147421931,
+   "spread": 1.0665257777229857,
+   "limit": 0.008121440536697699,
+   "covered": true
+  },
+  "save|large|0": {
+   "visits": 11,
+   "programs": 3,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2550863260510348,
+   "limit": 0.3418170559621536,
+   "covered": false
+  },
+  "save|large|1": {
+   "visits": 278,
+   "programs": 107,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2550863260510348,
+   "limit": 0.013525135307855,
+   "covered": true
+  },
+  "save|large|2": {
+   "visits": 462,
+   "programs": 181,
+   "wrong": 3,
+   "rate": 0.006493506493506494,
+   "spread": 1.2550863260510348,
+   "limit": 0.018672323166568545,
+   "covered": true
+  },
+  "save|large|3": {
+   "visits": 576,
+   "programs": 278,
+   "wrong": 2,
+   "rate": 0.003472222222222222,
+   "spread": 1.2550863260510348,
+   "limit": 0.012375410783786631,
+   "covered": true
+  },
+  "save|large|4": {
+   "visits": 3010,
+   "programs": 1056,
+   "wrong": 31,
+   "rate": 0.010299003322259137,
+   "spread": 1.0421867891213987,
+   "limit": 0.013987366741277336,
+   "covered": true
+  },
+  "save|none|0": {
+   "visits": 3,
+   "programs": 2,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2550863260510348,
+   "limit": 1.2533292051945633,
+   "covered": false
+  },
+  "save|none|1": {
+   "visits": 342,
+   "programs": 124,
+   "wrong": 1,
+   "rate": 0.0029239766081871343,
+   "spread": 1.2550863260510348,
+   "limit": 0.016185538001384878,
+   "covered": true
+  },
+  "save|none|2": {
+   "visits": 837,
+   "programs": 306,
+   "wrong": 1,
+   "rate": 0.0011947431302270011,
+   "spread": 1.2550863260510348,
+   "limit": 0.006613445634974465,
+   "covered": true
+  },
+  "save|none|3": {
+   "visits": 417,
+   "programs": 190,
+   "wrong": 2,
+   "rate": 0.004796163069544364,
+   "spread": 1.2550863260510348,
+   "limit": 0.017094092593431896,
+   "covered": true
+  },
+  "save|none|4": {
+   "visits": 2006,
+   "programs": 794,
+   "wrong": 7,
+   "rate": 0.003489531405782652,
+   "spread": 1.2550863260510348,
+   "limit": 0.00705977487789428,
+   "covered": true
+  },
+  "set|small|0": {
+   "visits": 8505,
+   "programs": 3166,
+   "wrong": 2,
+   "rate": 0.00023515579071134627,
+   "spread": 1.2428702735700814,
+   "limit": 0.0008334926971865866,
+   "covered": true
+  },
+  "set|small|1": {
+   "visits": 22978,
+   "programs": 5073,
+   "wrong": 4,
+   "rate": 0.00017407955435634086,
+   "spread": 1.2428702735700814,
+   "limit": 0.0004361479181660412,
+   "covered": true
+  },
+  "set|small|2": {
+   "visits": 26789,
+   "programs": 5063,
+   "wrong": 1,
+   "rate": 3.732875433946769e-05,
+   "spread": 1.2428702735700814,
+   "limit": 0.00020522590915239458,
+   "covered": true
+  },
+  "set|small|3": {
+   "visits": 29558,
+   "programs": 5099,
+   "wrong": 6,
+   "rate": 0.00020299073008999256,
+   "spread": 1.2428702735700814,
+   "limit": 0.00043229861969912184,
+   "covered": true
+  },
+  "set|small|4": {
+   "visits": 43500,
+   "programs": 4241,
+   "wrong": 16,
+   "rate": 0.000367816091954023,
+   "spread": 1.121193401951218,
+   "limit": 0.0005725724738050456,
+   "covered": true
+  },
+  "set|large|0": {
+   "visits": 2878,
+   "programs": 1444,
+   "wrong": 1,
+   "rate": 0.00034746351633078526,
+   "spread": 1.2428702735700814,
+   "limit": 0.0019102838360957257,
+   "covered": true
+  },
+  "set|large|1": {
+   "visits": 6625,
+   "programs": 2914,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2428702735700814,
+   "limit": 0.0005620212476318868,
+   "covered": true
+  },
+  "set|large|2": {
+   "visits": 7287,
+   "programs": 3255,
+   "wrong": 1,
+   "rate": 0.00013723068478111705,
+   "spread": 1.2428702735700814,
+   "limit": 0.0007544664306687936,
+   "covered": true
+  },
+  "set|large|3": {
+   "visits": 7964,
+   "programs": 3524,
+   "wrong": 3,
+   "rate": 0.00037669512807634355,
+   "spread": 1.2428702735700814,
+   "limit": 0.0010780221503136087,
+   "covered": true
+  },
+  "set|large|4": {
+   "visits": 11894,
+   "programs": 3447,
+   "wrong": 8,
+   "rate": 0.0006726080376660501,
+   "spread": 1.2428702735700814,
+   "limit": 0.00129734056659487,
+   "covered": true
+  },
+  "set|none|0": {
+   "visits": 8,
+   "programs": 7,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2428702735700814,
+   "limit": 0.4654238456951562,
+   "covered": false
+  },
+  "set|none|1": {
+   "visits": 69,
+   "programs": 60,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2428702735700814,
+   "limit": 0.05396218500813405,
+   "covered": false
+  },
+  "set|none|2": {
+   "visits": 173,
+   "programs": 145,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.2428702735700814,
+   "limit": 0.021522489974342484,
+   "covered": false
+  },
+  "set|none|3": {
+   "visits": 300,
+   "programs": 236,
+   "wrong": 2,
+   "rate": 0.006666666666666667,
+   "spread": 1.2428702735700814,
+   "limit": 0.02362951796523973,
+   "covered": true
+  },
+  "set|none|4": {
+   "visits": 744,
+   "programs": 468,
+   "wrong": 4,
+   "rate": 0.005376344086021506,
+   "spread": 1.2428702735700814,
+   "limit": 0.013470170515617332,
+   "covered": true
+  },
+  "size|small|0": {
+   "visits": 2154,
+   "programs": 1214,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.0015253255285419237,
+   "covered": true
+  },
+  "size|small|1": {
+   "visits": 3543,
+   "programs": 1938,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.0009273359267511441,
+   "covered": true
+  },
+  "size|small|2": {
+   "visits": 4027,
+   "programs": 2305,
+   "wrong": 1,
+   "rate": 0.00024832381425378696,
+   "spread": 1.0967191362838986,
+   "limit": 0.001252802382322462,
+   "covered": true
+  },
+  "size|small|3": {
+   "visits": 5059,
+   "programs": 2673,
+   "wrong": 2,
+   "rate": 0.000395335046451868,
+   "spread": 1.0967191362838986,
+   "limit": 0.001307323782659747,
+   "covered": true
+  },
+  "size|small|4": {
+   "visits": 7878,
+   "programs": 2712,
+   "wrong": 7,
+   "rate": 0.0008885503935008886,
+   "spread": 1.0967191362838986,
+   "limit": 0.001718540775266094,
+   "covered": true
+  },
+  "size|large|0": {
+   "visits": 925,
+   "programs": 672,
+   "wrong": 1,
+   "rate": 0.001081081081081081,
+   "spread": 1.0967191362838986,
+   "limit": 0.005454092101202762,
+   "covered": true
+  },
+  "size|large|1": {
+   "visits": 1940,
+   "programs": 1199,
+   "wrong": 1,
+   "rate": 0.0005154639175257732,
+   "spread": 1.0967191362838986,
+   "limit": 0.002600533604954925,
+   "covered": true
+  },
+  "size|large|2": {
+   "visits": 2305,
+   "programs": 1438,
+   "wrong": 3,
+   "rate": 0.0013015184381778742,
+   "spread": 1.0967191362838986,
+   "limit": 0.003508815874918673,
+   "covered": true
+  },
+  "size|large|3": {
+   "visits": 2962,
+   "programs": 1847,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.0011092340271705954,
+   "covered": true
+  },
+  "size|large|4": {
+   "visits": 4334,
+   "programs": 1991,
+   "wrong": 2,
+   "rate": 0.00046146746654360867,
+   "spread": 1.0967191362838986,
+   "limit": 0.0015260154629616197,
+   "covered": true
+  },
+  "size|none|0": {
+   "visits": 33,
+   "programs": 28,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.09956215722664556,
+   "covered": false
+  },
+  "size|none|1": {
+   "visits": 223,
+   "programs": 164,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.014733413401252483,
+   "covered": true
+  },
+  "size|none|2": {
+   "visits": 498,
+   "programs": 347,
+   "wrong": 1,
+   "rate": 0.002008032128514056,
+   "spread": 1.0967191362838986,
+   "limit": 0.010130592758258143,
+   "covered": true
+  },
+  "size|none|3": {
+   "visits": 806,
+   "programs": 471,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.0967191362838986,
+   "limit": 0.004076366238808069,
+   "covered": true
+  },
+  "size|none|4": {
+   "visits": 2013,
+   "programs": 835,
+   "wrong": 2,
+   "rate": 0.0009935419771485345,
+   "spread": 1.0967191362838986,
+   "limit": 0.0032855196306386786,
+   "covered": true
+  },
+  "times|small|0": {
+   "visits": 947,
+   "programs": 639,
+   "wrong": 1,
+   "rate": 0.0010559662090813093,
+   "spread": 1.1515130102034787,
+   "limit": 0.0055070711127042805,
+   "covered": true
+  },
+  "times|small|1": {
+   "visits": 2330,
+   "programs": 1416,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1515130102034787,
+   "limit": 0.0014805590883981037,
+   "covered": true
+  },
+  "times|small|2": {
+   "visits": 2961,
+   "programs": 1803,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1515130102034787,
+   "limit": 0.0011650464964429524,
+   "covered": true
+  },
+  "times|small|3": {
+   "visits": 3286,
+   "programs": 2083,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1515130102034787,
+   "limit": 0.0010498182215360869,
+   "covered": true
+  },
+  "times|small|4": {
+   "visits": 4721,
+   "programs": 2337,
+   "wrong": 19,
+   "rate": 0.004024571065452235,
+   "spread": 1.094437007624702,
+   "limit": 0.006011134240524689,
+   "covered": true
+  },
+  "times|large|0": {
+   "visits": 3112,
+   "programs": 1593,
+   "wrong": 8,
+   "rate": 0.002570694087403599,
+   "spread": 1.1515130102034787,
+   "limit": 0.004839874992300605,
+   "covered": true
+  },
+  "times|large|1": {
+   "visits": 7667,
+   "programs": 3160,
+   "wrong": 12,
+   "rate": 0.0015651493413329856,
+   "spread": 1.0,
+   "limit": 0.0025358557655986444,
+   "covered": true
+  },
+  "times|large|2": {
+   "visits": 8939,
+   "programs": 3567,
+   "wrong": 10,
+   "rate": 0.0011186933661483387,
+   "spread": 1.0,
+   "limit": 0.001897539777884121,
+   "covered": true
+  },
+  "times|large|3": {
+   "visits": 10385,
+   "programs": 3927,
+   "wrong": 17,
+   "rate": 0.0016369764082811748,
+   "spread": 1.0,
+   "limit": 0.0024554087781103458,
+   "covered": true
+  },
+  "times|large|4": {
+   "visits": 14904,
+   "programs": 3672,
+   "wrong": 161,
+   "rate": 0.010802469135802469,
+   "spread": 1.1134745998775861,
+   "limit": 0.012401196782691406,
+   "covered": true
+  },
+  "times|none|0": {
+   "visits": 52,
+   "programs": 37,
+   "wrong": 1,
+   "rate": 0.019230769230769232,
+   "spread": 1.1515130102034787,
+   "limit": 0.10029223737944142,
+   "covered": false
+  },
+  "times|none|1": {
+   "visits": 236,
+   "programs": 173,
+   "wrong": 1,
+   "rate": 0.00423728813559322,
+   "spread": 1.1515130102034787,
+   "limit": 0.022098289592080312,
+   "covered": true
+  },
+  "times|none|2": {
+   "visits": 451,
+   "programs": 337,
+   "wrong": 1,
+   "rate": 0.0022172949002217295,
+   "spread": 1.1515130102034787,
+   "limit": 0.011563628256609653,
+   "covered": true
+  },
+  "times|none|3": {
+   "visits": 812,
+   "programs": 484,
+   "wrong": 0,
+   "rate": 0.0,
+   "spread": 1.1515130102034787,
+   "limit": 0.004248402310304903,
+   "covered": true
+  },
+  "times|none|4": {
+   "visits": 2134,
+   "programs": 873,
+   "wrong": 14,
+   "rate": 0.006560449859418931,
+   "spread": 1.0,
+   "limit": 0.010256140819893797,
+   "covered": true
+  }
+ },
+ "sorts": {
+  "add": {
+   "worst": 15,
+   "name": 169,
+   "value": 535
+  },
+  "digit": {
+   "value": 42,
+   "name": 3
+  },
+  "flip": {
+   "value": 31,
+   "name": 2,
+   "worst": 1
+  },
+  "jump": {
+   "value": 34,
+   "name": 22,
+   "worst": 2
+  },
+  "look": {
+   "worst": 8,
+   "name": 5
+  },
+  "quarter": {
+   "name": 1,
+   "value": 16
+  },
+  "save": {
+   "value": 52,
+   "name": 52,
+   "worst": 4
+  },
+  "set": {
+   "name": 22,
+   "value": 24,
+   "worst": 2
+  },
+  "size": {
+   "worst": 4,
+   "name": 2,
+   "value": 14
+  },
+  "times": {
+   "value": 158,
+   "name": 63,
+   "worst": 24
+  }
+ },
+ "lottery": {
+  "over_10_times": 3.9e-05,
+  "over_3_times": 0.049351,
+  "factor_95": 2.9869839887438765,
+  "programs_with_a_wrong_row": 0.1259811616954474,
+  "programs_that_hold_half": 0.04055468341182627
+ },
+ "practised_pages": {
+  "visits": 855995,
+  "wrong": 572
+ }
+}
