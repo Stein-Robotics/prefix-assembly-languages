@@ -1,4 +1,4 @@
-# AI Intent: Lean Verified
+# AI Alignment: Lean Verified Intent
 
 Michael Fink · Stein Robotics · 30 December 2026
 

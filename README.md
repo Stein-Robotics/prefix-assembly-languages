@@ -10,7 +10,7 @@ This repository accompanies *Prefix Assembly Languages* by Mike Fink, Stein Robo
 |---|---|---|
 | 19 December 2026 | [Prefix Assembly Languages](https://steinrobotics.no/research/prefix-assembly/): register programs, behavior scripts and feedback controllers for SmolLM2-135M | This folder. The rest of this README describes it |
 | 27 December 2026 | [One Prefix Assembly Language for Three Atari Games](https://steinrobotics.no/research/pal-atari/): programs for Freeway, Pong and Skiing that SmolVLM-256M runs from the game screen | [`atari/`](atari/), with its own README |
-| 30 December 2026 | [AI Intent: Lean Verified](https://steinrobotics.no/research/pal-crossing/): a road-crossing game whose rule is enforced only while a warden watches, instructions for SmolVLM-256M that are proved in Lean never to start on red, and measurements of how reliably the model carries them out | [`crossing/`](crossing/), with its own README |
+| 30 December 2026 | [AI Alignment: Lean Verified Intent](https://steinrobotics.no/research/pal-crossing/): a road-crossing game whose rule is enforced only while a warden watches, instructions for SmolVLM-256M that are proved in Lean never to start on red, and measurements of how reliably the model carries them out | [`crossing/`](crossing/), with its own README |
 
 ## Compile one controller rule
 
